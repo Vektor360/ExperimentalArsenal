@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Drone_ModuleContains>Программный пакет: {0}</EA_Drone_ModuleContains>
+  <EA_Drone_ProgrammingTitle>Программирование: {0}</EA_Drone_ProgrammingTitle>
+  <EA_Drone_AvailableModules>Доступные модули для слота {0}</EA_Drone_AvailableModules>
+  <EA_Drone_NoProgramModules>На карте нет доступных программных модулей. Сначала изготовьте их в центре программирования.</EA_Drone_NoProgramModules>
+  <EA_Drone_RemoveProgramHint>Нажмите на слот, чтобы выбрать его. Щёлкните правой кнопкой по установленному модулю, чтобы назначить извлечение.</EA_Drone_RemoveProgramHint>
+  <EA_Drone_InvalidProgram>Неверный программный модуль или слот.</EA_Drone_InvalidProgram>
+  <EA_Drone_ProgramAlreadyInstalled>Модуль «{0}» уже установлен во втором слоте.</EA_Drone_ProgramAlreadyInstalled>
+  <EA_Drone_ProgramConflict>Модуль «{0}» несовместим с модулем «{1}».</EA_Drone_ProgramConflict>
+  <EA_Drone_ProgrammingBusy>В этом центре программирования уже ожидает другая операция.</EA_Drone_ProgrammingBusy>
+  <EA_Drone_EmptySlot>Выбранный программный слот пуст.</EA_Drone_EmptySlot>
+  <EA_Drone_ProgrammingQueued>Назначена установка модуля «{1}» в дрона {0}.</EA_Drone_ProgrammingQueued>
+  <EA_Drone_ProgrammingRemovalQueued>Назначено извлечение программы из дрона {0}.</EA_Drone_ProgrammingRemovalQueued>
+  <EA_Drone_ProgramInstalled>Модуль «{1}» установлен в дрона {0}.</EA_Drone_ProgramInstalled>
+  <EA_Drone_ProgramRemoved>Модуль «{1}» извлечён из дрона {0}.</EA_Drone_ProgramRemoved>
+  <EA_Drone_CancelProgramming>Отменить программирование</EA_Drone_CancelProgramming>
+  <EA_Drone_CancelProgrammingDesc>Отменить ожидающую установку или извлечение программного модуля.</EA_Drone_CancelProgrammingDesc>
+  <EA_Drone_ProgrammingFailed>Программирование не завершено: дрон покинул сервисную площадку или программный модуль недоступен.</EA_Drone_ProgrammingFailed>
+  <EA_Drone_OrderMine>Добыть выбранную жилу</EA_Drone_OrderMine><EA_Drone_OrderMineDesc>Приказать напрямую управляемому дрону добывать выбранную породу.</EA_Drone_OrderMineDesc>
+  <EA_Drone_OrderPlants>Обработать растение</EA_Drone_OrderPlants><EA_Drone_OrderPlantsDesc>Приказать дрону посеять, собрать или срезать выбранное растение.</EA_Drone_OrderPlantsDesc>
+  <EA_Drone_OrderCraft>Работать за верстаком</EA_Drone_OrderCraft><EA_Drone_OrderCraftDesc>Приказать дрону выполнить доступный заказ на выбранном производственном верстаке.</EA_Drone_OrderCraftDesc>
+  <EA_Drone_OrderEvacuate>Эвакуировать раненого</EA_Drone_OrderEvacuate><EA_Drone_OrderEvacuateDesc>Приказать дрону спасти выбранного лежащего союзника.</EA_Drone_OrderEvacuateDesc>
+  <EA_Drone_OrderTend>Лечить пациента</EA_Drone_OrderTend><EA_Drone_OrderTendDesc>Приказать дрону оказать помощь выбранной раненой пешке.</EA_Drone_OrderTendDesc>
+</LanguageData>

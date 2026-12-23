@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Drone_DiskResearchRequired>This project cannot be researched normally. Decode the corresponding encrypted MEC disk at a drone assembly or programming bench.</EA_Drone_DiskResearchRequired>
+  <EA_Drone_DiskResearchCompleted>{0} has been unlocked from the encrypted disk.</EA_Drone_DiskResearchCompleted>
+  <EA_Drone_DiskResearchButton>Requires encrypted MEC disk</EA_Drone_DiskResearchButton>
+</LanguageData>

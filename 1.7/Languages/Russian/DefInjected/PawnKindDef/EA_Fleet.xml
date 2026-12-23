@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EA_HeavyForgeDrone.label>БШД-3 «Гефест»</EA_HeavyForgeDrone.label>
+  <EA_HeavyRhinoDrone.label>ББД-4 «Носорог»</EA_HeavyRhinoDrone.label>
+  <EA_HeavyDawnDrone.label>БГД-5 «Заря»</EA_HeavyDawnDrone.label>
+  <EA_TitanLeviathanDrone.label>ОНД-1 «Левиафан»</EA_TitanLeviathanDrone.label>
+  <EA_TitanSkyDrone.label>ОВД-2 «Небосвод»</EA_TitanSkyDrone.label>
+  <EA_VIKAntDrone.label>ВИК «Муравей»</EA_VIKAntDrone.label>
+  <EA_VIKGhostDrone.label>ВИК «Призрак»</EA_VIKGhostDrone.label>
+  <EA_VIKArchitectDrone.label>ВИК «Архитектор»</EA_VIKArchitectDrone.label>
+  <EA_VIKValkyrieDrone.label>ВИК «Валькирия»</EA_VIKValkyrieDrone.label>
+  <EA_VIKPaladinDrone.label>ВИК «Паладин»</EA_VIKPaladinDrone.label>
+  <EA_VIKPrometheusDrone.label>ВИК «Прометей»</EA_VIKPrometheusDrone.label>
+  <EA_VIKArkDrone.label>ВИК «Ковчег»</EA_VIKArkDrone.label>
+  <EA_VIKEyeDrone.label>ВИК «Око»</EA_VIKEyeDrone.label>
+</LanguageData>

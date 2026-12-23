@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>EA_ReloadPerimeterWeapon</defName>
+    <driverClass>ExperimentalArsenal.JobDriver_ReloadPerimeter25</driverClass>
+    <reportString>reloading TargetB.</reportString>
+    <playerInterruptible>true</playerInterruptible>
+  </JobDef>
+</Defs>

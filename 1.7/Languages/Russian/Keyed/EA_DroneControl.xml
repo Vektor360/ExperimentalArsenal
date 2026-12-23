@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Drone_DraftDesc>Переключить дрона между автономной работой и прямым боевым управлением. Оператор должен оставаться за связанным центром управления.</EA_Drone_DraftDesc>
+  <EA_Drone_CombatProgramRequired>Для применения оружия требуется программа охраны или охоты.</EA_Drone_CombatProgramRequired>
+  <EA_Drone_OrderHaul>Доставить предмет</EA_Drone_OrderHaul><EA_Drone_OrderHaulDesc>Приказать дрону перенести выбранный предмет. Строительный дрон без этой программы не доставляет материалы.</EA_Drone_OrderHaulDesc>
+  <EA_Drone_OrderClean>Убрать загрязнение</EA_Drone_OrderClean><EA_Drone_OrderCleanDesc>Приказать дрону убрать выбранное загрязнение.</EA_Drone_OrderCleanDesc>
+  <EA_Drone_OrderConstruct>Строительный приказ</EA_Drone_OrderConstruct><EA_Drone_OrderConstructDesc>Приказать дрону работать над выбранным каркасом или ремонтировать выбранную постройку. Навык строительства: 8.</EA_Drone_OrderConstructDesc>
+  <EA_Drone_OrderExtinguish>Потушить пожар</EA_Drone_OrderExtinguish><EA_Drone_OrderExtinguishDesc>Приказать дрону потушить огонь на выбранной цели.</EA_Drone_OrderExtinguishDesc>
+  <EA_Drone_NotDamaged>Этот дрон не нуждается в ремонте.</EA_Drone_NotDamaged><EA_Drone_NeedSteel>Требуется стали: {0}.</EA_Drone_NeedSteel><EA_Drone_NeedComponents>Для замены уничтоженных модулей требуется компонентов: {0}.</EA_Drone_NeedComponents>
+  <EA_Drone_RepairResourcesLost>Ремонт дрона прерван: необходимые материалы стали недоступны.</EA_Drone_RepairResourcesLost><EA_Drone_Repaired>{0} полностью отремонтирован.</EA_Drone_Repaired>
+  <EA_Drone_ForceRepair>Отремонтировать: {0}</EA_Drone_ForceRepair><EA_Drone_ForceRepairUnavailable>Нельзя отремонтировать {0}: {1}</EA_Drone_ForceRepairUnavailable>
+  <EA_Drone_TabTitle>Сеть дронов колонии</EA_Drone_TabTitle><EA_Drone_TabEmpty>На этой карте нет активных дронов колонии.</EA_Drone_TabEmpty>
+  <EA_Drone_ColumnDrone>Дрон</EA_Drone_ColumnDrone><EA_Drone_ColumnCenter>Центр управления</EA_Drone_ColumnCenter><EA_Drone_ColumnPrograms>Программы</EA_Drone_ColumnPrograms><EA_Drone_ColumnIntegrity>Целостность</EA_Drone_ColumnIntegrity><EA_Drone_ColumnRepair>Авторемонт</EA_Drone_ColumnRepair><EA_Drone_ColumnCombat>Прямое управление</EA_Drone_ColumnCombat>
+  <EA_Drone_ColumnArea>Область</EA_Drone_ColumnArea><EA_Drone_ColumnEnergy>Энергия</EA_Drone_ColumnEnergy><EA_Drone_Energy>Аккумулятор</EA_Drone_Energy><EA_Drone_EnergyInspect>Заряд аккумулятора: {0}</EA_Drone_EnergyInspect><EA_Drone_AreaInspect>Разрешённая область: {0}</EA_Drone_AreaInspect>
+  <EA_Drone_AutoUndrafted>{0} вышел из режима прямого управления после восьми часов без активных приказов.</EA_Drone_AutoUndrafted><EA_Drone_EnergyCritical>{0} вышел из прямого управления из-за почти разряженного аккумулятора.</EA_Drone_EnergyCritical>
+  <EA_Drone_ShowNetwork>Показать командную сеть</EA_Drone_ShowNetwork><EA_Drone_ShowNetworkDesc>Выбрать этот ретранслятор и показать область радиопокрытия.</EA_Drone_ShowNetworkDesc>
+  <EA_Drone_HighFlight>Высокий полёт</EA_Drone_HighFlight><EA_Drone_HighFlightDesc>Поднять воздушный дрон выше досягаемости ближних атак. Прямые попадания пуль получают 30% шанс уклонения, но энергия расходуется быстрее, а наземные работы приостанавливаются. Под крышей, при повреждении или низком заряде дрон автоматически снижается.</EA_Drone_HighFlightDesc>
+  <EA_Drone_HighFlightEnabled>{0} перешёл в режим высокого полёта.</EA_Drone_HighFlightEnabled><EA_Drone_HighFlightDisabled>{0} снизился до малой высоты.</EA_Drone_HighFlightDisabled>
+  <EA_Drone_HighFlightNoLink>Требуется работающий связанный центр управления.</EA_Drone_HighFlightNoLink><EA_Drone_HighFlightLowEnergy>Заряд аккумулятора слишком мал для высокого полёта.</EA_Drone_HighFlightLowEnergy><EA_Drone_HighFlightDamaged>Двигательная система слишком повреждена для высокого полёта.</EA_Drone_HighFlightDamaged><EA_Drone_HighFlightRoofed>Высокий полёт невозможен под крышей.</EA_Drone_HighFlightRoofed>
+  <EA_Drone_HighFlightStatusOn>Высота полёта: высокая</EA_Drone_HighFlightStatusOn><EA_Drone_HighFlightStatusOff>Высота полёта: низкая</EA_Drone_HighFlightStatusOff><EA_Drone_HighFlightEvaded>УКЛОНЕНИЕ</EA_Drone_HighFlightEvaded>
+  <EA_Drone_HighFlightEvasion>Уклонение от пуль в высоком полёте: {0}</EA_Drone_HighFlightEvasion><EA_Drone_ProgramSkillBonus>Бонус навыка адаптивных программ: +{0}</EA_Drone_ProgramSkillBonus>
+</LanguageData>

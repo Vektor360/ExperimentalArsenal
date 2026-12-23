@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_VIKCombatModeCommand>Автономный бой: {0}</EA_VIKCombatModeCommand>
+  <EA_VIKCombatModeCommandDesc>Переключить защищённое ядро между выключенным состоянием, стандартным преследованием и индивидуальной доктриной ВИК. Два включённых режима автоматически реагируют на появление врагов.</EA_VIKCombatModeCommandDesc>
+  <EA_VIKCombatModeChanged>{0}: автономный боевой режим — {1}.</EA_VIKCombatModeChanged>
+  <EA_VIKCombatMode_Disabled>выключен</EA_VIKCombatMode_Disabled>
+  <EA_VIKCombatMode_Standard>стандартный бой</EA_VIKCombatMode_Standard>
+  <EA_VIKCombatMode_Doctrine>доктрина ВИК</EA_VIKCombatMode_Doctrine>
+  <EA_VIKCombatModeInspect>Автономный бой: {0}</EA_VIKCombatModeInspect>
+  <EA_VIKCombatDoctrineInspect>Встроенная доктрина: {0}</EA_VIKCombatDoctrineInspect>
+  <EA_VIKCombatAreaInspect>Боевой рубеж: {0}</EA_VIKCombatAreaInspect>
+  <EA_VIKCombatAreaHome>домашняя область</EA_VIKCombatAreaHome>
+  <EA_VIKCombatAreaCommand>Выбрать боевой рубеж</EA_VIKCombatAreaCommand>
+  <EA_VIKCombatAreaCommandDesc>Выбрать разрешённую область, которую платформа будет использовать как оборонительный рубеж. Пустая или невыбранная область заменяется домашней.</EA_VIKCombatAreaCommandDesc>
+  <EA_VIKCreateCombatArea>Создать боевой рубеж ВИК</EA_VIKCreateCombatArea>
+  <EA_VIKCreateCombatAreaDesc>Создать и назначить новую пустую область «Боевой рубеж ВИК». Нарисовать её клетки можно через обычное управление областями.</EA_VIKCreateCombatAreaDesc>
+  <EA_VIKCombatAreaDefaultName>Боевой рубеж ВИК</EA_VIKCombatAreaDefaultName>
+  <EA_VIKCombatAreaCreated>Создан и назначен новый боевой рубеж ВИК. Нарисуйте его клетки через управление областями.</EA_VIKCombatAreaCreated>
+  <EA_VIKCombatAreaLimit>Невозможно создать дополнительную разрешённую область.</EA_VIKCombatAreaLimit>
+  <EA_VIKDoctrine_Bastion>протокол прикрытия «Бастион»</EA_VIKDoctrine_Bastion>
+  <EA_VIKDoctrine_Lynx>протокол охоты за угрозами «Рысь»</EA_VIKDoctrine_Lynx>
+  <EA_VIKDoctrine_Peregrine>фланговый протокол «Сапсан»</EA_VIKDoctrine_Peregrine>
+  <EA_VIKDoctrine_Corrector>протокол управления огнём «Корректор»</EA_VIKDoctrine_Corrector>
+  <EA_VIKCombatResearchUnlockedTitle>Расшифрованы боевые платформы ВИК</EA_VIKCombatResearchUnlockedTitle>
+  <EA_VIKCombatResearchUnlockedText>Из захваченного архива получены полные спецификации платформ «Бастион», «Рысь», «Сапсан» и «Корректор». Теперь их корпуса можно собирать при наличии защищённых вычислительных ядер ВИК.</EA_VIKCombatResearchUnlockedText>
+</LanguageData>

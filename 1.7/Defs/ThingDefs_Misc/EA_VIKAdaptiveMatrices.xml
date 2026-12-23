@@ -1,0 +1,210 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ExperimentalArsenal.DroneProgramDef Name="EA_VIKAdaptiveMatrixBase" Abstract="True">
+    <mediumProgram>true</mediumProgram>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef ParentName="EA_VIKAdaptiveMatrixBase">
+    <defName>EA_DroneProgram_VIKVector</defName>
+    <label>Vector reactive-thrust matrix</label>
+    <description>Controls compact reaction thrusters. Ground drones jump over obstacles while aerial drones perform a much longer powered dash.</description>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_VIKVector</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_VIKVector</overlayPath>
+    <moduleDef>EA_DroneProgramModule_VIKVector</moduleDef>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef ParentName="EA_VIKAdaptiveMatrixBase">
+    <defName>EA_DroneProgram_VIKMirage</defName>
+    <label>Mirage mimetic matrix</label>
+    <description>Coordinates adaptive optical surfaces. After remaining still, the drone disappears from distant automatic targeting until it moves, attacks or takes damage.</description>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_VIKMirage</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_VIKMirage</overlayPath>
+    <moduleDef>EA_DroneProgramModule_VIKMirage</moduleDef>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef ParentName="EA_VIKAdaptiveMatrixBase">
+    <defName>EA_DroneProgram_VIKAegis</defName>
+    <label>Aegis emergency-shield matrix</label>
+    <description>Detects a likely fatal impact, cancels it and raises a short-lived emergency shield. Its sealed capacitor takes two days to recharge.</description>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_VIKAegis</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_VIKAegis</overlayPath>
+    <moduleDef>EA_DroneProgramModule_VIKAegis</moduleDef>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef ParentName="EA_VIKAdaptiveMatrixBase">
+    <defName>EA_DroneProgram_VIKHarpoon</defName>
+    <label>Harpoon magnetic-winch matrix</label>
+    <description>Controls a powered hook and magnetic winch capable of dragging a small or medium hostile target into close-combat range from fifteen cells away.</description>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_VIKHarpoon</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_VIKHarpoon</overlayPath>
+    <moduleDef>EA_DroneProgramModule_VIKHarpoon</moduleDef>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase" Name="EA_VIKAdaptiveModuleBase" Abstract="True">
+    <tradeability>None</tradeability>
+    <stackLimit>1</stackLimit>
+    <statBases>
+      <MarketValue>1450</MarketValue>
+      <Mass>5.5</Mass>
+      <MaxHitPoints>165</MaxHitPoints>
+      <Flammability>0.04</Flammability>
+    </statBases>
+    <costList>
+      <Steel>24</Steel>
+      <Plasteel>14</Plasteel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_VIKAdaptiveMatrices</researchPrerequisite>
+      <workAmount>7500</workAmount>
+      <workSkill>Crafting</workSkill>
+      <skillRequirements>
+        <Crafting>12</Crafting>
+      </skillRequirements>
+      <recipeUsers>
+        <li>EA_DroneProgrammingCenter</li>
+      </recipeUsers>
+      <effectWorking>Research</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_VIKAdaptiveModuleBase">
+    <defName>EA_DroneProgramModule_VIKVector</defName>
+    <label>Vector program module</label>
+    <description>A protected medium program cassette containing reaction-thrust control routines and hardened impulse gyroscopes.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneProgram_VIKVector</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.92</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKVector</program>
+      </li>
+    </comps>
+    <costList Inherit="False">
+      <EA_Microprocessor>5</EA_Microprocessor>
+      <ComponentSpacer>1</ComponentSpacer>
+      <EA_Servo>4</EA_Servo>
+      <Plasteel>10</Plasteel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_VIKAdaptiveMatrices</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_VIKAdaptiveModuleBase">
+    <defName>EA_DroneProgramModule_VIKMirage</defName>
+    <label>Mirage program module</label>
+    <description>A protected medium program cassette coordinating adaptive optical surfaces and deceptive electronic signatures.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneProgram_VIKMirage</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.92</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKMirage</program>
+      </li>
+    </comps>
+    <costList Inherit="False">
+      <EA_Microprocessor>8</EA_Microprocessor>
+      <ComponentSpacer>1</ComponentSpacer>
+      <Gold>8</Gold>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_VIKAdaptiveMatrices</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_VIKAdaptiveModuleBase">
+    <defName>EA_DroneProgramModule_VIKAegis</defName>
+    <label>Aegis program module</label>
+    <description>A protected medium program cassette built around a sealed emergency shield capacitor.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneProgram_VIKAegis</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.92</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKAegis</program>
+      </li>
+    </comps>
+    <costList Inherit="False">
+      <EA_Microprocessor>6</EA_Microprocessor>
+      <ComponentSpacer>1</ComponentSpacer>
+      <Plasteel>12</Plasteel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_VIKAdaptiveMatrices</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_VIKAdaptiveModuleBase">
+    <defName>EA_DroneProgramModule_VIKHarpoon</defName>
+    <label>Harpoon program module</label>
+    <description>A protected medium program cassette with targeting electronics, cable-tension control and a magnetic winch driver.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneProgram_VIKHarpoon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.92</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKHarpoon</program>
+      </li>
+    </comps>
+    <costList Inherit="False">
+      <EA_Microprocessor>5</EA_Microprocessor>
+      <ComponentSpacer>1</ComponentSpacer>
+      <EA_Servo>6</EA_Servo>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_VIKAdaptiveMatrices</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef>
+    <defName>EA_VIKAdaptiveResearchUnlock</defName>
+    <label>MEC adaptive-matrix decryption result</label>
+    <thingClass>ExperimentalArsenal.Thing_VIKAdaptiveResearchUnlock</thingClass>
+    <category>Item</category>
+    <drawerType>None</drawerType>
+    <selectable>false</selectable>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>0</MarketValue>
+      <Mass>0</Mass>
+    </statBases>
+  </ThingDef>
+  <RecipeDef>
+    <defName>EA_DecodeVIKAdaptiveMatricesDisk</defName>
+    <label>decode MEC adaptive-matrix disk</label>
+    <description>Adds one entry to the shared research archive. Further research is required.</description>
+    <jobString>Decoding MEC adaptive matrices.</jobString>
+    <workAmount>14000</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <skillRequirements>
+      <Intellectual>11</Intellectual>
+    </skillRequirements>
+    <researchPrerequisite>EA_Diagnostics</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>EA_MECResearchDisk_AdaptiveMatrices</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <EA_DiskRecord>1</EA_DiskRecord>
+    </products>
+    <recipeUsers>
+      <li>EA_DroneAssemblyBench</li>
+      <li>EA_DroneProgrammingCenter</li>
+    </recipeUsers>
+    <effectWorking>Research</effectWorking>
+  </RecipeDef>
+</Defs>

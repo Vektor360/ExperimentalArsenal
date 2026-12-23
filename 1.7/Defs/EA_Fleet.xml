@@ -1,0 +1,1397 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="EA_HeavyDroneChassisBase">
+    <defName>EA_DroneChassis_HeavyForge</defName>
+    <label>Hephaestus chassis</label>
+    <description>Deploy to accelerate work nearby.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Fleet/HeavyForge_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>2</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>11500</MarketValue>
+      <Mass>100</Mass>
+      <MaxHitPoints>480</MaxHitPoints>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>210</Steel>
+      <ComponentIndustrial>12</ComponentIndustrial>
+      <ComponentSpacer>4</ComponentSpacer>
+      <EA_CircuitBoard>14</EA_CircuitBoard>
+      <EA_Microprocessor>10</EA_Microprocessor>
+      <EA_NeuralProcessor>2</EA_NeuralProcessor>
+      <EA_Servo>22</EA_Servo>
+      <EA_Composite>44</EA_Composite>
+      <EA_PowerBlock>8</EA_PowerBlock>
+    </costList>
+    <modExtensions>
+      <li Class="ExperimentalArsenal.HeavyDroneAssemblyExtension">
+        <assemblyTicks>184000</assemblyTicks>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+  </ThingDef>
+  <ThingDef ParentName="EA_HeavyDroneBase">
+    <defName>EA_Drone_HeavyForge</defName>
+    <label>Hephaestus</label>
+    <description>Deploy to accelerate work nearby.</description>
+    <statBases>
+      <MarketValue>11500</MarketValue>
+      <MoveSpeed>3.3</MoveSpeed>
+      <CarryingCapacity>210</CarryingCapacity>
+      <ArmorRating_Sharp>0.67</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.51</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.54</ArmorRating_Heat>
+      <MechEnergyUsageFactor>5</MechEnergyUsageFactor>
+      <ConstructionSpeed>1.5</ConstructionSpeed>
+      <GeneralLaborSpeed>1.35</GeneralLaborSpeed>
+    </statBases>
+    <race>
+      <body>EA_WalkerDroneBody</body>
+      <baseBodySize>1.86</baseBodySize>
+      <baseHealthScale>2.7</baseHealthScale>
+      <packAnimal>false</packAnimal>
+    </race>
+    <tools>
+      <li>
+        <label>heavy ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17</power>
+        <cooldownTime>3.2</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>5</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <largeProgramSlots>1</largeProgramSlots>
+        <controllerCapacityCost>4</controllerCapacityCost>
+        <programSkillBonus>2</programSkillBonus>
+        <titanProgramSlots>0</titanProgramSlots>
+        <fleetModel>HeavyForge</fleetModel>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>92</Steel>
+      <Plasteel>30</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_HeavyForgeDrone</defName>
+    <label>Hephaestus</label>
+    <race>EA_Drone_HeavyForge</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>300</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Fleet/HeavyForge</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(1.86,1.44,0.45)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_HeavyDroneChassisBase">
+    <defName>EA_DroneChassis_HeavyRhino</defName>
+    <label>Rhino chassis</label>
+    <description>Frontal armour and siege stance.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Fleet/HeavyRhino_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>2</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>14000</MarketValue>
+      <Mass>100</Mass>
+      <MaxHitPoints>480</MaxHitPoints>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>270</Steel>
+      <ComponentIndustrial>15</ComponentIndustrial>
+      <ComponentSpacer>5</ComponentSpacer>
+      <EA_CircuitBoard>15</EA_CircuitBoard>
+      <EA_Microprocessor>10</EA_Microprocessor>
+      <EA_NeuralProcessor>2</EA_NeuralProcessor>
+      <EA_Servo>24</EA_Servo>
+      <EA_Composite>62</EA_Composite>
+      <EA_PowerBlock>9</EA_PowerBlock>
+    </costList>
+    <modExtensions>
+      <li Class="ExperimentalArsenal.HeavyDroneAssemblyExtension">
+        <assemblyTicks>224000</assemblyTicks>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+  </ThingDef>
+  <ThingDef ParentName="EA_HeavyDroneBase">
+    <defName>EA_Drone_HeavyRhino</defName>
+    <label>Rhino</label>
+    <description>Frontal armour and siege stance.</description>
+    <statBases>
+      <MarketValue>14000</MarketValue>
+      <MoveSpeed>3</MoveSpeed>
+      <CarryingCapacity>175</CarryingCapacity>
+      <ArmorRating_Sharp>1.05</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.8</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.84</ArmorRating_Heat>
+      <MechEnergyUsageFactor>5</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_GroundDroneBody</body>
+      <baseBodySize>1.98</baseBodySize>
+      <baseHealthScale>3.8</baseHealthScale>
+      <packAnimal>false</packAnimal>
+    </race>
+    <tools>
+      <li>
+        <label>heavy ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17</power>
+        <cooldownTime>3.2</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>5</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <largeProgramSlots>1</largeProgramSlots>
+        <controllerCapacityCost>4</controllerCapacityCost>
+        <programSkillBonus>2</programSkillBonus>
+        <titanProgramSlots>0</titanProgramSlots>
+        <fleetModel>HeavyRhino</fleetModel>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>92</Steel>
+      <Plasteel>30</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_HeavyRhinoDrone</defName>
+    <label>Rhino</label>
+    <race>EA_Drone_HeavyRhino</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>300</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Fleet/HeavyRhino</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3.2</drawSize>
+          <shadowData>
+            <volume>(1.98,1.54,0.45)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_HeavyDroneChassisBase">
+    <defName>EA_DroneChassis_HeavyDawn</defName>
+    <label>Dawn chassis</label>
+    <description>Balances nearby drone batteries and exchanges power with the grid.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Fleet/HeavyDawn_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>2</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>12700</MarketValue>
+      <Mass>100</Mass>
+      <MaxHitPoints>480</MaxHitPoints>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>165</Steel>
+      <ComponentIndustrial>12</ComponentIndustrial>
+      <ComponentSpacer>5</ComponentSpacer>
+      <EA_CircuitBoard>14</EA_CircuitBoard>
+      <EA_Microprocessor>12</EA_Microprocessor>
+      <EA_NeuralProcessor>3</EA_NeuralProcessor>
+      <EA_Servo>19</EA_Servo>
+      <EA_Composite>40</EA_Composite>
+      <EA_PowerBlock>10</EA_PowerBlock>
+    </costList>
+    <modExtensions>
+      <li Class="ExperimentalArsenal.HeavyDroneAssemblyExtension">
+        <assemblyTicks>203200</assemblyTicks>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+  </ThingDef>
+  <ThingDef ParentName="EA_HeavyDroneBase">
+    <defName>EA_Drone_HeavyDawn</defName>
+    <label>Dawn</label>
+    <description>Balances nearby drone batteries and exchanges power with the grid.</description>
+    <statBases>
+      <MarketValue>12700</MarketValue>
+      <MoveSpeed>4.6</MoveSpeed>
+      <CarryingCapacity>155</CarryingCapacity>
+      <ArmorRating_Sharp>0.54</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.43</ArmorRating_Heat>
+      <MechEnergyUsageFactor>5</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_AirDroneBody</body>
+      <baseBodySize>1.8</baseBodySize>
+      <baseHealthScale>2.4</baseHealthScale>
+      <packAnimal>false</packAnimal>
+    </race>
+    <tools>
+      <li>
+        <label>heavy ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17</power>
+        <cooldownTime>3.2</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>5</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <largeProgramSlots>1</largeProgramSlots>
+        <controllerCapacityCost>4</controllerCapacityCost>
+        <programSkillBonus>2</programSkillBonus>
+        <titanProgramSlots>0</titanProgramSlots>
+        <fleetModel>HeavyDawn</fleetModel>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>92</Steel>
+      <Plasteel>30</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_HeavyDawnDrone</defName>
+    <label>Dawn</label>
+    <race>EA_Drone_HeavyDawn</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>300</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Fleet/HeavyDawn</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.9</drawSize>
+          <shadowData>
+            <volume>(1.80,1.39,0.45)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_HeavyDroneChassisBase">
+    <defName>EA_DroneChassis_TitanLeviathan</defName>
+    <label>Leviathan chassis</label>
+    <description>Deployable mobile base and charging depot.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Fleet/TitanLeviathan_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>2</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>36000</MarketValue>
+      <Mass>200</Mass>
+      <MaxHitPoints>760</MaxHitPoints>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>650</Steel>
+      <ComponentIndustrial>20</ComponentIndustrial>
+      <ComponentSpacer>15</ComponentSpacer>
+      <EA_CircuitBoard>25</EA_CircuitBoard>
+      <EA_Microprocessor>20</EA_Microprocessor>
+      <EA_NeuralProcessor>8</EA_NeuralProcessor>
+      <EA_Servo>48</EA_Servo>
+      <EA_Composite>150</EA_Composite>
+      <EA_PowerBlock>20</EA_PowerBlock>
+      <Uranium>50</Uranium>
+    </costList>
+    <modExtensions>
+      <li Class="ExperimentalArsenal.HeavyDroneAssemblyExtension">
+        <assemblyTicks>576000</assemblyTicks>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+  </ThingDef>
+  <ThingDef ParentName="EA_HeavyDroneBase">
+    <defName>EA_Drone_TitanLeviathan</defName>
+    <label>Leviathan</label>
+    <description>Deployable mobile base and charging depot.</description>
+    <statBases>
+      <MarketValue>36000</MarketValue>
+      <MoveSpeed>2.8</MoveSpeed>
+      <CarryingCapacity>2000</CarryingCapacity>
+      <ArmorRating_Sharp>0.9</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.68</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.72</ArmorRating_Heat>
+      <MechEnergyUsageFactor>9</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_TitanGroundBody</body>
+      <baseBodySize>3.1</baseBodySize>
+      <baseHealthScale>5.5</baseHealthScale>
+      <packAnimal>true</packAnimal>
+    </race>
+    <tools>
+      <li>
+        <label>heavy ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17</power>
+        <cooldownTime>3.2</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>7</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <largeProgramSlots>2</largeProgramSlots>
+        <controllerCapacityCost>8</controllerCapacityCost>
+        <programSkillBonus>2</programSkillBonus>
+        <titanProgramSlots>1</titanProgramSlots>
+        <fleetModel>TitanLeviathan</fleetModel>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>92</Steel>
+      <Plasteel>30</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_TitanLeviathanDrone</defName>
+    <label>Leviathan</label>
+    <race>EA_Drone_TitanLeviathan</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>600</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Fleet/TitanLeviathan</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>5</drawSize>
+          <shadowData>
+            <volume>(3.10,2.40,0.45)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_HeavyDroneChassisBase">
+    <defName>EA_DroneChassis_TitanSky</defName>
+    <label>Firmament chassis</label>
+    <description>Airborne relay and carrier for six small drones.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Fleet/TitanSky_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>2</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>41000</MarketValue>
+      <Mass>200</Mass>
+      <MaxHitPoints>760</MaxHitPoints>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>510</Steel>
+      <ComponentIndustrial>26</ComponentIndustrial>
+      <ComponentSpacer>18</ComponentSpacer>
+      <EA_CircuitBoard>30</EA_CircuitBoard>
+      <EA_Microprocessor>28</EA_Microprocessor>
+      <EA_NeuralProcessor>9</EA_NeuralProcessor>
+      <EA_Servo>54</EA_Servo>
+      <EA_Composite>135</EA_Composite>
+      <EA_PowerBlock>28</EA_PowerBlock>
+      <Uranium>60</Uranium>
+    </costList>
+    <modExtensions>
+      <li Class="ExperimentalArsenal.HeavyDroneAssemblyExtension">
+        <assemblyTicks>656000</assemblyTicks>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+  </ThingDef>
+  <ThingDef ParentName="EA_HeavyDroneBase">
+    <defName>EA_Drone_TitanSky</defName>
+    <label>Firmament</label>
+    <description>Airborne relay and carrier for six small drones.</description>
+    <statBases>
+      <MarketValue>41000</MarketValue>
+      <MoveSpeed>6</MoveSpeed>
+      <CarryingCapacity>800</CarryingCapacity>
+      <ArmorRating_Sharp>0.65</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.49</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.52</ArmorRating_Heat>
+      <MechEnergyUsageFactor>9</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_TitanAirBody</body>
+      <baseBodySize>2.91</baseBodySize>
+      <baseHealthScale>4</baseHealthScale>
+      <packAnimal>true</packAnimal>
+    </race>
+    <tools>
+      <li>
+        <label>heavy fan strike</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2.7</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>7</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <largeProgramSlots>2</largeProgramSlots>
+        <controllerCapacityCost>8</controllerCapacityCost>
+        <programSkillBonus>2</programSkillBonus>
+        <highFlightCapable>true</highFlightCapable>
+        <highFlightEvasion>0.34</highFlightEvasion>
+        <highFlightEnergyPerTick>3.2e-05</highFlightEnergyPerTick>
+        <titanProgramSlots>1</titanProgramSlots>
+        <fleetModel>TitanSky</fleetModel>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>68</Steel>
+      <Plasteel>38</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_TitanSkyDrone</defName>
+    <label>Firmament</label>
+    <race>EA_Drone_TitanSky</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>600</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Fleet/TitanSky</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>4.7</drawSize>
+          <shadowData>
+            <volume>(2.91,2.26,0.45)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_HeavyDroneChassisBase">
+    <defName>EA_DroneChassis_VIKAnt</defName>
+    <label>MEC Ant chassis</label>
+    <description>Compact industrial drone. +3 program levels.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Fleet/VIKAnt_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.972</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>5600</MarketValue>
+      <Mass>25</Mass>
+      <MaxHitPoints>270</MaxHitPoints>
+    </statBases>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_CorporateSeal" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_HeavyDroneBase">
+    <defName>EA_Drone_VIKAnt</defName>
+    <label>MEC Ant</label>
+    <description>Compact industrial drone. +3 program levels.</description>
+    <statBases>
+      <MarketValue>5600</MarketValue>
+      <MoveSpeed>5.5</MoveSpeed>
+      <CarryingCapacity>145</CarryingCapacity>
+      <ArmorRating_Sharp>0.5</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.38</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.4</ArmorRating_Heat>
+      <MechEnergyUsageFactor>0.65</MechEnergyUsageFactor>
+      <ConstructionSpeed>1.5</ConstructionSpeed>
+      <GeneralLaborSpeed>1.35</GeneralLaborSpeed>
+    </statBases>
+    <race>
+      <body>EA_WalkerDroneBody</body>
+      <baseBodySize>0.84</baseBodySize>
+      <baseHealthScale>1.25</baseHealthScale>
+      <packAnimal>false</packAnimal>
+      <mechFixedSkillLevel>13</mechFixedSkillLevel>
+    </race>
+    <tools>
+      <li>
+        <label>heavy ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17</power>
+        <cooldownTime>3.2</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>4</programSlots>
+        <smallProgramSlots>3</smallProgramSlots>
+        <mediumProgramSlots>1</mediumProgramSlots>
+        <largeProgramSlots>0</largeProgramSlots>
+        <controllerCapacityCost>1</controllerCapacityCost>
+        <programSkillBonus>3</programSkillBonus>
+        <titanProgramSlots>0</titanProgramSlots>
+        <fleetModel>VIKAnt</fleetModel>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>92</Steel>
+      <Plasteel>30</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_VIKAntDrone</defName>
+    <label>MEC Ant</label>
+    <race>EA_Drone_VIKAnt</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>75</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Fleet/VIKAnt</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.35</drawSize>
+          <shadowData>
+            <volume>(0.84,0.65,0.45)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_HeavyDroneChassisBase">
+    <defName>EA_DroneChassis_VIKGhost</defName>
+    <label>MEC Ghost chassis</label>
+    <description>Mobile optical camouflage and reconnaissance.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Fleet/VIKGhost_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.972</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>6800</MarketValue>
+      <Mass>25</Mass>
+      <MaxHitPoints>270</MaxHitPoints>
+    </statBases>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_CorporateSeal" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_HeavyDroneBase">
+    <defName>EA_Drone_VIKGhost</defName>
+    <label>MEC Ghost</label>
+    <description>Mobile optical camouflage and reconnaissance.</description>
+    <statBases>
+      <MarketValue>6800</MarketValue>
+      <MoveSpeed>8.4</MoveSpeed>
+      <CarryingCapacity>40</CarryingCapacity>
+      <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.19</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.2</ArmorRating_Heat>
+      <MechEnergyUsageFactor>0.65</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_AirDroneBody</body>
+      <baseBodySize>0.84</baseBodySize>
+      <baseHealthScale>0.85</baseHealthScale>
+      <packAnimal>false</packAnimal>
+    </race>
+    <tools>
+      <li>
+        <label>heavy fan strike</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2.7</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>4</programSlots>
+        <smallProgramSlots>3</smallProgramSlots>
+        <mediumProgramSlots>1</mediumProgramSlots>
+        <largeProgramSlots>0</largeProgramSlots>
+        <controllerCapacityCost>1</controllerCapacityCost>
+        <programSkillBonus>3</programSkillBonus>
+        <highFlightCapable>true</highFlightCapable>
+        <highFlightEvasion>0.55</highFlightEvasion>
+        <highFlightEnergyPerTick>4e-06</highFlightEnergyPerTick>
+        <titanProgramSlots>0</titanProgramSlots>
+        <fleetModel>VIKGhost</fleetModel>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>68</Steel>
+      <Plasteel>38</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_VIKGhostDrone</defName>
+    <label>MEC Ghost</label>
+    <race>EA_Drone_VIKGhost</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>75</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Fleet/VIKGhost</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.35</drawSize>
+          <shadowData>
+            <volume>(0.84,0.65,0.45)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_HeavyDroneChassisBase">
+    <defName>EA_DroneChassis_VIKArchitect</defName>
+    <label>MEC Architect chassis</label>
+    <description>Construction 18. Repairs nearby drones.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Fleet/VIKArchitect_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.3679999999999999</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>11800</MarketValue>
+      <Mass>50</Mass>
+      <MaxHitPoints>340</MaxHitPoints>
+    </statBases>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_CorporateSeal" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_HeavyDroneBase">
+    <defName>EA_Drone_VIKArchitect</defName>
+    <label>MEC Architect</label>
+    <description>Construction 18. Repairs nearby drones.</description>
+    <statBases>
+      <MarketValue>11800</MarketValue>
+      <MoveSpeed>5</MoveSpeed>
+      <CarryingCapacity>145</CarryingCapacity>
+      <ArmorRating_Sharp>0.65</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.49</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.52</ArmorRating_Heat>
+      <MechEnergyUsageFactor>2</MechEnergyUsageFactor>
+      <ConstructionSpeed>1.5</ConstructionSpeed>
+      <GeneralLaborSpeed>1.35</GeneralLaborSpeed>
+    </statBases>
+    <race>
+      <body>EA_WalkerDroneBody</body>
+      <baseBodySize>1.18</baseBodySize>
+      <baseHealthScale>2.1</baseHealthScale>
+      <packAnimal>false</packAnimal>
+      <mechFixedSkillLevel>18</mechFixedSkillLevel>
+    </race>
+    <tools>
+      <li>
+        <label>heavy ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17</power>
+        <cooldownTime>3.2</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>4</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <largeProgramSlots>0</largeProgramSlots>
+        <controllerCapacityCost>2</controllerCapacityCost>
+        <programSkillBonus>3</programSkillBonus>
+        <titanProgramSlots>0</titanProgramSlots>
+        <fleetModel>VIKArchitect</fleetModel>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>92</Steel>
+      <Plasteel>30</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_VIKArchitectDrone</defName>
+    <label>MEC Architect</label>
+    <race>EA_Drone_VIKArchitect</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>150</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Fleet/VIKArchitect</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.9</drawSize>
+          <shadowData>
+            <volume>(1.18,0.91,0.45)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_HeavyDroneChassisBase">
+    <defName>EA_DroneChassis_VIKValkyrie</defName>
+    <label>MEC Valkyrie chassis</label>
+    <description>Medicine 18, rescue and field triage.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Fleet/VIKValkyrie_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.44</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>13000</MarketValue>
+      <Mass>50</Mass>
+      <MaxHitPoints>340</MaxHitPoints>
+    </statBases>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_CorporateSeal" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_HeavyDroneBase">
+    <defName>EA_Drone_VIKValkyrie</defName>
+    <label>MEC Valkyrie</label>
+    <description>Medicine 18, rescue and field triage.</description>
+    <statBases>
+      <MarketValue>13000</MarketValue>
+      <MoveSpeed>7</MoveSpeed>
+      <CarryingCapacity>175</CarryingCapacity>
+      <ArmorRating_Sharp>0.56</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.43</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.45</ArmorRating_Heat>
+      <MechEnergyUsageFactor>2</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_AirDroneBody</body>
+      <baseBodySize>1.24</baseBodySize>
+      <baseHealthScale>1.85</baseHealthScale>
+      <packAnimal>false</packAnimal>
+      <mechFixedSkillLevel>18</mechFixedSkillLevel>
+    </race>
+    <tools>
+      <li>
+        <label>heavy fan strike</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2.7</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>4</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <largeProgramSlots>0</largeProgramSlots>
+        <controllerCapacityCost>2</controllerCapacityCost>
+        <programSkillBonus>3</programSkillBonus>
+        <highFlightCapable>true</highFlightCapable>
+        <highFlightEvasion>0.55</highFlightEvasion>
+        <highFlightEnergyPerTick>8e-06</highFlightEnergyPerTick>
+        <titanProgramSlots>0</titanProgramSlots>
+        <fleetModel>VIKValkyrie</fleetModel>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>68</Steel>
+      <Plasteel>38</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_VIKValkyrieDrone</defName>
+    <label>MEC Valkyrie</label>
+    <race>EA_Drone_VIKValkyrie</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>150</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Fleet/VIKValkyrie</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2</drawSize>
+          <shadowData>
+            <volume>(1.24,0.96,0.45)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_HeavyDroneChassisBase">
+    <defName>EA_DroneChassis_VIKPaladin</defName>
+    <label>MEC Paladin chassis</label>
+    <description>Projects a protective field over nearby allies.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Fleet/VIKPaladin_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>2</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>26500</MarketValue>
+      <Mass>100</Mass>
+      <MaxHitPoints>480</MaxHitPoints>
+    </statBases>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_CorporateSeal" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_HeavyDroneBase">
+    <defName>EA_Drone_VIKPaladin</defName>
+    <label>MEC Paladin</label>
+    <description>Projects a protective field over nearby allies.</description>
+    <statBases>
+      <MarketValue>26500</MarketValue>
+      <MoveSpeed>3.9</MoveSpeed>
+      <CarryingCapacity>220</CarryingCapacity>
+      <ArmorRating_Sharp>1.1</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.84</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.88</ArmorRating_Heat>
+      <MechEnergyUsageFactor>5</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_GroundDroneBody</body>
+      <baseBodySize>1.98</baseBodySize>
+      <baseHealthScale>4.2</baseHealthScale>
+      <packAnimal>false</packAnimal>
+    </race>
+    <tools>
+      <li>
+        <label>heavy ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17</power>
+        <cooldownTime>3.2</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>6</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <largeProgramSlots>2</largeProgramSlots>
+        <controllerCapacityCost>4</controllerCapacityCost>
+        <programSkillBonus>3</programSkillBonus>
+        <titanProgramSlots>0</titanProgramSlots>
+        <fleetModel>VIKPaladin</fleetModel>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>92</Steel>
+      <Plasteel>30</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_VIKPaladinDrone</defName>
+    <label>MEC Paladin</label>
+    <race>EA_Drone_VIKPaladin</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>300</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Fleet/VIKPaladin</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3.2</drawSize>
+          <shadowData>
+            <volume>(1.98,1.54,0.45)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_HeavyDroneChassisBase">
+    <defName>EA_DroneChassis_VIKPrometheus</defName>
+    <label>MEC Prometheus chassis</label>
+    <description>Reactor and charging hub. Reactor ruptures on death.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Fleet/VIKPrometheus_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>2</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>28500</MarketValue>
+      <Mass>100</Mass>
+      <MaxHitPoints>480</MaxHitPoints>
+    </statBases>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_CorporateSeal" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_HeavyDroneBase">
+    <defName>EA_Drone_VIKPrometheus</defName>
+    <label>MEC Prometheus</label>
+    <description>Reactor and charging hub. Reactor ruptures on death.</description>
+    <statBases>
+      <MarketValue>28500</MarketValue>
+      <MoveSpeed>3.7</MoveSpeed>
+      <CarryingCapacity>240</CarryingCapacity>
+      <ArmorRating_Sharp>0.85</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.65</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.68</ArmorRating_Heat>
+      <MechEnergyUsageFactor>5</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_GroundDroneBody</body>
+      <baseBodySize>1.86</baseBodySize>
+      <baseHealthScale>3.5</baseHealthScale>
+      <packAnimal>false</packAnimal>
+    </race>
+    <tools>
+      <li>
+        <label>heavy ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17</power>
+        <cooldownTime>3.2</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>6</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <largeProgramSlots>2</largeProgramSlots>
+        <controllerCapacityCost>4</controllerCapacityCost>
+        <programSkillBonus>3</programSkillBonus>
+        <titanProgramSlots>0</titanProgramSlots>
+        <fleetModel>VIKPrometheus</fleetModel>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>92</Steel>
+      <Plasteel>30</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_VIKPrometheusDrone</defName>
+    <label>MEC Prometheus</label>
+    <race>EA_Drone_VIKPrometheus</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>300</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Fleet/VIKPrometheus</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(1.86,1.44,0.45)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_HeavyDroneChassisBase">
+    <defName>EA_DroneChassis_VIKArk</defName>
+    <label>MEC Ark chassis</label>
+    <description>Mobile reactor, hangar, workshop and relay.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Fleet/VIKArk_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>2</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>65000</MarketValue>
+      <Mass>200</Mass>
+      <MaxHitPoints>760</MaxHitPoints>
+    </statBases>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_CorporateSeal" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_HeavyDroneBase">
+    <defName>EA_Drone_VIKArk</defName>
+    <label>MEC Ark</label>
+    <description>Mobile reactor, hangar, workshop and relay.</description>
+    <statBases>
+      <MarketValue>65000</MarketValue>
+      <MoveSpeed>3.5</MoveSpeed>
+      <CarryingCapacity>2600</CarryingCapacity>
+      <ArmorRating_Sharp>1.15</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.87</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.92</ArmorRating_Heat>
+      <MechEnergyUsageFactor>9</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_TitanGroundBody</body>
+      <baseBodySize>3.1</baseBodySize>
+      <baseHealthScale>6.6</baseHealthScale>
+      <packAnimal>true</packAnimal>
+    </race>
+    <tools>
+      <li>
+        <label>heavy ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17</power>
+        <cooldownTime>3.2</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>8</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <largeProgramSlots>2</largeProgramSlots>
+        <controllerCapacityCost>8</controllerCapacityCost>
+        <programSkillBonus>3</programSkillBonus>
+        <titanProgramSlots>2</titanProgramSlots>
+        <fleetModel>VIKArk</fleetModel>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>92</Steel>
+      <Plasteel>30</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_VIKArkDrone</defName>
+    <label>MEC Ark</label>
+    <race>EA_Drone_VIKArk</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>600</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Fleet/VIKArk</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>5</drawSize>
+          <shadowData>
+            <volume>(3.10,2.40,0.45)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_HeavyDroneChassisBase">
+    <defName>EA_DroneChassis_VIKEye</defName>
+    <label>MEC Eye chassis</label>
+    <description>Map-wide relay and reconnaissance.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Fleet/VIKEye_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>2</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>78000</MarketValue>
+      <Mass>200</Mass>
+      <MaxHitPoints>760</MaxHitPoints>
+    </statBases>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_CorporateSeal" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_HeavyDroneBase">
+    <defName>EA_Drone_VIKEye</defName>
+    <label>MEC Eye</label>
+    <description>Map-wide relay and reconnaissance.</description>
+    <statBases>
+      <MarketValue>78000</MarketValue>
+      <MoveSpeed>6.9</MoveSpeed>
+      <CarryingCapacity>950</CarryingCapacity>
+      <ArmorRating_Sharp>0.88</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.67</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.7</ArmorRating_Heat>
+      <MechEnergyUsageFactor>9</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_AirDroneBody</body>
+      <baseBodySize>2.85</baseBodySize>
+      <baseHealthScale>4.9</baseHealthScale>
+      <packAnimal>true</packAnimal>
+    </race>
+    <tools>
+      <li>
+        <label>heavy fan strike</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2.7</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>8</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <largeProgramSlots>2</largeProgramSlots>
+        <controllerCapacityCost>8</controllerCapacityCost>
+        <programSkillBonus>3</programSkillBonus>
+        <highFlightCapable>true</highFlightCapable>
+        <highFlightEvasion>0.55</highFlightEvasion>
+        <highFlightEnergyPerTick>3.2e-05</highFlightEnergyPerTick>
+        <titanProgramSlots>2</titanProgramSlots>
+        <fleetModel>VIKEye</fleetModel>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>68</Steel>
+      <Plasteel>38</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_VIKEyeDrone</defName>
+    <label>MEC Eye</label>
+    <race>EA_Drone_VIKEye</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>600</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Fleet/VIKEye</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>4.6</drawSize>
+          <shadowData>
+            <volume>(2.85,2.21,0.45)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_TitanDock</defName>
+    <label>titan drone shipyard</label>
+    <description>Automated shipyard for Leviathan and Firmament.</description>
+    <thingClass>ExperimentalArsenal.Building_HeavyDroneAssemblyDock</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Pawn/Fleet/Yard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(7,5)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Pawn/Fleet/Yard</uiIconPath>
+    <size>(7,5)</size>
+    <rotatable>false</rotatable>
+    <passability>PassThroughOnly</passability>
+    <pathCost>70</pathCost>
+    <fillPercent>0.55</fillPercent>
+    <altitudeLayer>Building</altitudeLayer>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>EA_Drones</designationCategory>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-3)</interactionCellOffset>
+    <constructionSkillPrerequisite>12</constructionSkillPrerequisite>
+    <statBases>
+      <MaxHitPoints>720</MaxHitPoints>
+      <WorkToBuild>18000</WorkToBuild>
+      <Flammability>0.12</Flammability>
+      <Beauty>-5</Beauty>
+      <Mass>420</Mass>
+    </statBases>
+    <costList>
+      <Steel>930</Steel>
+      <Plasteel>390</Plasteel>
+      <ComponentIndustrial>60</ComponentIndustrial>
+      <ComponentSpacer>24</ComponentSpacer>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>150</basePowerConsumption>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+    </comps>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>EA_TitanYard</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <BodyPartDef ParentName="EA_DronePartBase">
+    <defName>EA_FleetHangar</defName>
+    <label>hangar</label>
+    <hitPoints>22</hitPoints>
+  </BodyPartDef>
+  <BodyDef>
+    <defName>EA_TitanAirBody</defName>
+    <label>carrier hull</label>
+    <corePart>
+      <def>EA_DroneHull</def>
+      <height>Middle</height>
+      <depth>Outside</depth>
+      <parts>
+        <li>
+          <def>EA_DroneProcessor</def>
+          <coverage>0.088</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>EA_DronePowerCore</def>
+          <coverage>0.1056</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>EA_DroneCooling</def>
+          <coverage>0.088</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>EA_DroneSensor</def>
+          <coverage>0.088</coverage>
+          <height>Top</height>
+        </li>
+        <li>
+          <def>EA_DroneLeftRotor</def>
+          <coverage>0.1408</coverage>
+        </li>
+        <li>
+          <def>EA_DroneRightRotor</def>
+          <coverage>0.1408</coverage>
+        </li>
+        <li>
+          <def>EA_DroneManipulator</def>
+          <coverage>0.088</coverage>
+          <height>Bottom</height>
+        </li>
+        <li>
+          <def>EA_DroneProgramBay</def>
+          <coverage>0.0616</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>EA_DroneWeaponMount</def>
+          <coverage>0.0176</coverage>
+          <height>Top</height>
+        </li>
+        <li>
+          <def>EA_DroneStabilizer</def>
+          <coverage>0.044</coverage>
+        </li>
+        <li>
+          <def>EA_FleetHangar</def>
+          <coverage>0.12</coverage>
+          <depth>Inside</depth>
+        </li>
+      </parts>
+    </corePart>
+  </BodyDef>
+  <BodyDef>
+    <defName>EA_TitanGroundBody</defName>
+    <label>mobile base hull</label>
+    <corePart>
+      <def>EA_DroneHull</def>
+      <height>Middle</height>
+      <depth>Outside</depth>
+      <parts>
+        <li>
+          <def>EA_DroneProcessor</def>
+          <coverage>0.088</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>EA_DronePowerCore</def>
+          <coverage>0.1056</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>EA_DroneCooling</def>
+          <coverage>0.088</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>EA_DroneSensor</def>
+          <coverage>0.088</coverage>
+          <height>Top</height>
+        </li>
+        <li>
+          <def>EA_DroneLeftTrack</def>
+          <coverage>0.1408</coverage>
+          <height>Bottom</height>
+        </li>
+        <li>
+          <def>EA_DroneRightTrack</def>
+          <coverage>0.1408</coverage>
+          <height>Bottom</height>
+        </li>
+        <li>
+          <def>EA_DroneManipulator</def>
+          <coverage>0.1056</coverage>
+        </li>
+        <li>
+          <def>EA_DroneProgramBay</def>
+          <coverage>0.0704</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>EA_DroneWeaponMount</def>
+          <coverage>0.0352</coverage>
+          <height>Top</height>
+        </li>
+        <li>
+          <def>EA_FleetHangar</def>
+          <coverage>0.12</coverage>
+          <depth>Inside</depth>
+        </li>
+      </parts>
+    </corePart>
+  </BodyDef>
+</Defs>

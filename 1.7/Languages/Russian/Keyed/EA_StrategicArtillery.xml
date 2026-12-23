@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Strategic_StatusActive>Задание: {0}; снарядов: {1}; расчёт: {2}/{3}; подготовка: {4}</EA_Strategic_StatusActive><EA_Strategic_StatusIdle>Задание на стратегический огонь не назначено.</EA_Strategic_StatusIdle>
+  <EA_Strategic_SelectTarget>Назначить стратегический обстрел</EA_Strategic_SelectTarget><EA_Strategic_SelectTargetDesc>Выбрать мировую цель в пределах {0} тайлов. На загруженной карте, включая собственную территорию, можно указать точную клетку попадания.</EA_Strategic_SelectTargetDesc><EA_Strategic_AlreadyAssigned>Орудию уже назначено огневое задание.</EA_Strategic_AlreadyAssigned>
+  <EA_Strategic_DoraHE>Боеприпас «Доры»: фугасный</EA_Strategic_DoraHE><EA_Strategic_DoraPenetrator>Боеприпас «Доры»: бетонобойный</EA_Strategic_DoraPenetrator><EA_Strategic_DoraModeDesc>Сменить тип снаряда для следующего стратегического выстрела.</EA_Strategic_DoraModeDesc>
+  <EA_Strategic_Cancel>Отменить обстрел</EA_Strategic_Cancel><EA_Strategic_CancelDesc>Прекратить дальнейший огонь. Накопленная подготовка текущего выстрела будет потеряна.</EA_Strategic_CancelDesc>
+  <EA_Strategic_TargetDistance>Дистанция: {0}/{1} мировых тайлов</EA_Strategic_TargetDistance><EA_Strategic_InvalidTarget>Не выбрана подходящая мировая цель.</EA_Strategic_InvalidTarget><EA_Strategic_OutOfRange>До цели {0} тайлов при максимальной дальности {1}.</EA_Strategic_OutOfRange>
+  <EA_Strategic_UntilDestroyed>Огонь до уничтожения</EA_Strategic_UntilDestroyed><EA_Strategic_ShellCount>Выпустить снарядов: {0}</EA_Strategic_ShellCount><EA_Strategic_MissionAssigned>Назначен стратегический обстрел цели «{0}».</EA_Strategic_MissionAssigned><EA_Strategic_ShellLaunched>Стратегический снаряд запущен к цели «{0}». Расчётное время полёта: {1}.</EA_Strategic_ShellLaunched>
+  <EA_Strategic_NoCrewPosition>Нет свободного доступного места в расчёте.</EA_Strategic_NoCrewPosition><EA_Strategic_ForceOperate>Принудительно обслуживать {0}</EA_Strategic_ForceOperate><EA_Strategic_InFlightInspect>До попадания: {0}</EA_Strategic_InFlightInspect>
+  <EA_Strategic_CallCrew>Созвать полный расчёт</EA_Strategic_CallCrew><EA_Strategic_CallCrewDesc>Принудительно направить до {0} ближайших доступных колонистов на места артиллерийского расчёта. Они останутся до завершения задания или отмены приказа.</EA_Strategic_CallCrewDesc><EA_Strategic_CrewCalled>Направлено в расчёт: {0}/{1}.</EA_Strategic_CrewCalled>
+  <EA_Strategic_ImpactLabel>Попадание стратегической артиллерии</EA_Strategic_ImpactLabel><EA_Strategic_LocalImpact>Стратегический снаряд поразил «{0}». Взрыв повредил местность и оставил воронку.</EA_Strategic_LocalImpact><EA_Strategic_MissLabel>Промах стратегической артиллерии</EA_Strategic_MissLabel><EA_Strategic_MissText>Снаряд, выпущенный по цели «{0}», не попал в стратегическую цель.</EA_Strategic_MissText>
+  <EA_Strategic_DestroyedLabel>Стратегическая цель уничтожена</EA_Strategic_DestroyedLabel><EA_Strategic_DestroyedText>Цель «{0}» уничтожена артиллерийским обстрелом. Обычные последствия уничтожения и сигналы заданий были выполнены.</EA_Strategic_DestroyedText><EA_Strategic_DamagedLabel>Стратегическая цель повреждена</EA_Strategic_DamagedLabel><EA_Strategic_DamagedText>Цель «{0}» получила {1} стратегического урона. Накопленный урон: {2}/{3}.</EA_Strategic_DamagedText>
+  <EA_Strategic_ResponseDetectedLabel>Обнаружен ответ на артобстрел</EA_Strategic_ResponseDetectedLabel><EA_Strategic_ResponseDetectedText>{0} засекли огневую позицию и готовят ответный отряд. Ожидаемое прибытие: {1}. Повторные обстрелы усиливают эту атаку, а не создают новые рейды.</EA_Strategic_ResponseDetectedText>
+  <EA_Strategic_OldDamageAppliedLabel>Обнаружены последствия обстрела</EA_Strategic_OldDamageAppliedLabel><EA_Strategic_OldDamageAppliedText>При создании карты «{0}» проявились повреждения от прежнего стратегического обстрела: взрывы и воронки.</EA_Strategic_OldDamageAppliedText>
+  <EA_Strategic_Timing>Дистанция: {0} тайлов; подготовка полного расчёта: {1}; полёт: {2}</EA_Strategic_Timing>
+  <EA_Strategic_AutoReload>{0} отправляется за снарядом для «{1}».</EA_Strategic_AutoReload>
+  <EA_Strategic_CrewCall_1>Азимут — держать!</EA_Strategic_CrewCall_1>
+  <EA_Strategic_CrewCall_2>Поправка два деления!</EA_Strategic_CrewCall_2>
+  <EA_Strategic_CrewCall_3>Заряд проверить!</EA_Strategic_CrewCall_3>
+  <EA_Strategic_CrewCall_4>К выстрелу готовиться!</EA_Strategic_CrewCall_4>
+  <EA_Strategic_TacticalTarget>Тактический обстрел</EA_Strategic_TacticalTarget>
+  <EA_Strategic_TacticalTargetDesc>Назначить точку попадания непосредственно на текущей карте, не открывая мировую карту. Минимальная стратегическая дальность при этом не применяется.</EA_Strategic_TacticalTargetDesc>
+</LanguageData>

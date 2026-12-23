@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorkGiverDef>
+    <defName>EA_OperatePirateInterceptionConsole</defName>
+    <label>pirate signal interception</label>
+    <giverClass>ExperimentalArsenal.WorkGiver_OperatePirateInterceptionConsole</giverClass>
+    <workType>Research</workType>
+    <priorityInType>95</priorityInType>
+    <verb>intercept</verb><gerund>intercepting transport signals</gerund>
+    <scanThings>true</scanThings><directOrderable>true</directOrderable>
+  </WorkGiverDef>
+</Defs>

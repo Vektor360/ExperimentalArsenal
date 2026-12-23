@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ShelfBase">
+    <defName>EA_ArtilleryAmmoCrateRack</defName>
+    <label>artillery ammunition crate</label>
+    <description>A reinforced weatherproof artillery crate used as a compact shell rack. It accepts only colossal-artillery ammunition and holds eight stacks, two more than a standard shelf. Use Prepare for transport to close the crate with all shells still inside; the resulting packed crate can be hauled, stored and installed elsewhere.</description>
+    <thingClass>ExperimentalArsenal.Building_ArtilleryAmmoCrate</thingClass>
+    <minifiedDef>EA_MinifiedArtilleryAmmoCrate</minifiedDef>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_ArtilleryAmmoCrateOpen</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.05,1.35)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Item/Resource/EA_ArtilleryAmmoCrateClosed</uiIconPath>
+    <rotatable>false</rotatable>
+    <size>(2,1)</size>
+    <stuffCategories Inherit="false" />
+    <costList>
+      <Steel>50</Steel>
+      <WoodLog>40</WoodLog>
+    </costList>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <Mass>45</Mass>
+      <Flammability>0.3</Flammability>
+      <WorkToBuild>1200</WorkToBuild>
+      <Beauty>-1</Beauty>
+    </statBases>
+    <building>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <maxItemsInCell>4</maxItemsInCell>
+      <storageGroupTag>EA_ArtilleryAmmoCrate</storageGroupTag>
+      <fixedStorageSettings>
+        <filter>
+          <thingDefs>
+            <li>EA_Ammo_890mmSiegeBomb</li>
+            <li>EA_Ammo_600mmBombardShot</li>
+            <li>EA_Ammo_914mmMalletShell</li>
+          </thingDefs>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Important</priority>
+        <filter>
+          <thingDefs>
+            <li>EA_Ammo_890mmSiegeBomb</li>
+            <li>EA_Ammo_600mmBombardShot</li>
+            <li>EA_Ammo_914mmMalletShell</li>
+          </thingDefs>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <researchPrerequisites Inherit="false">
+      <li>ComplexFurniture</li>
+      <li>EA_MonumentalBombards</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="MinifiedThing">
+    <defName>EA_MinifiedArtilleryAmmoCrate</defName>
+    <label>packed artillery ammunition crate</label>
+    <thingClass>ExperimentalArsenal.MinifiedArtilleryAmmoCrate</thingClass>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_ArtilleryAmmoCrateClosed</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.25</drawSize>
+    </graphicData>
+  </ThingDef>
+</Defs>

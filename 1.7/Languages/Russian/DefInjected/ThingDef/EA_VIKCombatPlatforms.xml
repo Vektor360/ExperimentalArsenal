@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EA_VIKProtectedCore.label>защищённое вычислительное ядро ВИК</EA_VIKProtectedCore.label>
+  <EA_VIKProtectedCore.description>Герметичное военное вычислительное ядро с закрытой системой анализа угроз и автономной боевой доктриной ВИК. Требуется для сборки боевой платформы и не производится обычной промышленностью колонии.</EA_VIKProtectedCore.description>
+  <EA_DroneChassis_VIKCombatBastion.label>корпус ПБП-4 «Бастион»</EA_DroneChassis_VIKCombatBastion.label>
+  <EA_DroneChassis_VIKCombatLynx.label>корпус ШБП-7 «Рысь»</EA_DroneChassis_VIKCombatLynx.label>
+  <EA_DroneChassis_VIKCombatPeregrine.label>корпус ВБП-3 «Сапсан»</EA_DroneChassis_VIKCombatPeregrine.label>
+  <EA_DroneChassis_VIKCombatCorrector.label>корпус РБП-6 «Корректор»</EA_DroneChassis_VIKCombatCorrector.label>
+  <EA_Drone_VIKCombatBastion.label>ПБП-4 «Бастион»</EA_Drone_VIKCombatBastion.label>
+  <EA_Drone_VIKCombatLynx.label>ШБП-7 «Рысь»</EA_Drone_VIKCombatLynx.label>
+  <EA_Drone_VIKCombatPeregrine.label>ВБП-3 «Сапсан»</EA_Drone_VIKCombatPeregrine.label>
+  <EA_Drone_VIKCombatCorrector.label>РБП-6 «Корректор»</EA_Drone_VIKCombatCorrector.label>
+  <EA_MECResearchDisk_CombatPlatforms.label>зашифрованный диск ВИК: боевые платформы</EA_MECResearchDisk_CombatPlatforms.label>
+  <EA_MECResearchDisk_CombatPlatforms.description>Изучите диагностику робототехники. Расшифровка расходует диск и добавляет одну запись в общий архив ВИК. Для открытия технологий требуются исследования.</EA_MECResearchDisk_CombatPlatforms.description>
+  <EA_Weapon_DroneVIKBastionGun.label>встроенный тяжёлый пулемёт «Бастиона»</EA_Weapon_DroneVIKBastionGun.label>
+  <EA_Weapon_DroneVIKLynxGun.label>встроенный автомат «Рыси»</EA_Weapon_DroneVIKLynxGun.label>
+  <EA_Weapon_DroneVIKPeregrineGun.label>встроенная флешеттная установка «Сапсана»</EA_Weapon_DroneVIKPeregrineGun.label>
+  <EA_Weapon_DroneVIKCorrectorLauncher.label>встроенная ракетная установка «Корректора»</EA_Weapon_DroneVIKCorrectorLauncher.label>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EA_DroneChassis_HeavyBison.label>тяжёлый корпус БНД-1 «Мамонт»</EA_DroneChassis_HeavyBison.label>
+  <EA_DroneChassis_HeavyBison.description>Отключённый сверхтяжёлый гусеничный дрон со встроенной системой «Караванный тягач», двумя малыми, двумя средними и одним большим программным отсеком.</EA_DroneChassis_HeavyBison.description>
+  <EA_DroneChassis_HeavyTempest.label>тяжёлый воздушный корпус БВД-2 «Буревестник»</EA_DroneChassis_HeavyTempest.label>
+  <EA_DroneChassis_HeavyTempest.description>Отключённый тяжёлый воздушный дрон с четырьмя защищёнными вентиляторами, встроенным высотным ретранслятором, двумя малыми, двумя средними и одним большим программным отсеком.</EA_DroneChassis_HeavyTempest.description>
+  <EA_Drone_HeavyBison.label>БНД-1 «Мамонт»</EA_Drone_HeavyBison.label>
+  <EA_Drone_HeavyBison.description>Сверхтяжёлая гусеничная модульная платформа со встроенной системой «Караванный тягач». Может служить вьючным животным, а раскрытая солнечная панель днём производит больше энергии, чем расходует дрон, пока караван сопровождают люди. Имеет два малых, два средних и один большой программный слот и занимает четыре единицы ёмкости центра управления.</EA_Drone_HeavyBison.description>
+  <EA_Drone_HeavyTempest.label>БВД-2 «Буревестник»</EA_Drone_HeavyTempest.label>
+  <EA_Drone_HeavyTempest.description>Тяжёлая воздушная модульная платформа со встроенной системой «Высотный ретранслятор». В высотном полёте расширяет командную сеть на 80 клеток. Быстра и манёвренна, но менее прочна и расходует очень много энергии в воздухе.</EA_Drone_HeavyTempest.description>
+  <EA_HeavyDroneAssemblyDock.label>сборочный док больших дронов</EA_HeavyDroneAssemblyDock.label>
+  <EA_HeavyDroneAssemblyDock.description>Автоматизированный сборочный док 5×3 для сверхтяжёлых корпусов. Поселенцы доставляют полный комплект ресурсов, после чего манипуляторы самостоятельно сваривают и калибруют отключённую платформу.</EA_HeavyDroneAssemblyDock.description>
+  <EA_MECResearchDisk_HeavyPlatforms.label>зашифрованный диск ВИК: тяжёлые беспилотные платформы</EA_MECResearchDisk_HeavyPlatforms.label>
+  <EA_MECResearchDisk_HeavyPlatforms.description>Изучите диагностику робототехники. Расшифровка расходует диск и добавляет одну запись в общий архив ВИК. Для открытия технологий требуются исследования.</EA_MECResearchDisk_HeavyPlatforms.description>
+</LanguageData>

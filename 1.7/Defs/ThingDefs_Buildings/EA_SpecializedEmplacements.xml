@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_Turret_BlackerBombard</defName>
+    <label>Blacker Bombard emplacement</label>
+    <description>A cheap crew-served 29 mm spigot mortar. Its heavy finned bombs follow a steep trajectory over low obstacles and scatter fragments across a broad area, but the improvised mounting is slow and inaccurate. It requires an operator and manufactured spigot bombs, but no electricity.</description>
+    <thingClass>ExperimentalArsenal.Building_FieldEmplacement</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <graphicData>
+      <texPath>Things/Building/Security/EA_BlackerBombardBase</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <damageData><rect>(0.12,0.12,0.76,0.76)</rect></damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/Security/EA_BlackerBombardGun</uiIconPath>
+    <uiIconScale>0.9</uiIconScale>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <altitudeLayer>Building</altitudeLayer>
+    <stealable>false</stealable>
+    <rotatable>true</rotatable>
+    <size>(2,2)</size>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.35</fillPercent>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>Security</designationCategory>
+    <thingCategories><li>BuildingsSecurity</li></thingCategories>
+    <tickerType>Normal</tickerType>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <costList><Steel>90</Steel><WoodLog>45</WoodLog><ComponentIndustrial>2</ComponentIndustrial></costList>
+    <statBases>
+      <MaxHitPoints>210</MaxHitPoints><Flammability>0.70</Flammability><WorkToBuild>4200</WorkToBuild>
+      <Mass>49</Mass><MarketValue>430</MarketValue><Beauty>-13</Beauty><ShootingAccuracyTurret>1</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <turretGunDef>EA_Gun_BlackerBombardTurret</turretGunDef>
+      <turretBurstWarmupTime>2.2</turretBurstWarmupTime>
+      <turretBurstCooldownTime>6.5</turretBurstCooldownTime>
+      <turretTopDrawSize>2.45</turretTopDrawSize>
+      <turretTopOffset>(0,0.03)</turretTopOffset>
+    </building>
+    <comps>
+      <li Class="CompProperties_Forbiddable"/>
+      <li Class="CompProperties_Mannable"><manWorkType>Violent</manWorkType></li>
+      <li Class="CompProperties_Refuelable">
+        <fuelLabel>29 mm spigot bombs</fuelLabel><fuelGizmoLabel>bomb rack</fuelGizmoLabel><outOfFuelMessage>Needs 29 mm spigot bombs</outOfFuelMessage>
+        <fuelFilter><thingDefs><li>EA_Ammo_BlackerSpigotBomb</li></thingDefs></fuelFilter>
+        <fuelCapacity>5</fuelCapacity><fuelMultiplier>1</fuelMultiplier><initialFuelPercent>0</initialFuelPercent>
+        <autoRefuelPercent>0.4</autoRefuelPercent><showFuelGizmo>true</showFuelGizmo><minimumFueledThreshold>1</minimumFueledThreshold>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed><fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
+      </li>
+    </comps>
+    <placeWorkers><li>ExperimentalArsenal.PlaceWorker_FieldEmplacementTop</li><li>PlaceWorker_PreventInteractionSpotOverlap</li></placeWorkers>
+    <researchPrerequisites><li>EA_SpecializedFirePositions</li></researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>EA_Gun_BlackerBombardTurret</defName>
+    <label>Blacker Bombard</label>
+    <description>A manually loaded 29 mm spigot mortar on a simple crew-served mounting.</description>
+    <graphicData><texPath>Things/Building/Security/EA_BlackerBombardGun</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2.45,2.45)</drawSize></graphicData>
+    <statBases>
+      <AccuracyTouch>0.28</AccuracyTouch><AccuracyShort>0.56</AccuracyShort><AccuracyMedium>0.63</AccuracyMedium><AccuracyLong>0.47</AccuracyLong>
+      <RangedWeapon_Cooldown>6.5</RangedWeapon_Cooldown><Mass>27</Mass><Flammability>0</Flammability>
+    </statBases>
+    <verbs><li>
+      <verbClass>Verb_Shoot</verbClass><defaultProjectile>EA_Projectile_BlackerSpigotBomb</defaultProjectile>
+      <warmupTime>2.2</warmupTime><range>80</range><minRange>10</minRange><burstShotCount>1</burstShotCount>
+      <soundCast>Mortar_LaunchA</soundCast><soundCastTail>GunTail_Heavy</soundCastTail><muzzleFlashScale>8</muzzleFlashScale><consumeFuelPerShot>1</consumeFuelPerShot>
+      <forcedMissRadius>4.5</forcedMissRadius><isMortar>true</isMortar><requireLineOfSight>false</requireLineOfSight>
+      <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+    </li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_BlackerSpigotBomb</defName>
+    <label>29 mm spigot bomb</label>
+    <thingClass>Projectile_Explosive</thingClass>
+    <graphicData><texPath>Things/Projectile/ShellHighExplosive</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.65</drawSize></graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef><damageAmountBase>34</damageAmountBase><armorPenetrationBase>0.18</armorPenetrationBase>
+      <stoppingPower>1.1</stoppingPower><speed>32</speed><explosionRadius>3.1</explosionRadius><flyOverhead>true</flyOverhead>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_Turret_SqueezeBore</defName>
+    <label>2.8 cm sPzB 41 emplacement</label>
+    <description>A crew-served squeeze-bore anti-armor gun. Its tapered barrel launches a light tungsten-cored projectile at tremendous speed, giving exceptional penetration at short and medium range. The projectile rapidly loses energy at long range and causes only a narrow wound after penetrating.</description>
+    <thingClass>ExperimentalArsenal.Building_FieldEmplacement</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <graphicData><texPath>Things/Building/Security/EA_SqueezeBoreBase</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2,2)</drawSize><damageData><rect>(0.12,0.12,0.76,0.76)</rect></damageData></graphicData>
+    <uiIconPath>Things/Building/Security/EA_SqueezeBoreGun</uiIconPath><uiIconScale>0.9</uiIconScale>
+    <minifiedDef>MinifiedThing</minifiedDef><altitudeLayer>Building</altitudeLayer><stealable>false</stealable><rotatable>true</rotatable><size>(2,2)</size>
+    <hasInteractionCell>true</hasInteractionCell><interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <passability>PassThroughOnly</passability><pathCost>48</pathCost><fillPercent>0.42</fillPercent><terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>Security</designationCategory><thingCategories><li>BuildingsSecurity</li></thingCategories><tickerType>Normal</tickerType>
+    <constructionSkillPrerequisite>7</constructionSkillPrerequisite>
+    <costList><Steel>110</Steel><Plasteel>12</Plasteel><ComponentIndustrial>4</ComponentIndustrial></costList>
+    <statBases>
+      <MaxHitPoints>245</MaxHitPoints><Flammability>0.35</Flammability><WorkToBuild>6500</WorkToBuild>
+      <Mass>68</Mass><MarketValue>760</MarketValue><Beauty>-15</Beauty><ShootingAccuracyTurret>1</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <ai_combatDangerous>true</ai_combatDangerous><turretGunDef>EA_Gun_SqueezeBoreTurret</turretGunDef>
+      <turretBurstWarmupTime>1.3</turretBurstWarmupTime><turretBurstCooldownTime>3.7</turretBurstCooldownTime>
+      <turretTopDrawSize>3.35</turretTopDrawSize><turretTopOffset>(0,0.02)</turretTopOffset>
+    </building>
+    <comps>
+      <li Class="CompProperties_Forbiddable"/><li Class="CompProperties_Mannable"><manWorkType>Violent</manWorkType></li>
+      <li Class="CompProperties_Refuelable">
+        <fuelLabel>28×188 mm subcaliber shells</fuelLabel><fuelGizmoLabel>subcaliber ammunition</fuelGizmoLabel><outOfFuelMessage>Needs 28×188 mm shells</outOfFuelMessage>
+        <fuelFilter><thingDefs><li>EA_Ammo_28x188Subcaliber</li></thingDefs></fuelFilter><fuelCapacity>6</fuelCapacity><fuelMultiplier>1</fuelMultiplier>
+        <initialFuelPercent>0</initialFuelPercent><autoRefuelPercent>0.5</autoRefuelPercent><showFuelGizmo>true</showFuelGizmo>
+        <minimumFueledThreshold>1</minimumFueledThreshold><consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed><fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
+      </li>
+    </comps>
+    <placeWorkers><li>ExperimentalArsenal.PlaceWorker_FieldEmplacementTop</li><li>PlaceWorker_PreventInteractionSpotOverlap</li></placeWorkers>
+    <researchPrerequisites><li>EA_SpecializedFirePositions</li></researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>EA_Gun_SqueezeBoreTurret</defName>
+    <label>2.8 cm sPzB 41 squeeze-bore gun</label>
+    <description>A compact tapered-bore anti-armor gun firing high-velocity tungsten-cored projectiles.</description>
+    <graphicData><texPath>Things/Building/Security/EA_SqueezeBoreGun</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(3.35,3.35)</drawSize></graphicData>
+    <statBases>
+      <AccuracyTouch>0.42</AccuracyTouch><AccuracyShort>0.76</AccuracyShort><AccuracyMedium>0.82</AccuracyMedium><AccuracyLong>0.67</AccuracyLong>
+      <RangedWeapon_Cooldown>3.7</RangedWeapon_Cooldown><Mass>42</Mass><Flammability>0</Flammability>
+    </statBases>
+    <verbs><li>
+      <verbClass>Verb_Shoot</verbClass><defaultProjectile>EA_Projectile_SqueezeBore</defaultProjectile>
+      <warmupTime>1.3</warmupTime><range>34.9</range><minRange>4</minRange><burstShotCount>1</burstShotCount>
+      <soundCast>Shot_Autocannon</soundCast><soundCastTail>GunTail_Heavy</soundCastTail><muzzleFlashScale>11</muzzleFlashScale><consumeFuelPerShot>1</consumeFuelPerShot>
+    </li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_SqueezeBore</defName>
+    <label>28 mm tungsten-cored projectile</label>
+    <thingClass>ExperimentalArsenal.Projectile_SqueezeBore</thingClass>
+    <graphicData><texPath>Things/Projectile/Bullet_Big</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.32</drawSize></graphicData>
+    <projectile><damageDef>Bullet</damageDef><damageAmountBase>32</damageAmountBase><armorPenetrationBase>0.64</armorPenetrationBase><stoppingPower>0.75</stoppingPower><speed>130</speed></projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_Turret_Ampulomet</defName>
+    <label>Ampulomet emplacement</label>
+    <description>A crew-served high-angle projector for fragile 125 mm chemical ampoules. The operator can switch between white-phosphorus ampoules that create a persistent burning cloud and smoke ampoules that blind a defensive position. Loaded ampoules can rupture violently if the emplacement is destroyed.</description>
+    <thingClass>ExperimentalArsenal.Building_AmpulometTurret</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <graphicData><texPath>Things/Building/Security/EA_AmpulometBase</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2,2)</drawSize><damageData><rect>(0.12,0.12,0.76,0.76)</rect></damageData></graphicData>
+    <uiIconPath>Things/Building/Security/EA_AmpulometGun</uiIconPath><uiIconScale>0.9</uiIconScale>
+    <minifiedDef>MinifiedThing</minifiedDef><altitudeLayer>Building</altitudeLayer><stealable>false</stealable><rotatable>true</rotatable><size>(2,2)</size>
+    <hasInteractionCell>true</hasInteractionCell><interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <passability>PassThroughOnly</passability><pathCost>44</pathCost><fillPercent>0.38</fillPercent><terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>Security</designationCategory><thingCategories><li>BuildingsSecurity</li></thingCategories><tickerType>Normal</tickerType>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <costList><Steel>100</Steel><WoodLog>30</WoodLog><ComponentIndustrial>3</ComponentIndustrial></costList>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints><Flammability>0.80</Flammability><WorkToBuild>5000</WorkToBuild>
+      <Mass>56</Mass><MarketValue>590</MarketValue><Beauty>-14</Beauty><ShootingAccuracyTurret>1</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <ai_combatDangerous>true</ai_combatDangerous><turretGunDef>EA_Gun_AmpulometTurret</turretGunDef>
+      <turretBurstWarmupTime>1.4</turretBurstWarmupTime><turretBurstCooldownTime>3.8</turretBurstCooldownTime>
+      <turretTopDrawSize>2.65</turretTopDrawSize><turretTopOffset>(0,0.03)</turretTopOffset>
+    </building>
+    <comps>
+      <li Class="CompProperties_Forbiddable"/><li Class="CompProperties_Mannable"><manWorkType>Violent</manWorkType></li>
+      <li Class="CompProperties_Refuelable">
+        <fuelLabel>125 mm chemical ampoules</fuelLabel><fuelGizmoLabel>ampoule rack</fuelGizmoLabel><outOfFuelMessage>Needs 125 mm ampoules</outOfFuelMessage>
+        <fuelFilter><thingDefs><li>EA_Ammo_125mmAmpoule</li></thingDefs></fuelFilter><fuelCapacity>8</fuelCapacity><fuelMultiplier>1</fuelMultiplier>
+        <initialFuelPercent>0</initialFuelPercent><autoRefuelPercent>0.5</autoRefuelPercent><showFuelGizmo>true</showFuelGizmo>
+        <minimumFueledThreshold>1</minimumFueledThreshold><consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed><fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
+      </li>
+    </comps>
+    <placeWorkers><li>ExperimentalArsenal.PlaceWorker_FieldEmplacementTop</li><li>PlaceWorker_PreventInteractionSpotOverlap</li></placeWorkers>
+    <researchPrerequisites><li>EA_SpecializedFirePositions</li></researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>EA_Gun_AmpulometTurret</defName>
+    <label>125 mm Ampulomet</label>
+    <description>A smoothbore chemical projector with selectable white-phosphorus and smoke payloads.</description>
+    <graphicData><texPath>Things/Building/Security/EA_AmpulometGun</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2.65,2.65)</drawSize></graphicData>
+    <statBases>
+      <AccuracyTouch>0.35</AccuracyTouch><AccuracyShort>0.69</AccuracyShort><AccuracyMedium>0.64</AccuracyMedium><AccuracyLong>0.42</AccuracyLong>
+      <RangedWeapon_Cooldown>3.8</RangedWeapon_Cooldown><Mass>31</Mass><Flammability>0</Flammability>
+    </statBases>
+    <verbs><li>
+      <verbClass>ExperimentalArsenal.Verb_Ampulomet</verbClass><defaultProjectile>EA_Projectile_AmpulometIncendiary</defaultProjectile>
+      <warmupTime>1.4</warmupTime><range>70</range><minRange>6</minRange><burstShotCount>1</burstShotCount>
+      <forcedMissRadius>2.5</forcedMissRadius><isMortar>true</isMortar><requireLineOfSight>false</requireLineOfSight>
+      <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+      <soundCast>Shot_IncendiaryLauncher</soundCast><soundCastTail>GunTail_Heavy</soundCastTail><muzzleFlashScale>9</muzzleFlashScale><consumeFuelPerShot>1</consumeFuelPerShot>
+    </li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_AmpulometIncendiary</defName><label>white-phosphorus ampoule</label>
+    <thingClass>ExperimentalArsenal.Projectile_AmpulometIncendiary</thingClass>
+    <graphicData><texPath>Things/Projectile/LauncherShot</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.6</drawSize></graphicData>
+    <projectile><damageDef>Flame</damageDef><damageAmountBase>16</damageAmountBase><armorPenetrationBase>0.12</armorPenetrationBase><stoppingPower>0.7</stoppingPower><speed>36</speed><explosionRadius>2.6</explosionRadius><flyOverhead>true</flyOverhead></projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_AmpulometSmoke</defName><label>smoke chemical ampoule</label>
+    <thingClass>ExperimentalArsenal.Projectile_AmpulometSmoke</thingClass>
+    <graphicData><texPath>Things/Projectile/LauncherShot</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.6</drawSize></graphicData>
+    <projectile><damageDef>Blunt</damageDef><damageAmountBase>1</damageAmountBase><armorPenetrationBase>0</armorPenetrationBase><stoppingPower>0.1</stoppingPower><speed>36</speed><flyOverhead>true</flyOverhead></projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="EtherealThingBase">
+    <defName>EA_WhitePhosphorusZone</defName>
+    <label>white-phosphorus burning zone</label>
+    <thingClass>ExperimentalArsenal.Thing_WhitePhosphorusZone</thingClass>
+    <tickerType>Normal</tickerType>
+  </ThingDef>
+</Defs>

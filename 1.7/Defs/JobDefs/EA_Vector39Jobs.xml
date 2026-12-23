@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>EA_ReloadVectorWeapon</defName>
+    <driverClass>ExperimentalArsenal.JobDriver_ReloadVector39</driverClass>
+    <reportString>reloading TargetB.</reportString>
+    <playerInterruptible>true</playerInterruptible>
+  </JobDef>
+</Defs>

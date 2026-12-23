@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Turret_TsarCannon.label>установка «Царь-пушка»</EA_Turret_TsarCannon.label>
+  <EA_Turret_TsarCannon.description>Боевая реконструкция монументальной 890-мм Царь-пушки. Огромная осадная бомба способна вскрыть укрепление или уничтожить плотную штурмовую группу, но для каждого выстрела требуется отдельный изготовленный снаряд и мучительно долгая перезарядка.</EA_Turret_TsarCannon.description>
+  <EA_Gun_TsarCannon.label>890-мм Царь-пушка</EA_Gun_TsarCannon.label>
+  <EA_Gun_TsarCannon.description>Монументальная гладкоствольная бомбарда, стреляющая огромными пороховыми осадными бомбами.</EA_Gun_TsarCannon.description>
+  <EA_Projectile_TsarSiegeBomb.label>890-мм осадная бомба</EA_Projectile_TsarSiegeBomb.label>
+
+  <EA_Turret_DardanellesGun.label>установка Дарданелльской бомбарды</EA_Turret_DardanellesGun.label>
+  <EA_Turret_DardanellesGun.description>Реконструированная 600-мм османская великая бомбарда из двух соединяемых резьбой бронзовых секций. Она точнее и быстрее Царь-пушки, концентрируя удар огромного снаряда на отдельной укреплённой позиции.</EA_Turret_DardanellesGun.description>
+  <EA_Gun_Dardanelles.label>600-мм Дарданелльская бомбарда</EA_Gun_Dardanelles.label>
+  <EA_Gun_Dardanelles.description>Двухсекционная бронзовая великая бомбарда для огромных окованных железом снарядов.</EA_Gun_Dardanelles.description>
+  <EA_Projectile_DardanellesShot.label>600-мм снаряд бомбарды</EA_Projectile_DardanellesShot.label>
+
+  <EA_Turret_MalletMortar.label>установка мортиры Маллета</EA_Turret_MalletMortar.label>
+  <EA_Turret_MalletMortar.description>Реконструированная 36-дюймовая сегментированная викторианская осадная мортира. Её медленный и неточный снаряд пересекает всё поле боя, после чего взрыв стирает укреплённое построение.</EA_Turret_MalletMortar.description>
+  <EA_Gun_MalletMortar.label>914-мм мортира Маллета</EA_Gun_MalletMortar.label>
+  <EA_Gun_MalletMortar.description>Сегментированная 36-дюймовая осадная мортира для доставки подавляющего взрывного снаряда через всё поле боя.</EA_Gun_MalletMortar.description>
+  <EA_Projectile_MalletShell.label>914-мм мортирный снаряд</EA_Projectile_MalletShell.label>
+</LanguageData>

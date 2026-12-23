@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_DroneProgram_Cleaning.label>программа уборки</EA_DroneProgram_Cleaning.label><EA_DroneProgram_Cleaning.description>Устанавливает датчики загрязнения, вращающиеся щётки и автономные алгоритмы уборки.</EA_DroneProgram_Cleaning.description>
+  <EA_DroneProgram_Hauling.label>программа переноса</EA_DroneProgram_Hauling.label><EA_DroneProgram_Hauling.description>Устанавливает распознавание грузов, маршрутизацию складов и складные грузовые захваты.</EA_DroneProgram_Hauling.description>
+  <EA_DroneProgram_Construction.label>строительная программа</EA_DroneProgram_Construction.label><EA_DroneProgram_Construction.description>Устанавливает компактный инструментальный манипулятор и алгоритмы строительства и ремонта.</EA_DroneProgram_Construction.description>
+  <EA_DroneProgram_Firefighting.label>программа пожаротушения</EA_DroneProgram_Firefighting.label><EA_DroneProgram_Firefighting.description>Устанавливает тепловые датчики, резервуар огнетушащей смеси и аварийные алгоритмы.</EA_DroneProgram_Firefighting.description>
+  <EA_DroneProgram_Guard.label>охранная программа</EA_DroneProgram_Guard.label><EA_DroneProgram_Guard.description>Устанавливает лёгкое оружие, распознавание угроз и доступ к прямому боевому управлению.</EA_DroneProgram_Guard.description>
+  <EA_DroneProgram_Hunting.label>охотничья программа</EA_DroneProgram_Hunting.label><EA_DroneProgram_Hunting.description>Устанавливает лёгкое точное оружие и алгоритмы преследования назначенных для охоты животных.</EA_DroneProgram_Hunting.description>
+</LanguageData>

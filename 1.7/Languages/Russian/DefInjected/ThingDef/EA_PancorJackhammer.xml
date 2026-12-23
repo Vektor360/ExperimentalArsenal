@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Gun_PancorJackhammer.label>Pancor Jackhammer</EA_Gun_PancorJackhammer.label>
+  <EA_Gun_PancorJackhammer.description>Крайне редкий автоматический дробовик bullpup со съёмным вращающимся барабаном на десять патронов. Три быстрых дробовых залпа создают стену дроби, способную остановить небронированную группу в тесном помещении, но оружие тяжёлое, почти бесполезно на расстоянии и плохо действует против серьёзной брони.</EA_Gun_PancorJackhammer.description>
+  <EA_Projectile_JackhammerShot.label>дробовой заряд Jackhammer</EA_Projectile_JackhammerShot.label>
+  <EA_Trap_JackhammerDrumMine.label>шрапнельная мина из барабана Jackhammer</EA_Trap_JackhammerDrumMine.label>
+  <EA_Trap_JackhammerDrumMine.description>Одноразовая нажимная мина из переделанного барабана Jackhammer. При срабатывании заряженные каморы выбрасывают осколки во все стороны. Мина эффективна против небронированной пехоты, но ненадёжна против тяжёлой брони.</EA_Trap_JackhammerDrumMine.description>
+</LanguageData>

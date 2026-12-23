@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>EA_PerimeterFragmentSuppression</defName>
+    <label>fragmentation suppression</label>
+    <description>Nearby programmable fragmentation bursts force this combatant to keep their head down.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <stages><li><statFactors><MoveSpeed>0.90</MoveSpeed><ShootingAccuracyPawn>0.85</ShootingAccuracyPawn><AimingDelayFactor>1.10</AimingDelayFactor></statFactors></li></stages>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>180</disappearsAfterTicks><showRemainingTime>true</showRemainingTime></li></comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>EA_PerimeterSensorDisruption</defName>
+    <label>fragment sensor disruption</label>
+    <description>Nearby fragments and blast debris briefly interfere with this mechanoid's targeting sensors.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <stages><li><statFactors><ShootingAccuracyPawn>0.92</ShootingAccuracyPawn></statFactors></li></stages>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>120</disappearsAfterTicks><showRemainingTime>true</showRemainingTime></li></comps>
+  </HediffDef>
+</Defs>

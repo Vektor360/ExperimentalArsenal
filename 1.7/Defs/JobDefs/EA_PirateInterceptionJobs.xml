@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>EA_OperatePirateInterceptionConsole</defName>
+    <driverClass>ExperimentalArsenal.JobDriver_OperatePirateInterceptionConsole</driverClass>
+    <reportString>searching for transport signals at TargetA.</reportString>
+    <checkOverrideOnDamage>Never</checkOverrideOnDamage>
+  </JobDef>
+</Defs>

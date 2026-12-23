@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Chimera_ModeCommand>Warhead: {0}</EA_Chimera_ModeCommand>
+  <EA_Chimera_ModeDescription>Current projectile configuration: {0}. Click to switch to {1}. Automatic analysis adds 0.25 seconds to aiming and can misidentify targets through smoke.</EA_Chimera_ModeDescription>
+  <EA_Chimera_CurrentMode>Adaptive warhead: {0}</EA_Chimera_CurrentMode>
+  <EA_Chimera_ModeAutomatic>automatic analysis</EA_Chimera_ModeAutomatic>
+  <EA_Chimera_ModeExpanding>expanding</EA_Chimera_ModeExpanding>
+  <EA_Chimera_ModePenetrator>armor-piercing penetrator</EA_Chimera_ModePenetrator>
+</LanguageData>

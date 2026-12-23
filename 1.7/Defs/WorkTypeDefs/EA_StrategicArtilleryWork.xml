@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorkTypeDef>
+    <defName>EA_StrategicArtillery</defName>
+    <labelShort>strategic artillery</labelShort>
+    <pawnLabel>Strategic artillery crew</pawnLabel>
+    <gerundLabel>operating strategic artillery</gerundLabel>
+    <description>Load, aim and operate super-heavy artillery assigned a strategic fire mission. Crews work in shifts and leave the position when they need food or sleep.</description>
+    <verb>Operate</verb>
+    <naturalPriority>410</naturalPriority>
+    <alwaysStartActive>true</alwaysStartActive>
+    <requireCapableColonist>true</requireCapableColonist>
+    <relevantSkills><li>Shooting</li><li>Construction</li></relevantSkills>
+    <workTags><li>Violent</li><li>AllWork</li></workTags>
+  </WorkTypeDef>
+
+  <WorkGiverDef>
+    <defName>EA_OperateStrategicArtilleryWorkGiver</defName>
+    <label>operate strategic artillery</label>
+    <giverClass>ExperimentalArsenal.WorkGiver_StrategicArtillery</giverClass>
+    <workType>EA_StrategicArtillery</workType>
+    <priorityInType>100</priorityInType>
+    <verb>operate</verb>
+    <gerund>operating</gerund>
+    <scanThings>true</scanThings>
+    <directOrderable>true</directOrderable>
+  </WorkGiverDef>
+</Defs>

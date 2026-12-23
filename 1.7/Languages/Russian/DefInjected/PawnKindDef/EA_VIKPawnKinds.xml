@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_VIK_Engineer.label>полевой инженер ВИК</EA_VIK_Engineer.label><EA_VIK_Quartermaster.label>контрактный квартирмейстер ВИК</EA_VIK_Quartermaster.label>
+  <EA_VIK_Security.label>сотрудник охраны ВИК</EA_VIK_Security.label><EA_VIK_HeavySecurity.label>бронированный контрактник ВИК</EA_VIK_HeavySecurity.label>
+  <EA_VIK_SectorDirector.label>директор сектора ВИК</EA_VIK_SectorDirector.label>
+  <EA_VIK_LogisticsDrone.label>логистический дрон ВИК «Бизон»</EA_VIK_LogisticsDrone.label><EA_VIK_EngineeringDrone.label>инженерный дрон ВИК «Атлас»</EA_VIK_EngineeringDrone.label>
+  <EA_VIK_CombatDrone.label>боевой дрон ВИК «Бастион»</EA_VIK_CombatDrone.label><EA_VIK_DefenseDrone.label>оборонительный дрон ВИК «Маяк»</EA_VIK_DefenseDrone.label>
+</LanguageData>

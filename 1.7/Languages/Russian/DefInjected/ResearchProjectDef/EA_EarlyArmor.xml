@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EA_TrenchArmor.label>Окопная броня</EA_TrenchArmor.label>
+  <EA_TrenchArmor.description>Опытный комплект Брюстера времён Первой мировой войны. В кузнице можно изготовить тяжёлый стальной нагрудник и шлем по отдельности. Комплект подходит для удержания позиции, но сильно замедляет бойца.</EA_TrenchArmor.description>
+  <EA_AssaultArmor.label>Штурмовая броня</EA_AssaultArmor.label>
+  <EA_AssaultArmor.description>Образцы Второй мировой войны для подвижной пехоты. На механическом станке можно изготовить стальной нагрудник СН-42 или опытный жилет T62E1 с защитой шеи.</EA_AssaultArmor.description>
+</LanguageData>

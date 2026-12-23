@@ -1,0 +1,2412 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Vulcan</defName>
+    <label>large matrix Vulcan</label>
+    <description>Smelts a nearby slag chunk into 12 steel every 2500 ticks.</description>
+    <matrixId>Vulcan</matrixId>
+    <moduleDef>EA_DroneProgramModule_Vulcan</moduleDef>
+    <largeProgram>true</largeProgram>
+    <functions>PrecisionAssembly</functions>
+    <skill>Crafting</skill>
+    <skillLevel>14</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Vulcan</defName>
+    <label>large matrix Vulcan</label>
+    <description>Smelts a nearby slag chunk into 12 steel every 2500 ticks.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,165,80)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>2100</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>1</EA_NeuralProcessor>
+      <EA_Microprocessor>3</EA_Microprocessor>
+      <EA_Servo>4</EA_Servo>
+      <ComponentSpacer>1</ComponentSpacer>
+      <Steel>20</Steel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_SpecializedDroneWorkMatrices</researchPrerequisite>
+      <workAmount>7200</workAmount>
+      <researchPrerequisites>
+        <li>EA_IndustryAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Vulcan</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Smith</defName>
+    <label>large matrix Smith</label>
+    <description>Queues components, medicine and electronics using nearby supplies.</description>
+    <matrixId>Smith</matrixId>
+    <moduleDef>EA_DroneProgramModule_Smith</moduleDef>
+    <largeProgram>true</largeProgram>
+    <functions>PrecisionAssembly Hauling</functions>
+    <skill>Crafting</skill>
+    <skillLevel>16</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Smith</defName>
+    <label>large matrix Smith</label>
+    <description>Queues components, medicine and electronics using nearby supplies.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,165,80)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>2100</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>1</EA_NeuralProcessor>
+      <EA_Microprocessor>5</EA_Microprocessor>
+      <EA_Servo>4</EA_Servo>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_SpecializedDroneWorkMatrices</researchPrerequisite>
+      <workAmount>7200</workAmount>
+      <researchPrerequisites>
+        <li>EA_IndustryAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Smith</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Driller</defName>
+    <label>large matrix Driller</label>
+    <description>Extracts a revealed deep deposit under the stationary drone.</description>
+    <matrixId>Driller</matrixId>
+    <moduleDef>EA_DroneProgramModule_Driller</moduleDef>
+    <largeProgram>true</largeProgram>
+    <functions>Mining</functions>
+    <skill>Mining</skill>
+    <skillLevel>16</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Driller</defName>
+    <label>large matrix Driller</label>
+    <description>Extracts a revealed deep deposit under the stationary drone.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,165,80)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>2100</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>1</EA_NeuralProcessor>
+      <EA_Microprocessor>3</EA_Microprocessor>
+      <EA_Servo>6</EA_Servo>
+      <ComponentSpacer>1</ComponentSpacer>
+      <Plasteel>6</Plasteel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_SpecializedDroneWorkMatrices</researchPrerequisite>
+      <workAmount>7200</workAmount>
+      <researchPrerequisites>
+        <li>EA_IndustryAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Driller</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Demeter</defName>
+    <label>large matrix Demeter</label>
+    <description>Sowing, harvesting, hauling and crop growth support.</description>
+    <matrixId>Demeter</matrixId>
+    <moduleDef>EA_DroneProgramModule_Demeter</moduleDef>
+    <largeProgram>true</largeProgram>
+    <functions>Agronomy Hauling</functions>
+    <skill>Plants</skill>
+    <skillLevel>16</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Demeter</defName>
+    <label>large matrix Demeter</label>
+    <description>Sowing, harvesting, hauling and crop growth support.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,165,80)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>2100</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>1</EA_NeuralProcessor>
+      <EA_Microprocessor>5</EA_Microprocessor>
+      <EA_Servo>5</EA_Servo>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_Agro</researchPrerequisite>
+      <workAmount>7200</workAmount>
+      <researchPrerequisites>
+        <li>EA_IndustryAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Demeter</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Thunder</defName>
+    <label>large matrix Thunder</label>
+    <description>Fires a nearby high-explosive shell at a selected cell within 60 tiles.</description>
+    <matrixId>Thunder</matrixId>
+    <moduleDef>EA_DroneProgramModule_Thunder</moduleDef>
+    <largeProgram>true</largeProgram>
+    <functions>TargetDesignation</functions>
+    <skill>Shooting</skill>
+    <skillLevel>14</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Thunder</defName>
+    <label>large matrix Thunder</label>
+    <description>Fires a nearby high-explosive shell at a selected cell within 60 tiles.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,165,80)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>2100</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>1</EA_NeuralProcessor>
+      <EA_Microprocessor>6</EA_Microprocessor>
+      <ComponentSpacer>1</ComponentSpacer>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <Plasteel>6</Plasteel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_TacticalDronePrograms</researchPrerequisite>
+      <workAmount>7200</workAmount>
+      <researchPrerequisites>
+        <li>EA_CombatAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Thunder</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Fortress</defName>
+    <label>large matrix Fortress</label>
+    <description>Intercepts projectiles and reduces bullet damage around allies.</description>
+    <matrixId>Fortress</matrixId>
+    <moduleDef>EA_DroneProgramModule_Fortress</moduleDef>
+    <largeProgram>true</largeProgram>
+    <functions>VIKUmbrellaDefense</functions>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Fortress</defName>
+    <label>large matrix Fortress</label>
+    <description>Intercepts projectiles and reduces bullet damage around allies.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,165,80)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>2100</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>1</EA_NeuralProcessor>
+      <EA_Microprocessor>4</EA_Microprocessor>
+      <ComponentSpacer>1</ComponentSpacer>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Plasteel>8</Plasteel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_Defense</researchPrerequisite>
+      <workAmount>7200</workAmount>
+      <researchPrerequisites>
+        <li>EA_CombatAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Fortress</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Predator</defName>
+    <label>large matrix Predator</label>
+    <description>Switches between assault and support fire according to nearby threats.</description>
+    <matrixId>Predator</matrixId>
+    <moduleDef>EA_DroneProgramModule_Predator</moduleDef>
+    <largeProgram>true</largeProgram>
+    <functions>VIKCerberus</functions>
+    <skill>Shooting</skill>
+    <skillLevel>16</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Predator</defName>
+    <label>large matrix Predator</label>
+    <description>Switches between assault and support fire according to nearby threats.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,165,80)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>2100</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>1</EA_NeuralProcessor>
+      <EA_Microprocessor>5</EA_Microprocessor>
+      <ComponentSpacer>1</ComponentSpacer>
+      <EA_Servo>4</EA_Servo>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_TacticalDronePrograms</researchPrerequisite>
+      <workAmount>7200</workAmount>
+      <researchPrerequisites>
+        <li>EA_CombatAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Predator</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Swarm</defName>
+    <label>large matrix Swarm</label>
+    <description>Builds up to four combat microdrones from steel and components.</description>
+    <matrixId>Swarm</matrixId>
+    <moduleDef>EA_DroneProgramModule_Swarm</moduleDef>
+    <largeProgram>true</largeProgram>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Swarm</defName>
+    <label>large matrix Swarm</label>
+    <description>Builds up to four combat microdrones from steel and components.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,165,80)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>2100</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>1</EA_NeuralProcessor>
+      <EA_Microprocessor>8</EA_Microprocessor>
+      <EA_Servo>6</EA_Servo>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_Tactics</researchPrerequisite>
+      <workAmount>7200</workAmount>
+      <researchPrerequisites>
+        <li>EA_CombatAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Swarm</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Hippocrates</defName>
+    <label>large matrix Hippocrates</label>
+    <description>Rescue and automated field treatment with optional medicine.</description>
+    <matrixId>Hippocrates</matrixId>
+    <moduleDef>EA_DroneProgramModule_Hippocrates</moduleDef>
+    <largeProgram>true</largeProgram>
+    <functions>VIKEmergencyMedical</functions>
+    <skill>Medicine</skill>
+    <skillLevel>17</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Hippocrates</defName>
+    <label>large matrix Hippocrates</label>
+    <description>Rescue and automated field treatment with optional medicine.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,165,80)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>2100</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>1</EA_NeuralProcessor>
+      <EA_Microprocessor>6</EA_Microprocessor>
+      <ComponentSpacer>1</ComponentSpacer>
+      <Gold>8</Gold>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_DroneFieldSupportProtocols</researchPrerequisite>
+      <workAmount>7200</workAmount>
+      <researchPrerequisites>
+        <li>EA_IndustryAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Hippocrates</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Rescuer</defName>
+    <label>large matrix Rescuer</label>
+    <description>Rescue, firefighting and emergency repairs.</description>
+    <matrixId>Rescuer</matrixId>
+    <moduleDef>EA_DroneProgramModule_Rescuer</moduleDef>
+    <largeProgram>true</largeProgram>
+    <functions>Evacuation Firefighting Construction</functions>
+    <skill>Construction</skill>
+    <skillLevel>14</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Rescuer</defName>
+    <label>large matrix Rescuer</label>
+    <description>Rescue, firefighting and emergency repairs.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,165,80)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>2100</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>1</EA_NeuralProcessor>
+      <EA_Microprocessor>4</EA_Microprocessor>
+      <EA_Servo>6</EA_Servo>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_DroneFieldSupportProtocols</researchPrerequisite>
+      <workAmount>7200</workAmount>
+      <researchPrerequisites>
+        <li>EA_IndustryAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Rescuer</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Convoy</defName>
+    <label>large matrix Convoy</label>
+    <description>Adds 300 carrying capacity and preserves food in inventory.</description>
+    <matrixId>Convoy</matrixId>
+    <moduleDef>EA_DroneProgramModule_Convoy</moduleDef>
+    <largeProgram>true</largeProgram>
+    <functions>Hauling</functions>
+    <effectHediff>EA_MX_Convoy</effectHediff>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <HediffDef>
+    <defName>EA_MX_Convoy</defName>
+    <label>Convoy</label>
+    <description>Installed matrix modifier.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <statOffsets>
+          <CarryingCapacity>300</CarryingCapacity>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Convoy</defName>
+    <label>large matrix Convoy</label>
+    <description>Adds 300 carrying capacity and preserves food in inventory.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,165,80)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>2100</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>1</EA_NeuralProcessor>
+      <EA_Microprocessor>4</EA_Microprocessor>
+      <EA_Servo>6</EA_Servo>
+      <ComponentSpacer>1</ComponentSpacer>
+      <Steel>20</Steel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_BasicDronePrograms</researchPrerequisite>
+      <workAmount>7200</workAmount>
+      <researchPrerequisites>
+        <li>EA_IndustryAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Convoy</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Mechanic</defName>
+    <label>large matrix Mechanic</label>
+    <description>Repairs machines. Replacing a lost outer part costs a component.</description>
+    <matrixId>Mechanic</matrixId>
+    <moduleDef>EA_DroneProgramModule_Mechanic</moduleDef>
+    <largeProgram>true</largeProgram>
+    <functions>Construction</functions>
+    <skill>Construction</skill>
+    <skillLevel>16</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Mechanic</defName>
+    <label>large matrix Mechanic</label>
+    <description>Repairs machines. Replacing a lost outer part costs a component.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,165,80)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>2100</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>1</EA_NeuralProcessor>
+      <EA_Microprocessor>3</EA_Microprocessor>
+      <EA_Servo>6</EA_Servo>
+      <ComponentSpacer>1</ComponentSpacer>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_Diagnostics</researchPrerequisite>
+      <workAmount>7200</workAmount>
+      <researchPrerequisites>
+        <li>EA_IndustryAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Mechanic</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Factory</defName>
+    <label>titan matrix Factory</label>
+    <description>Three parallel production queues including small chassis.</description>
+    <matrixId>Factory</matrixId>
+    <moduleDef>EA_DroneProgramModule_Factory</moduleDef>
+    <titanProgram>true</titanProgram>
+    <functions>PrecisionAssembly Hauling</functions>
+    <skill>Crafting</skill>
+    <skillLevel>18</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Factory</defName>
+    <label>titan matrix Factory</label>
+    <description>Three parallel production queues including small chassis.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(208,139,240)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>16</Mass>
+      <MarketValue>6300</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>3</EA_NeuralProcessor>
+      <EA_Microprocessor>6</EA_Microprocessor>
+      <EA_Servo>8</EA_Servo>
+      <ComponentSpacer>2</ComponentSpacer>
+      <ComponentIndustrial>8</ComponentIndustrial>
+      <Steel>90</Steel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_SpecializedDroneWorkMatrices</researchPrerequisite>
+      <workAmount>14000</workAmount>
+      <researchPrerequisites>
+        <li>EA_SuperAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Factory</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Bastion</defName>
+    <label>titan matrix Bastion</label>
+    <description>Deploys four automated firing sectors, protection and interception.</description>
+    <matrixId>Bastion</matrixId>
+    <moduleDef>EA_DroneProgramModule_Bastion</moduleDef>
+    <titanProgram>true</titanProgram>
+    <functions>VIKUmbrellaDefense</functions>
+    <skill>Shooting</skill>
+    <skillLevel>16</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Bastion</defName>
+    <label>titan matrix Bastion</label>
+    <description>Deploys four automated firing sectors, protection and interception.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(208,139,240)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>16</Mass>
+      <MarketValue>6300</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>3</EA_NeuralProcessor>
+      <EA_Microprocessor>10</EA_Microprocessor>
+      <EA_Servo>6</EA_Servo>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Plasteel>30</Plasteel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_Defense</researchPrerequisite>
+      <workAmount>14000</workAmount>
+      <researchPrerequisites>
+        <li>EA_SuperAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Bastion</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Hive</defName>
+    <label>titan matrix Hive</label>
+    <description>Build up to 12 microdrones with five selectable roles.</description>
+    <matrixId>Hive</matrixId>
+    <moduleDef>EA_DroneProgramModule_Hive</moduleDef>
+    <titanProgram>true</titanProgram>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Hive</defName>
+    <label>titan matrix Hive</label>
+    <description>Build up to 12 microdrones with five selectable roles.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(208,139,240)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>16</Mass>
+      <MarketValue>6300</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>3</EA_NeuralProcessor>
+      <EA_Microprocessor>15</EA_Microprocessor>
+      <EA_Servo>10</EA_Servo>
+      <ComponentSpacer>3</ComponentSpacer>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_Tactics</researchPrerequisite>
+      <workAmount>14000</workAmount>
+      <researchPrerequisites>
+        <li>EA_SuperAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Hive</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Hospital</defName>
+    <label>titan matrix Hospital</label>
+    <description>Treats up to four nearby patients each cycle and enables rescue.</description>
+    <matrixId>Hospital</matrixId>
+    <moduleDef>EA_DroneProgramModule_Hospital</moduleDef>
+    <titanProgram>true</titanProgram>
+    <functions>VIKEmergencyMedical</functions>
+    <skill>Medicine</skill>
+    <skillLevel>19</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Hospital</defName>
+    <label>titan matrix Hospital</label>
+    <description>Treats up to four nearby patients each cycle and enables rescue.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(208,139,240)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>16</Mass>
+      <MarketValue>6300</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>3</EA_NeuralProcessor>
+      <EA_Microprocessor>12</EA_Microprocessor>
+      <EA_Servo>8</EA_Servo>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Gold>20</Gold>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_DroneFieldSupportProtocols</researchPrerequisite>
+      <workAmount>14000</workAmount>
+      <researchPrerequisites>
+        <li>EA_SuperAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Hospital</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Colony</defName>
+    <label>titan matrix Colonizer</label>
+    <description>Supplies batteries, charging, communication and construction.</description>
+    <matrixId>Colony</matrixId>
+    <moduleDef>EA_DroneProgramModule_Colony</moduleDef>
+    <titanProgram>true</titanProgram>
+    <functions>MobileCharging Firefighting Construction Hauling</functions>
+    <skill>Construction</skill>
+    <skillLevel>17</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Colony</defName>
+    <label>titan matrix Colonizer</label>
+    <description>Supplies batteries, charging, communication and construction.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(208,139,240)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>16</Mass>
+      <MarketValue>6300</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>3</EA_NeuralProcessor>
+      <EA_Microprocessor>10</EA_Microprocessor>
+      <EA_Servo>14</EA_Servo>
+      <ComponentSpacer>3</ComponentSpacer>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_Construction</researchPrerequisite>
+      <workAmount>14000</workAmount>
+      <researchPrerequisites>
+        <li>EA_SuperAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Colony</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Quarry</defName>
+    <label>titan matrix Quarry</label>
+    <description>Scans and drills up to three nearby deposits.</description>
+    <matrixId>Quarry</matrixId>
+    <moduleDef>EA_DroneProgramModule_Quarry</moduleDef>
+    <titanProgram>true</titanProgram>
+    <functions>Mining Hauling</functions>
+    <skill>Mining</skill>
+    <skillLevel>18</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Quarry</defName>
+    <label>titan matrix Quarry</label>
+    <description>Scans and drills up to three nearby deposits.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(208,139,240)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>16</Mass>
+      <MarketValue>6300</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>3</EA_NeuralProcessor>
+      <EA_Microprocessor>6</EA_Microprocessor>
+      <EA_Servo>16</EA_Servo>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Plasteel>12</Plasteel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_SpecializedDroneWorkMatrices</researchPrerequisite>
+      <workAmount>14000</workAmount>
+      <researchPrerequisites>
+        <li>EA_SuperAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Quarry</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Citadel</defName>
+    <label>titan matrix Citadel</label>
+    <description>Adds four command points, relay coverage and targeting.</description>
+    <matrixId>Citadel</matrixId>
+    <moduleDef>EA_DroneProgramModule_Citadel</moduleDef>
+    <titanProgram>true</titanProgram>
+    <functions>VIKFieldDispatcher</functions>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Citadel</defName>
+    <label>titan matrix Citadel</label>
+    <description>Adds four command points, relay coverage and targeting.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(208,139,240)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>16</Mass>
+      <MarketValue>6300</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>3</EA_NeuralProcessor>
+      <EA_Microprocessor>12</EA_Microprocessor>
+      <EA_Servo>8</EA_Servo>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Plasteel>25</Plasteel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_Defense</researchPrerequisite>
+      <workAmount>14000</workAmount>
+      <researchPrerequisites>
+        <li>EA_SuperAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Citadel</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Armory</defName>
+    <label>titan matrix Arsenal</label>
+    <description>Switch assault, heavy and six-mount support modes with ammunition.</description>
+    <matrixId>Armory</matrixId>
+    <moduleDef>EA_DroneProgramModule_Armory</moduleDef>
+    <titanProgram>true</titanProgram>
+    <functions>Guard</functions>
+    <skill>Shooting</skill>
+    <skillLevel>18</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Armory</defName>
+    <label>titan matrix Arsenal</label>
+    <description>Switch assault, heavy and six-mount support modes with ammunition.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(208,139,240)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>16</Mass>
+      <MarketValue>6300</MarketValue>
+    </statBases>
+    <costList Inherit="False">
+      <EA_NeuralProcessor>3</EA_NeuralProcessor>
+      <EA_Microprocessor>8</EA_Microprocessor>
+      <EA_Servo>10</EA_Servo>
+      <ComponentSpacer>3</ComponentSpacer>
+      <ComponentIndustrial>8</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_TacticalDronePrograms</researchPrerequisite>
+      <workAmount>14000</workAmount>
+      <researchPrerequisites>
+        <li>EA_SuperAI</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Armory</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKAntHill</defName>
+    <label>MEC small matrix Anthill</label>
+    <description>Hauls, cleans and fights fires.</description>
+    <matrixId>VIKAntHill</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKAntHill</moduleDef>
+    <functions>Hauling Cleaning Firefighting</functions>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKAntHill</defName>
+    <label>MEC small matrix Anthill</label>
+    <description>Hauls, cleans and fights fires.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,244,188)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>1</Mass>
+      <MarketValue>1400</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKAntHill</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKMaster</defName>
+    <label>MEC small matrix Master</label>
+    <description>Construction and crafting 12.</description>
+    <matrixId>VIKMaster</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKMaster</moduleDef>
+    <functions>Construction PrecisionAssembly</functions>
+    <corporate>true</corporate>
+    <skill>Construction</skill>
+    <skillLevel>12</skillLevel>
+    <secondarySkill>Crafting</secondarySkill>
+    <secondarySkillLevel>12</secondarySkillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKMaster</defName>
+    <label>MEC small matrix Master</label>
+    <description>Construction and crafting 12.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,244,188)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>1</Mass>
+      <MarketValue>1400</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKMaster</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKGeologist</defName>
+    <label>MEC small matrix Geologist</label>
+    <description>Mining 14 and deep prospecting.</description>
+    <matrixId>VIKGeologist</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKGeologist</moduleDef>
+    <functions>Mining</functions>
+    <corporate>true</corporate>
+    <skill>Mining</skill>
+    <skillLevel>14</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKGeologist</defName>
+    <label>MEC small matrix Geologist</label>
+    <description>Mining 14 and deep prospecting.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,244,188)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>1</Mass>
+      <MarketValue>1400</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKGeologist</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKGardener</defName>
+    <label>MEC small matrix Gardener</label>
+    <description>Plants 14 and extra harvest yield.</description>
+    <matrixId>VIKGardener</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKGardener</moduleDef>
+    <functions>Agronomy</functions>
+    <corporate>true</corporate>
+    <skill>Plants</skill>
+    <skillLevel>14</skillLevel>
+    <effectHediff>EA_MX_VIKGardener</effectHediff>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <HediffDef>
+    <defName>EA_MX_VIKGardener</defName>
+    <label>VIKGardener</label>
+    <description>Installed matrix modifier.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <statFactors>
+          <PlantHarvestYield>1.2</PlantHarvestYield>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKGardener</defName>
+    <label>MEC small matrix Gardener</label>
+    <description>Plants 14 and extra harvest yield.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,244,188)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>1</Mass>
+      <MarketValue>1400</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKGardener</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKMarksman</defName>
+    <label>MEC small matrix Marksman</label>
+    <description>Shooting 13 with priority targeting.</description>
+    <matrixId>VIKMarksman</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKMarksman</moduleDef>
+    <functions>VIKCerberus</functions>
+    <corporate>true</corporate>
+    <skill>Shooting</skill>
+    <skillLevel>13</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKMarksman</defName>
+    <label>MEC small matrix Marksman</label>
+    <description>Shooting 13 with priority targeting.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,244,188)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>1</Mass>
+      <MarketValue>1400</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKMarksman</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKOrderly</defName>
+    <label>MEC small matrix Orderly</label>
+    <description>Medicine 12, tending and rescue.</description>
+    <matrixId>VIKOrderly</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKOrderly</moduleDef>
+    <functions>FieldMedic Evacuation</functions>
+    <corporate>true</corporate>
+    <skill>Medicine</skill>
+    <skillLevel>12</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKOrderly</defName>
+    <label>MEC small matrix Orderly</label>
+    <description>Medicine 12, tending and rescue.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,244,188)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>1</Mass>
+      <MarketValue>1400</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKOrderly</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKCapacitor</defName>
+    <label>MEC small matrix Capacitor</label>
+    <description>Extra energy buffer of 60%.</description>
+    <matrixId>VIKCapacitor</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKCapacitor</moduleDef>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKCapacitor</defName>
+    <label>MEC small matrix Capacitor</label>
+    <description>Extra energy buffer of 60%.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,244,188)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>1</Mass>
+      <MarketValue>1400</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKCapacitor</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKEconomy</defName>
+    <label>MEC small matrix Economizer</label>
+    <description>Reduces baseline energy use by 35%.</description>
+    <matrixId>VIKEconomy</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKEconomy</moduleDef>
+    <corporate>true</corporate>
+    <effectHediff>EA_MX_VIKEconomy</effectHediff>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <HediffDef>
+    <defName>EA_MX_VIKEconomy</defName>
+    <label>VIKEconomy</label>
+    <description>Installed matrix modifier.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <statFactors>
+          <MechEnergyUsageFactor>0.65</MechEnergyUsageFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKEconomy</defName>
+    <label>MEC small matrix Economizer</label>
+    <description>Reduces baseline energy use by 35%.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,244,188)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>1</Mass>
+      <MarketValue>1400</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKEconomy</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKFalcon</defName>
+    <label>MEC small matrix Falcon</label>
+    <description>Improves accuracy and detection.</description>
+    <matrixId>VIKFalcon</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKFalcon</moduleDef>
+    <functions>TargetDesignation</functions>
+    <corporate>true</corporate>
+    <effectHediff>EA_MX_VIKFalcon</effectHediff>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <HediffDef>
+    <defName>EA_MX_VIKFalcon</defName>
+    <label>VIKFalcon</label>
+    <description>Installed matrix modifier.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <statOffsets>
+          <ShootingAccuracyPawn>3</ShootingAccuracyPawn>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKFalcon</defName>
+    <label>MEC small matrix Falcon</label>
+    <description>Improves accuracy and detection.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,244,188)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>1</Mass>
+      <MarketValue>1400</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKFalcon</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKRegen</defName>
+    <label>MEC small matrix Regenerator</label>
+    <description>Trades charge for slow hull repairs.</description>
+    <matrixId>VIKRegen</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKRegen</moduleDef>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKRegen</defName>
+    <label>MEC small matrix Regenerator</label>
+    <description>Trades charge for slow hull repairs.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,244,188)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>1</Mass>
+      <MarketValue>1400</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKRegen</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKBoost</defName>
+    <label>MEC small matrix Afterburner</label>
+    <description>40% faster movement with extra energy consumption.</description>
+    <matrixId>VIKBoost</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKBoost</moduleDef>
+    <corporate>true</corporate>
+    <effectHediff>EA_MX_VIKBoost</effectHediff>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <HediffDef>
+    <defName>EA_MX_VIKBoost</defName>
+    <label>VIKBoost</label>
+    <description>Installed matrix modifier.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <statFactors>
+          <MoveSpeed>1.4</MoveSpeed>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKBoost</defName>
+    <label>MEC small matrix Afterburner</label>
+    <description>40% faster movement with extra energy consumption.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,244,188)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>1</Mass>
+      <MarketValue>1400</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKBoost</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKReserve</defName>
+    <label>MEC small matrix Reserve</label>
+    <description>Emergency reserve resets after recharging.</description>
+    <matrixId>VIKReserve</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKReserve</moduleDef>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKReserve</defName>
+    <label>MEC small matrix Reserve</label>
+    <description>Emergency reserve resets after recharging.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,244,188)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>1</Mass>
+      <MarketValue>1400</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKReserve</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKChameleon</defName>
+    <label>MEC medium matrix Chameleon</label>
+    <description>Adapts to repeated damage of the same kind.</description>
+    <matrixId>VIKChameleon</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKChameleon</moduleDef>
+    <mediumProgram>true</mediumProgram>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKChameleon</defName>
+    <label>MEC medium matrix Chameleon</label>
+    <description>Adapts to repeated damage of the same kind.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(248,216,155)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>4</Mass>
+      <MarketValue>3200</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKChameleon</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKParasite</defName>
+    <label>MEC medium matrix Parasite</label>
+    <description>Redirects an enemy mechanoid against its allies for 1800 ticks.</description>
+    <matrixId>VIKParasite</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKParasite</moduleDef>
+    <mediumProgram>true</mediumProgram>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKParasite</defName>
+    <label>MEC medium matrix Parasite</label>
+    <description>Redirects an enemy mechanoid against its allies for 1800 ticks.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(248,216,155)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>4</Mass>
+      <MarketValue>3200</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKParasite</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKSymbiont</defName>
+    <label>MEC medium matrix Symbiont</label>
+    <description>Pair with another drone to share energy and small module functions.</description>
+    <matrixId>VIKSymbiont</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKSymbiont</moduleDef>
+    <mediumProgram>true</mediumProgram>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKSymbiont</defName>
+    <label>MEC medium matrix Symbiont</label>
+    <description>Pair with another drone to share energy and small module functions.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(248,216,155)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>4</Mass>
+      <MarketValue>3200</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKSymbiont</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKPhoenix</defName>
+    <label>MEC medium matrix Phoenix</label>
+    <description>Burns out to avert a critical hit and repair the hull.</description>
+    <matrixId>VIKPhoenix</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKPhoenix</moduleDef>
+    <mediumProgram>true</mediumProgram>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKPhoenix</defName>
+    <label>MEC medium matrix Phoenix</label>
+    <description>Burns out to avert a critical hit and repair the hull.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(248,216,155)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>4</Mass>
+      <MarketValue>3200</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKPhoenix</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKGravity</defName>
+    <label>MEC medium matrix Graviton</label>
+    <description>Pulls a pawn or item from up to 16 tiles.</description>
+    <matrixId>VIKGravity</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKGravity</moduleDef>
+    <mediumProgram>true</mediumProgram>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKGravity</defName>
+    <label>MEC medium matrix Graviton</label>
+    <description>Pulls a pawn or item from up to 16 tiles.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(248,216,155)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>4</Mass>
+      <MarketValue>3200</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKGravity</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKSentinel</defName>
+    <label>MEC medium matrix Sentinel</label>
+    <description>Follows a chosen ally and intercepts threats.</description>
+    <matrixId>VIKSentinel</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKSentinel</moduleDef>
+    <mediumProgram>true</mediumProgram>
+    <functions>Guard Interceptor</functions>
+    <corporate>true</corporate>
+    <skill>Shooting</skill>
+    <skillLevel>14</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKSentinel</defName>
+    <label>MEC medium matrix Sentinel</label>
+    <description>Follows a chosen ally and intercepts threats.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(248,216,155)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>4</Mass>
+      <MarketValue>3200</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKSentinel</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKMole</defName>
+    <label>MEC medium matrix Mole</label>
+    <description>Burrows up to 18 tiles through obstacles.</description>
+    <matrixId>VIKMole</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKMole</moduleDef>
+    <mediumProgram>true</mediumProgram>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKMole</defName>
+    <label>MEC medium matrix Mole</label>
+    <description>Burrows up to 18 tiles through obstacles.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(248,216,155)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>4</Mass>
+      <MarketValue>3200</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKMole</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKMirror</defName>
+    <label>MEC medium matrix Mirror</label>
+    <description>Projects two temporary decoys.</description>
+    <matrixId>VIKMirror</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKMirror</moduleDef>
+    <mediumProgram>true</mediumProgram>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKMirror</defName>
+    <label>MEC medium matrix Mirror</label>
+    <description>Projects two temporary decoys.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(248,216,155)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>4</Mass>
+      <MarketValue>3200</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKMirror</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKNemesis</defName>
+    <label>MEC large matrix Nemesis</label>
+    <description>Analyses threats and coordinates allied fire.</description>
+    <matrixId>VIKNemesis</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKNemesis</moduleDef>
+    <largeProgram>true</largeProgram>
+    <functions>TargetDesignation VIKCerberus</functions>
+    <corporate>true</corporate>
+    <skill>Shooting</skill>
+    <skillLevel>17</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKNemesis</defName>
+    <label>MEC large matrix Nemesis</label>
+    <description>Analyses threats and coordinates allied fire.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,183,116)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>7600</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKNemesis</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKReplica</defName>
+    <label>MEC large matrix Replicator</label>
+    <description>Copies functions of a nearby small or medium module for 6000 ticks.</description>
+    <matrixId>VIKReplica</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKReplica</moduleDef>
+    <largeProgram>true</largeProgram>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKReplica</defName>
+    <label>MEC large matrix Replicator</label>
+    <description>Copies functions of a nearby small or medium module for 6000 ticks.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,183,116)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>7600</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKReplica</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKPandora</defName>
+    <label>MEC large matrix Pandora</label>
+    <description>Extracts a combat profile from a mechanoid corpse.</description>
+    <matrixId>VIKPandora</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKPandora</moduleDef>
+    <largeProgram>true</largeProgram>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKPandora</defName>
+    <label>MEC large matrix Pandora</label>
+    <description>Extracts a combat profile from a mechanoid corpse.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,183,116)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>7600</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKPandora</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKAtlas</defName>
+    <label>MEC large matrix Atlas</label>
+    <description>Transfers an item or drone to another Atlas on this map.</description>
+    <matrixId>VIKAtlas</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKAtlas</moduleDef>
+    <largeProgram>true</largeProgram>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKAtlas</defName>
+    <label>MEC large matrix Atlas</label>
+    <description>Transfers an item or drone to another Atlas on this map.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,183,116)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>7600</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKAtlas</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKForge</defName>
+    <label>MEC large matrix Hephaestus</label>
+    <description>Produces components and repairs damaged machines.</description>
+    <matrixId>VIKForge</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKForge</moduleDef>
+    <largeProgram>true</largeProgram>
+    <functions>PrecisionAssembly</functions>
+    <corporate>true</corporate>
+    <skill>Crafting</skill>
+    <skillLevel>18</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKForge</defName>
+    <label>MEC large matrix Hephaestus</label>
+    <description>Produces components and repairs damaged machines.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,183,116)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>7600</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKForge</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKAngel</defName>
+    <label>MEC large matrix Archangel</label>
+    <description>Protective field, interception and emergency evacuation.</description>
+    <matrixId>VIKAngel</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKAngel</moduleDef>
+    <largeProgram>true</largeProgram>
+    <functions>VIKUmbrellaDefense VIKEmergencyMedical</functions>
+    <corporate>true</corporate>
+    <skill>Medicine</skill>
+    <skillLevel>17</skillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKAngel</defName>
+    <label>MEC large matrix Archangel</label>
+    <description>Protective field, interception and emergency evacuation.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,183,116)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>7600</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKAngel</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKOverlord</defName>
+    <label>MEC large matrix Overlord</label>
+    <description>Commands up to eight microdrones.</description>
+    <matrixId>VIKOverlord</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKOverlord</moduleDef>
+    <largeProgram>true</largeProgram>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKOverlord</defName>
+    <label>MEC large matrix Overlord</label>
+    <description>Commands up to eight microdrones.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,183,116)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>7600</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKOverlord</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKAbsorb</defName>
+    <label>MEC large matrix Absorber</label>
+    <description>Draws battery power and charges friendly drones.</description>
+    <matrixId>VIKAbsorb</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKAbsorb</moduleDef>
+    <largeProgram>true</largeProgram>
+    <functions>MobileCharging</functions>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKAbsorb</defName>
+    <label>MEC large matrix Absorber</label>
+    <description>Draws battery power and charges friendly drones.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(245,183,116)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>9</Mass>
+      <MarketValue>7600</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKAbsorb</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKGenesis</defName>
+    <label>MEC titan matrix Genesis</label>
+    <description>Automated mining, component production and small chassis assembly.</description>
+    <matrixId>VIKGenesis</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKGenesis</moduleDef>
+    <titanProgram>true</titanProgram>
+    <functions>PrecisionAssembly Mining Hauling</functions>
+    <corporate>true</corporate>
+    <skill>Crafting</skill>
+    <skillLevel>19</skillLevel>
+    <secondarySkill>Mining</secondarySkill>
+    <secondarySkillLevel>18</secondarySkillLevel>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKGenesis</defName>
+    <label>MEC titan matrix Genesis</label>
+    <description>Automated mining, component production and small chassis assembly.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(255,154,144)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>16</Mass>
+      <MarketValue>19000</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKGenesis</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKLegion</defName>
+    <label>MEC titan matrix Legion</label>
+    <description>Supports up to 24 microdrones with targeting and replenishment.</description>
+    <matrixId>VIKLegion</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKLegion</moduleDef>
+    <titanProgram>true</titanProgram>
+    <functions>TargetDesignation</functions>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKLegion</defName>
+    <label>MEC titan matrix Legion</label>
+    <description>Supports up to 24 microdrones with targeting and replenishment.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(255,154,144)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>16</Mass>
+      <MarketValue>19000</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKLegion</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKOmni</defName>
+    <label>MEC titan matrix Omnissiah</label>
+    <description>Improves installed program skills through experience stored in the hull.</description>
+    <matrixId>VIKOmni</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKOmni</moduleDef>
+    <titanProgram>true</titanProgram>
+    <functions>VIKFieldDispatcher</functions>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKOmni</defName>
+    <label>MEC titan matrix Omnissiah</label>
+    <description>Improves installed program skills through experience stored in the hull.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(255,154,144)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>16</Mass>
+      <MarketValue>19000</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKOmni</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_VIKCreator</defName>
+    <label>MEC titan matrix Demiurge</label>
+    <description>Builds a custom profile from up to three available module functions.</description>
+    <matrixId>VIKCreator</matrixId>
+    <moduleDef>EA_DroneProgramModule_VIKCreator</moduleDef>
+    <titanProgram>true</titanProgram>
+    <corporate>true</corporate>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneProgramModule_VIKCreator</defName>
+    <label>MEC titan matrix Demiurge</label>
+    <description>Builds a custom profile from up to three available module functions.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <color>(255,154,144)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>16</Mass>
+      <MarketValue>19000</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_VIKCreator</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BaseMechanoid">
+    <defName>EA_Drone_Micro</defName>
+    <label>microdrone</label>
+    <description>An economical light reconnaissance drone with two lateral program bays. Its low power draw keeps it useful for routine patrols even after more advanced aerial frames become available.</description>
+    <statBases>
+      <MarketValue>45</MarketValue>
+      <MoveSpeed>7.4</MoveSpeed>
+      <ArmorRating_Sharp>0.18</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.10</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.30</ArmorRating_Heat>
+      <MechEnergyUsageFactor>1.55</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <intelligence>ToolUser</intelligence>
+      <thinkTreeMain>EA_DroneIdle</thinkTreeMain>
+      <body>EA_AirDroneBody</body>
+      <baseBodySize>0.14</baseBodySize>
+      <baseHealthScale>0.19</baseHealthScale>
+      <mechEnabledWorkTypes>
+        <li>Construction</li>
+        <li>Hauling</li>
+        <li>Cleaning</li>
+        <li>Firefighter</li>
+        <li>Hunting</li>
+        <li>Mining</li>
+        <li>Growing</li>
+        <li>PlantCutting</li>
+        <li>Crafting</li>
+        <li>Smithing</li>
+        <li>Tailoring</li>
+        <li>Doctor</li>
+      </mechEnabledWorkTypes>
+      <lifeStageAges>
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Scyther_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Scyther_Death</soundDeath>
+          <soundCall>Pawn_Mech_Scyther_Call</soundCall>
+        </li>
+      </lifeStageAges>
+    </race>
+    <tools>
+      <li>
+        <label>landing skid strike</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>1</power>
+        <cooldownTime>3.2</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>2</programSlots>
+        <highFlightCapable>true</highFlightCapable>
+        <highFlightEvasion>0.30</highFlightEvasion>
+        <highFlightEnergyPerTick>0.00001111</highFlightEnergyPerTick>
+        <controllerCapacityCost>0</controllerCapacityCost>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False"><Steel>1</Steel></butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_MicroDrone</defName>
+    <label>microdrone</label>
+    <race>EA_Drone_Micro</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>8</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Fleet/Micro</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.68</drawSize>
+          <shadowData>
+            <volume>(0.78,0.38,0.42)</volume>
+            <offset>(0,0,-0.14)</offset>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+</Defs>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_DroneRelay.label>ретранслятор управления дронами</EA_DroneRelay.label><EA_DroneRelay.description>Электрический радиоретранслятор, расширяющий область прямого управления связанными дронами колонии. Ретрансляторы образуют цепь, если находятся в радиусе центра управления или другого подключённого ретранслятора.</EA_DroneRelay.description>
+  <EA_DroneChargingPlatform.label>малая зарядная платформа дронов</EA_DroneChargingPlatform.label><EA_DroneChargingPlatform.description>Компактная индукционная платформа для дронов Experimental Arsenal. Быстро заряжает внутренние аккумуляторы и не создаёт токсичных отходов.</EA_DroneChargingPlatform.description>
+</LanguageData>

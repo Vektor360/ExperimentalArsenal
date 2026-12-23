@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef Name="EA_MECResearchDiskBase" Abstract="True" ParentName="ResourceBase">
+    <description>A serialized, tamper-resistant MEC research cartridge recovered from a restricted shipment. Its encrypted contents cannot yet be decoded; it is retained as a placeholder for the future stolen-technology system.</description>
+    <graphicData>
+      <texPath>Things/Item/MEC/ResearchDisks/EA_EncryptedResearchDisk</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.75</drawSize>
+    </graphicData>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <techLevel>Spacer</techLevel>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MarketValue>1800</MarketValue>
+      <Mass>1.2</Mass>
+      <MaxHitPoints>160</MaxHitPoints>
+      <Flammability>0.04</Flammability>
+      <DeteriorationRate>0.25</DeteriorationRate>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="EA_MECResearchDiskBase">
+    <defName>EA_MECResearchDisk_Infrastructure</defName>
+    <label>encrypted MEC disk: drone infrastructure</label>
+  </ThingDef>
+  <ThingDef ParentName="EA_MECResearchDiskBase">
+    <defName>EA_MECResearchDisk_BasicPrograms</defName>
+    <label>encrypted MEC disk: basic programs</label>
+  </ThingDef>
+  <ThingDef ParentName="EA_MECResearchDiskBase">
+    <defName>EA_MECResearchDisk_AdvancedChassis</defName>
+    <label>encrypted MEC disk: advanced chassis</label>
+  </ThingDef>
+  <ThingDef ParentName="EA_MECResearchDiskBase">
+    <defName>EA_MECResearchDisk_TacticalPrograms</defName>
+    <label>encrypted MEC disk: tactical programs</label>
+  </ThingDef>
+  <ThingDef ParentName="EA_MECResearchDiskBase">
+    <defName>EA_MECResearchDisk_MediumSystems</defName>
+    <label>encrypted MEC disk: medium drone systems</label>
+  </ThingDef>
+  <ThingDef ParentName="EA_MECResearchDiskBase">
+    <defName>EA_MECResearchDisk_CombatPlatforms</defName>
+    <label>encrypted MEC disk: combat platforms</label>
+    <description>A protected MEC military archive containing chassis specifications and autonomous doctrines for four proprietary medium combat platforms.</description>
+    <statBases>
+      <MarketValue>5200</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="EA_MECResearchDiskBase">
+    <defName>EA_MECResearchDisk_AdaptiveMatrices</defName>
+    <label>encrypted MEC disk: adaptive matrices</label>
+    <description>A protected MEC archive containing four experimental matrices that alter the physical capabilities of medium drone chassis.</description>
+    <statBases>
+      <MarketValue>4800</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="EA_MECResearchDiskBase">
+    <defName>EA_MECResearchDisk_HeavyPlatforms</defName>
+    <label>encrypted MEC disk: heavy drone platforms</label>
+    <description>A restricted MEC industrial archive containing super-heavy modular chassis specifications and autonomous assembly-dock control software.</description>
+    <statBases>
+      <MarketValue>7600</MarketValue>
+      <Mass>1.8</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="EA_MECResearchDiskBase">
+    <defName>EA_MECResearchDisk_Archive</defName>
+    <label>зашифрованный носитель ВИК</label>
+    <statBases>
+      <MarketValue>2400</MarketValue>
+    </statBases>
+    <tradeability>All</tradeability>
+    <graphicData>
+      <texPath>Things/EA59/EA_VIKData</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <description>Прочитайте на столе электроники после изучения диагностики. Данные пополняют общий архив ВИК.</description>
+  </ThingDef>
+</Defs>

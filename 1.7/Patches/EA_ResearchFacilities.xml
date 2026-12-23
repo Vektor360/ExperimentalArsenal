@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="HiTechResearchBench"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+    <value>
+      <li>EA_Cluster</li>
+      <li>EA_Lab</li>
+      <li>EA_Complex</li>
+    </value>
+  </Operation>
+</Patch>

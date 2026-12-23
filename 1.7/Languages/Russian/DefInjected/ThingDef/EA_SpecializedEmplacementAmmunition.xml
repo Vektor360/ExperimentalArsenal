@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Ammo_BlackerSpigotBomb.label>29-мм штыревая бомба Блэкера</EA_Ammo_BlackerSpigotBomb.label>
+  <EA_Ammo_BlackerSpigotBomb.description>Тяжёлая оперённая осколочная бомба для бомбомёта Блэкера. На каждый выстрел расходуется одна бомба.</EA_Ammo_BlackerSpigotBomb.description>
+  <EA_Ammo_28x188Subcaliber.label>28×188-мм снаряд с тяжёлым сердечником</EA_Ammo_28x188Subcaliber.label>
+  <EA_Ammo_28x188Subcaliber.description>Высокоскоростной подкалиберный снаряд для конической пушки sPzB 41. Небольшой сердечник из тяжёлого сплава обеспечивает исключительное пробитие, но дорог в производстве.</EA_Ammo_28x188Subcaliber.description>
+  <EA_Ammo_125mmAmpoule.label>кассета 125-мм химических ампул</EA_Ammo_125mmAmpoule.label>
+  <EA_Ammo_125mmAmpoule.description>Усиленный контейнер с хрупкими 125-мм ампулами и сменным зажигательным либо дымовым наполнением. На каждый выстрел расходуется одна ампула.</EA_Ammo_125mmAmpoule.description>
+</LanguageData>

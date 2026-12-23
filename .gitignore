@@ -1,0 +1,18 @@
+# Local build outputs
+**/bin/
+**/obj/
+**/Assemblies/*.dll
+**/Assemblies/*.pdb
+.vs/
+*.user
+*.suo
+*.log
+.env
+.env.*
+# Local game data / test artifacts
+work/
+outputs/
+ModsConfig.xml
+*.rws
+*.zip
+EA-Backup-*/

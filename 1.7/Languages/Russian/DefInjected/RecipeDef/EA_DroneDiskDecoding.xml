@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_DecodeDroneInfrastructureDisk.label>расшифровать диск инфраструктуры дронов</EA_DecodeDroneInfrastructureDisk.label>
+  <EA_DecodeDroneInfrastructureDisk.description>Извлечь схемы базовой мастерской и сети управления дронами из захваченного зашифрованного диска ВИК.</EA_DecodeDroneInfrastructureDisk.description>
+  <EA_DecodeDroneInfrastructureDisk.jobString>Расшифровывает архив инфраструктуры дронов.</EA_DecodeDroneInfrastructureDisk.jobString>
+  <EA_DecodeBasicProgramsDisk.label>расшифровать диск базовых программ</EA_DecodeBasicProgramsDisk.label>
+  <EA_DecodeBasicProgramsDisk.description>Извлечь базовые пакеты поведения дронов из захваченного зашифрованного диска ВИК.</EA_DecodeBasicProgramsDisk.description>
+  <EA_DecodeBasicProgramsDisk.jobString>Расшифровывает базовые программы дронов.</EA_DecodeBasicProgramsDisk.jobString>
+  <EA_DecodeAdvancedChassisDisk.label>расшифровать диск улучшенных корпусов</EA_DecodeAdvancedChassisDisk.label>
+  <EA_DecodeAdvancedChassisDisk.description>Извлечь чертежи улучшенных малых корпусов дронов из захваченного зашифрованного диска ВИК.</EA_DecodeAdvancedChassisDisk.description>
+  <EA_DecodeAdvancedChassisDisk.jobString>Расшифровывает улучшенные корпуса дронов.</EA_DecodeAdvancedChassisDisk.jobString>
+  <EA_DecodeTacticalProgramsDisk.label>расшифровать диск тактических программ</EA_DecodeTacticalProgramsDisk.label>
+  <EA_DecodeTacticalProgramsDisk.description>Извлечь продвинутые тактические и вспомогательные программы из захваченного зашифрованного диска ВИК.</EA_DecodeTacticalProgramsDisk.description>
+  <EA_DecodeTacticalProgramsDisk.jobString>Расшифровывает тактические программы дронов.</EA_DecodeTacticalProgramsDisk.jobString>
+  <EA_DecodeMediumSystemsDisk.label>расшифровать диск средних дронов</EA_DecodeMediumSystemsDisk.label>
+  <EA_DecodeMediumSystemsDisk.description>Извлечь чертежи усиленных средних корпусов из захваченного зашифрованного диска ВИК.</EA_DecodeMediumSystemsDisk.description>
+  <EA_DecodeMediumSystemsDisk.jobString>Расшифровывает системы средних дронов.</EA_DecodeMediumSystemsDisk.jobString>
+</LanguageData>

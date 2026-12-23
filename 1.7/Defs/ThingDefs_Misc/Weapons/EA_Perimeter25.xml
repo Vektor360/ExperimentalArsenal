@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>EA_Gun_Perimeter</defName>
+    <label>PVK-25 "Perimeter"</label>
+    <description>A heavy programmable airburst carbine built around 25 mm fragmentation grenades. Its electronic rangefinder can fire a two-grenade airburst sequence that attacks infantry around low cover, or switch to a faster single-shot contact mode for structures and exposed targets. Smoke, gas and severe weather interfere with fuse programming. The eight-round internal magazine accepts only dedicated programmable grenades.</description>
+    <graphicData>
+      <texPath>Things/Item/Equipment/WeaponRanged/EA_Perimeter25</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponClasses><li>ShortShots</li></weaponClasses>
+    <recipeMaker>
+      <researchPrerequisite>EA_ActiveAmmunition</researchPrerequisite>
+      <skillRequirements><Crafting>11</Crafting></skillRequirements>
+      <displayPriority>452</displayPriority>
+    </recipeMaker>
+    <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+    <statBases>
+      <WorkToMake>72000</WorkToMake>
+      <Mass>6.2</Mass>
+      <MarketValue>1150</MarketValue>
+      <AccuracyTouch>0.35</AccuracyTouch>
+      <AccuracyShort>0.67</AccuracyShort>
+      <AccuracyMedium>0.79</AccuracyMedium>
+      <AccuracyLong>0.64</AccuracyLong>
+      <RangedWeapon_Cooldown>2.55</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+      <Plasteel>25</Plasteel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>ExperimentalArsenal.Verb_Perimeter25Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>EA_Projectile_Perimeter25AirburstFirst</defaultProjectile>
+        <warmupTime>1.35</warmupTime>
+        <range>30.9</range>
+        <minRange>4</minRange>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>18</ticksBetweenBurstShots>
+        <soundCast>Shot_IncendiaryLauncher</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>8</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+    <weaponTags><li>IndustrialGunAdvanced</li><li>ShortShots</li></weaponTags>
+    <tools>
+      <li><label>stock</label><capacities><li>Blunt</li></capacities><power>9</power><cooldownTime>2.2</cooldownTime></li>
+      <li><label>barrel</label><capacities><li>Blunt</li></capacities><power>8</power><cooldownTime>2.2</cooldownTime></li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable"/>
+      <li><compClass>ExperimentalArsenal.CompEquippable_Perimeter25</compClass></li>
+      <li Class="CompProperties_Styleable"/>
+      <li Class="CompProperties_Art">
+        <nameMaker>NamerArtWeaponGun</nameMaker>
+        <descriptionMaker>ArtDescription_WeaponGun</descriptionMaker>
+        <minQualityForArtistic>Excellent</minQualityForArtistic>
+      </li>
+      <li><compClass>CompQuality</compClass></li>
+      <li Class="CompProperties_Biocodable"/>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_Perimeter25AirburstFirst</defName>
+    <label>programmed 25 mm grenade</label>
+    <thingClass>ExperimentalArsenal.Projectile_Perimeter25</thingClass>
+    <graphicData><texPath>Things/Projectile/ShellHighExplosive</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.32</drawSize><color>(210,180,80)</color></graphicData>
+    <projectile><damageDef>Bomb</damageDef><damageAmountBase>6</damageAmountBase><armorPenetrationBase>0.10</armorPenetrationBase><stoppingPower>0.65</stoppingPower><speed>45</speed></projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_Perimeter25AirburstSecond</defName>
+    <label>adaptive programmed 25 mm grenade</label>
+    <thingClass>ExperimentalArsenal.Projectile_Perimeter25</thingClass>
+    <graphicData><texPath>Things/Projectile/ShellHighExplosive</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.32</drawSize><color>(225,195,85)</color></graphicData>
+    <projectile><damageDef>Bomb</damageDef><damageAmountBase>6</damageAmountBase><armorPenetrationBase>0.10</armorPenetrationBase><stoppingPower>0.65</stoppingPower><speed>45</speed></projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_Perimeter25Contact</defName>
+    <label>contact-fuzed 25 mm grenade</label>
+    <thingClass>ExperimentalArsenal.Projectile_Perimeter25</thingClass>
+    <graphicData><texPath>Things/Projectile/ShellHighExplosive</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.32</drawSize><color>(230,150,65)</color></graphicData>
+    <projectile><damageDef>Bomb</damageDef><damageAmountBase>10</damageAmountBase><armorPenetrationBase>0.16</armorPenetrationBase><stoppingPower>0.65</stoppingPower><speed>45</speed></projectile>
+  </ThingDef>
+</Defs>

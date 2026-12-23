@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>EA_Gun_AO63Rifle</defName>
+    <label>AO-63</label>
+    <description>A twin-barrel experimental assault rifle designed to place two bullets onto a target before recoil can disturb the firing solution. Both barrels fire within a single tick, delivering a sharp and accurate pair without the ammunition waste of the earlier TKB-059. Its range remains limited and a missed pair leaves the shooter waiting for both mechanisms to settle.</description>
+    <graphicData><texPath>Things/Item/Equipment/WeaponRanged/EA_AO63</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.35</drawSize></graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponClasses><li>Ranged</li></weaponClasses>
+    <recipeMaker><researchPrerequisite>EA_ImpulseControl</researchPrerequisite><skillRequirements><Crafting>8</Crafting></skillRequirements><displayPriority>455</displayPriority></recipeMaker>
+    <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+    <statBases>
+      <WorkToMake>52000</WorkToMake><Mass>3.7</Mass><MarketValue>690</MarketValue>
+      <AccuracyTouch>0.64</AccuracyTouch><AccuracyShort>0.82</AccuracyShort><AccuracyMedium>0.78</AccuracyMedium><AccuracyLong>0.51</AccuracyLong>
+      <RangedWeapon_Cooldown>1.9</RangedWeapon_Cooldown>
+    </statBases>
+    <costList><Steel>60</Steel><Plasteel>8</Plasteel><ComponentIndustrial>3</ComponentIndustrial></costList>
+    <verbs><li><verbClass>ExperimentalArsenal.Verb_ExperimentalAmmoShoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>EA_Projectile_AO63Bullet</defaultProjectile><warmupTime>0.75</warmupTime><range>27.9</range><burstShotCount>2</burstShotCount><ticksBetweenBurstShots>1</ticksBetweenBurstShots><soundCast>Shot_AssaultRifle</soundCast><soundCastTail>GunTail_Medium</soundCastTail><muzzleFlashScale>7</muzzleFlashScale></li></verbs>
+    <weaponTags><li>IndustrialGunAdvanced</li><li>AssaultRifle</li></weaponTags>
+    <tools>
+      <li><label>stock</label><capacities><li>Blunt</li></capacities><power>9</power><cooldownTime>2</cooldownTime></li>
+      <li><label>twin barrels</label><capacities><li>Blunt</li><li>Poke</li></capacities><power>8</power><cooldownTime>2.1</cooldownTime></li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable"/><li><compClass>ExperimentalArsenal.CompEquippable_ExperimentalAmmoBridge</compClass></li><li Class="CompProperties_Styleable"/>
+      <li Class="CompProperties_Art"><nameMaker>NamerArtWeaponGun</nameMaker><descriptionMaker>ArtDescription_WeaponGun</descriptionMaker><minQualityForArtistic>Excellent</minQualityForArtistic></li>
+      <li><compClass>CompQuality</compClass></li><li Class="CompProperties_Biocodable"/>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>EA_Gun_AN94Rifle</defName>
+    <label>AN-94</label>
+    <description>An exceptionally complex rifle whose moving firing unit launches a two-round hyperburst before its recoil reaches the shooter. It can instead continue into a six-round automatic cycle: the opening pair remains fast and precise, while the following shots slow to a conventional rate and impose a longer recovery. The cable-and-pulley feed is expensive, but offers an unusual choice between controlled lethality and suppression.</description>
+    <graphicData><texPath>Things/Item/Equipment/WeaponRanged/EA_AN94</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.35</drawSize></graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponClasses><li>Ranged</li></weaponClasses>
+    <recipeMaker><researchPrerequisite>EA_ImpulseControl</researchPrerequisite><skillRequirements><Crafting>9</Crafting></skillRequirements><displayPriority>456</displayPriority></recipeMaker>
+    <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+    <statBases>
+      <WorkToMake>62000</WorkToMake><Mass>3.9</Mass><MarketValue>840</MarketValue>
+      <AccuracyTouch>0.52</AccuracyTouch><AccuracyShort>0.76</AccuracyShort><AccuracyMedium>0.84</AccuracyMedium><AccuracyLong>0.67</AccuracyLong>
+      <RangedWeapon_Cooldown>1.75</RangedWeapon_Cooldown>
+    </statBases>
+    <costList><Steel>55</Steel><Plasteel>12</Plasteel><ComponentIndustrial>4</ComponentIndustrial></costList>
+    <verbs><li><verbClass>ExperimentalArsenal.Verb_AN94Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>EA_Projectile_AN94Bullet</defaultProjectile><warmupTime>1.05</warmupTime><range>31.9</range><burstShotCount>2</burstShotCount><ticksBetweenBurstShots>2</ticksBetweenBurstShots><soundCast>Shot_AssaultRifle</soundCast><soundCastTail>GunTail_Medium</soundCastTail><muzzleFlashScale>7</muzzleFlashScale></li></verbs>
+    <weaponTags><li>IndustrialGunAdvanced</li><li>AssaultRifle</li><li>LongShots</li></weaponTags>
+    <tools>
+      <li><label>stock</label><capacities><li>Blunt</li></capacities><power>9</power><cooldownTime>2</cooldownTime></li>
+      <li><label>barrel</label><capacities><li>Blunt</li><li>Poke</li></capacities><power>8</power><cooldownTime>2</cooldownTime></li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable"/><li><compClass>ExperimentalArsenal.CompEquippable_AN94</compClass></li><li Class="CompProperties_Styleable"/>
+      <li Class="CompProperties_Art"><nameMaker>NamerArtWeaponGun</nameMaker><descriptionMaker>ArtDescription_WeaponGun</descriptionMaker><minQualityForArtistic>Excellent</minQualityForArtistic></li>
+      <li><compClass>CompQuality</compClass></li><li Class="CompProperties_Biocodable"/>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>EA_Gun_RPR6Pendulum</defName>
+    <label>RPR-6 "Pendulum"</label>
+    <description>A heavy automatic rifle built around an opposed counterweight and recoil accumulator. Its first four shots remain remarkably stable, but the fifth and sixth arrive after the mechanism reaches its travel limit and spread sharply. Firing again as soon as the normal recovery ends catches the accumulator partly displaced; waiting a little longer restores the next burst to full stability.</description>
+    <graphicData><texPath>Things/Item/Equipment/WeaponRanged/EA_RPR6Pendulum</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.45</drawSize></graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponClasses><li>Ranged</li></weaponClasses>
+    <recipeMaker><researchPrerequisite>EA_ImpulseControl</researchPrerequisite><skillRequirements><Crafting>11</Crafting></skillRequirements><displayPriority>457</displayPriority></recipeMaker>
+    <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+    <statBases>
+      <WorkToMake>84000</WorkToMake><Mass>7.4</Mass><MarketValue>1220</MarketValue><MoveSpeed>-0.18</MoveSpeed>
+      <AccuracyTouch>0.42</AccuracyTouch><AccuracyShort>0.70</AccuracyShort><AccuracyMedium>0.79</AccuracyMedium><AccuracyLong>0.58</AccuracyLong>
+      <RangedWeapon_Cooldown>2.6</RangedWeapon_Cooldown>
+    </statBases>
+    <costList><Steel>75</Steel><Plasteel>20</Plasteel><ComponentIndustrial>5</ComponentIndustrial><ComponentSpacer>1</ComponentSpacer></costList>
+    <verbs><li><verbClass>ExperimentalArsenal.Verb_RPR6Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>EA_Projectile_RPR6Bullet</defaultProjectile><warmupTime>1.2</warmupTime><range>30.9</range><burstShotCount>6</burstShotCount><ticksBetweenBurstShots>6</ticksBetweenBurstShots><soundCast>Shot_Minigun</soundCast><soundCastTail>GunTail_Heavy</soundCastTail><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
+    <weaponTags><li>IndustrialGunAdvanced</li><li>LongShots</li></weaponTags>
+    <tools>
+      <li><label>counterweight housing</label><capacities><li>Blunt</li></capacities><power>11</power><cooldownTime>2.4</cooldownTime></li>
+      <li><label>reinforced barrel</label><capacities><li>Blunt</li><li>Poke</li></capacities><power>9</power><cooldownTime>2.2</cooldownTime></li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable"/><li><compClass>ExperimentalArsenal.CompEquippable_RPR6</compClass></li><li Class="CompProperties_Styleable"/>
+      <li Class="CompProperties_Art"><nameMaker>NamerArtWeaponGun</nameMaker><descriptionMaker>ArtDescription_WeaponGun</descriptionMaker><minQualityForArtistic>Excellent</minQualityForArtistic></li>
+      <li><compClass>CompQuality</compClass></li><li Class="CompProperties_Biocodable"/>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet"><defName>EA_Projectile_AO63Bullet</defName><label>AO-63 bullet</label><graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass></graphicData><projectile><damageDef>Bullet</damageDef><damageAmountBase>11</damageAmountBase><armorPenetrationBase>0.18</armorPenetrationBase><stoppingPower>0.5</stoppingPower><speed>85</speed></projectile></ThingDef>
+  <ThingDef ParentName="BaseBullet"><defName>EA_Projectile_AN94Bullet</defName><label>AN-94 bullet</label><graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass></graphicData><projectile><damageDef>Bullet</damageDef><damageAmountBase>11</damageAmountBase><armorPenetrationBase>0.19</armorPenetrationBase><stoppingPower>0.5</stoppingPower><speed>85</speed></projectile></ThingDef>
+  <ThingDef ParentName="BaseBullet"><defName>EA_Projectile_RPR6Bullet</defName><label>RPR-6 hardened bullet</label><graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass></graphicData><projectile><damageDef>Bullet</damageDef><damageAmountBase>10</damageAmountBase><armorPenetrationBase>0.22</armorPenetrationBase><stoppingPower>0.45</stoppingPower><speed>90</speed></projectile></ThingDef>
+</Defs>

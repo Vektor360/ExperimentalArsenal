@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_Turret_Nordenfelt</defName>
+    <label>four-barrel Nordenfelt emplacement</label>
+    <description>A manually operated four-barrel Nordenfelt gun. Its lever-driven action delivers four controlled shots in rapid succession, then immediately releases the target so the operator can react to a new threat. Every fifth volley is followed by a longer cassette change. It requires an operator and belted 7.62×54R ammunition, but no electricity.</description>
+    <thingClass>ExperimentalArsenal.Building_NordenfeltTurret</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <drawHighlight>true</drawHighlight>
+    <drawHighlightOnlyForHostile>true</drawHighlightOnlyForHostile>
+    <graphicData>
+      <texPath>Things/Building/Security/EA_NordenfeltBase</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <damageData><rect>(0.12,0.12,0.76,0.76)</rect></damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/Security/EA_NordenfeltGun</uiIconPath>
+    <uiIconScale>0.9</uiIconScale>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <altitudeLayer>Building</altitudeLayer>
+    <stealable>false</stealable>
+    <rotatable>true</rotatable>
+    <size>(2,2)</size>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <passability>PassThroughOnly</passability>
+    <pathCost>45</pathCost>
+    <fillPercent>0.40</fillPercent>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>Security</designationCategory>
+    <thingCategories><li>BuildingsSecurity</li></thingCategories>
+    <tickerType>Normal</tickerType>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <costList>
+      <Steel>120</Steel>
+      <WoodLog>40</WoodLog>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <MaxHitPoints>240</MaxHitPoints>
+      <Flammability>0.65</Flammability>
+      <WorkToBuild>5500</WorkToBuild>
+      <Mass>52</Mass>
+      <MarketValue>620</MarketValue>
+      <Beauty>-14</Beauty>
+      <ShootingAccuracyTurret>1</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <turretGunDef>EA_Gun_NordenfeltTurret</turretGunDef>
+      <turretBurstWarmupTime>0.9</turretBurstWarmupTime>
+      <turretBurstCooldownTime>2.1</turretBurstCooldownTime>
+      <turretTopDrawSize>2.15</turretTopDrawSize>
+      <turretTopOffset>(0,0.02)</turretTopOffset>
+    </building>
+    <comps>
+      <li Class="CompProperties_Forbiddable"/>
+      <li Class="CompProperties_Mannable"><manWorkType>Violent</manWorkType></li>
+      <li Class="CompProperties_Refuelable">
+        <fuelLabel>7.62×54R ammunition</fuelLabel>
+        <fuelGizmoLabel>7.62×54R belt</fuelGizmoLabel>
+        <outOfFuelMessage>Needs 7.62×54R ammunition</outOfFuelMessage>
+        <fuelFilter><thingDefs><li>EA_Ammo_762x54RMachineGun</li></thingDefs></fuelFilter>
+        <fuelCapacity>200</fuelCapacity>
+        <fuelMultiplier>1</fuelMultiplier>
+        <initialFuelPercent>0</initialFuelPercent>
+        <autoRefuelPercent>0.5</autoRefuelPercent>
+        <showFuelGizmo>true</showFuelGizmo>
+        <minimumFueledThreshold>1</minimumFueledThreshold>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
+      </li>
+    </comps>
+    <placeWorkers>
+      <li>ExperimentalArsenal.PlaceWorker_NordenfeltTurretTop</li>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites><li>EA_ExperimentalDefensiveEmplacements</li></researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>EA_Gun_NordenfeltTurret</defName>
+    <label>four-barrel Nordenfelt gun</label>
+    <description>A lever-driven, four-barrel gun mounted on a crew-served pedestal.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/EA_NordenfeltGun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.15,2.15)</drawSize>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.58</AccuracyTouch>
+      <AccuracyShort>0.74</AccuracyShort>
+      <AccuracyMedium>0.65</AccuracyMedium>
+      <AccuracyLong>0.40</AccuracyLong>
+      <RangedWeapon_Cooldown>2.1</RangedWeapon_Cooldown>
+      <Mass>22</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>EA_Projectile_Nordenfelt</defaultProjectile>
+        <warmupTime>0.9</warmupTime>
+        <range>27.9</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
+        <soundCast>Shot_AssaultRifle</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>8</muzzleFlashScale>
+        <consumeFuelPerShot>1</consumeFuelPerShot>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_Nordenfelt</defName>
+    <label>Nordenfelt bullet</label>
+    <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <stoppingPower>0.55</stoppingPower>
+      <speed>78</speed>
+    </projectile>
+  </ThingDef>
+</Defs>

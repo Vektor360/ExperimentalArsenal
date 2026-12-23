@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_VIKFaction.label>Военно-инженерная коалиция</EA_VIKFaction.label>
+  <EA_VIKFaction.description>Военно-инженерная коалиция, обычно сокращаемая до ВИК, — дисциплинированная сеть военных инженеров, контрактных офицеров и подразделений автономных машин. Её экспедиции малочисленны, хорошо защищены и сопровождаются закрытыми моделями дронов. ВИК ставит исполнение договоров, контролируемый доступ к технологиям и надёжных промышленных партнёров выше идеологии.</EA_VIKFaction.description>
+  <EA_VIKFaction.pawnSingular>подрядчик ВИК</EA_VIKFaction.pawnSingular><EA_VIKFaction.pawnsPlural>подрядчики ВИК</EA_VIKFaction.pawnsPlural>
+  <EA_VIKFaction.leaderTitle>главный инженер сектора</EA_VIKFaction.leaderTitle>
+</LanguageData>

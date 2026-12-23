@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Drone_NeedsLargeSlot>This program requires a large program slot.</EA_Drone_NeedsLargeSlot>
+  <EA_Drone_LargeProgramSlot>Large slot {0}: {1}</EA_Drone_LargeProgramSlot>
+  <EA_Drone_MammothIntegratedSystem>Integrated system: Caravan Hauler — pack platform and daylight solar recharge</EA_Drone_MammothIntegratedSystem>
+  <EA_Drone_TempestRelayActive>Integrated system: High-Altitude Relay — active, network radius 80 cells</EA_Drone_TempestRelayActive>
+  <EA_Drone_TempestRelayInactive>Integrated system: High-Altitude Relay — inactive until high flight</EA_Drone_TempestRelayInactive>
+  <EA_HeavyDockChooseProject>Start heavy drone project</EA_HeavyDockChooseProject>
+  <EA_HeavyDockChooseProjectDesc>Select a super-heavy chassis. Colonists and hauling drones will deliver its materials before automatic assembly begins.</EA_HeavyDockChooseProjectDesc>
+  <EA_HeavyDockCancelDesc>Cancel the current project and unload every delivered resource.</EA_HeavyDockCancelDesc>
+  <EA_HeavyDockIdle>No assembly project selected.</EA_HeavyDockIdle>
+  <EA_HeavyDockProject>Project: {0}</EA_HeavyDockProject>
+  <EA_HeavyDockWaiting>Awaiting materials: {0}</EA_HeavyDockWaiting>
+  <EA_HeavyDockProgress>Automatic assembly: {0}. Remaining: {1}.</EA_HeavyDockProgress>
+  <EA_HeavyDockFinished>Assembly completed: {0}.</EA_HeavyDockFinished>
+</LanguageData>

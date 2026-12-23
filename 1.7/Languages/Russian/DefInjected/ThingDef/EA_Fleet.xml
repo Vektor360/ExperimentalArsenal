@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EA_Drone_HeavyForge.label>БШД-3 «Гефест»</EA_Drone_HeavyForge.label>
+  <EA_Drone_HeavyForge.description>Шагающий инженер. Строительство +50%, производство +35%. При развёртывании ускоряет работу поблизости.</EA_Drone_HeavyForge.description>
+  <EA_DroneChassis_HeavyForge.label>корпус БШД-3 «Гефест»</EA_DroneChassis_HeavyForge.label>
+  <EA_DroneChassis_HeavyForge.description>Шагающий инженер. Строительство +50%, производство +35%. При развёртывании ускоряет работу поблизости.</EA_DroneChassis_HeavyForge.description>
+  <EA_Drone_HeavyRhino.label>ББД-4 «Носорог»</EA_Drone_HeavyRhino.label>
+  <EA_Drone_HeavyRhino.description>Лобовая броня гасит удары спереди. В осадном режиме повышаются точность и защита.</EA_Drone_HeavyRhino.description>
+  <EA_DroneChassis_HeavyRhino.label>корпус ББД-4 «Носорог»</EA_DroneChassis_HeavyRhino.label>
+  <EA_DroneChassis_HeavyRhino.description>Лобовая броня гасит удары спереди. В осадном режиме повышаются точность и защита.</EA_DroneChassis_HeavyRhino.description>
+  <EA_Drone_HeavyDawn.label>БГД-5 «Заря»</EA_Drone_HeavyDawn.label>
+  <EA_Drone_HeavyDawn.description>Энергетический мост. Заряжает ближайших дронов, обменивается энергией с сетью через аккумуляторы.</EA_Drone_HeavyDawn.description>
+  <EA_DroneChassis_HeavyDawn.label>корпус БГД-5 «Заря»</EA_DroneChassis_HeavyDawn.label>
+  <EA_DroneChassis_HeavyDawn.description>Энергетический мост. Заряжает ближайших дронов, обменивается энергией с сетью через аккумуляторы.</EA_DroneChassis_HeavyDawn.description>
+  <EA_Drone_TitanLeviathan.label>ОНД-1 «Левиафан»</EA_Drone_TitanLeviathan.label>
+  <EA_Drone_TitanLeviathan.description>Мобильная база. Развёртывание включает ретранслятор и зарядку. Перевозит до четырёх малых дронов.</EA_Drone_TitanLeviathan.description>
+  <EA_DroneChassis_TitanLeviathan.label>корпус ОНД-1 «Левиафан»</EA_DroneChassis_TitanLeviathan.label>
+  <EA_DroneChassis_TitanLeviathan.description>Мобильная база. Развёртывание включает ретранслятор и зарядку. Перевозит до четырёх малых дронов.</EA_DroneChassis_TitanLeviathan.description>
+  <EA_Drone_TitanSky.label>ОВД-2 «Небосвод»</EA_Drone_TitanSky.label>
+  <EA_Drone_TitanSky.description>Воздушный носитель шести малых дронов. Заряжает их в ангаре и расширяет командную сеть.</EA_Drone_TitanSky.description>
+  <EA_DroneChassis_TitanSky.label>корпус ОВД-2 «Небосвод»</EA_DroneChassis_TitanSky.label>
+  <EA_DroneChassis_TitanSky.description>Воздушный носитель шести малых дронов. Заряжает их в ангаре и расширяет командную сеть.</EA_DroneChassis_TitanSky.description>
+  <EA_Drone_VIKAnt.label>ВИК «Муравей»</EA_Drone_VIKAnt.label>
+  <EA_Drone_VIKAnt.description>Экономичный промышленный дрон. +3 к навыкам программ, усиленные захваты. Поставляется только ВИК. Трофей требует перепрошивки на стенде программирования.</EA_Drone_VIKAnt.description>
+  <EA_DroneChassis_VIKAnt.label>корпус ВИК «Муравей»</EA_DroneChassis_VIKAnt.label>
+  <EA_DroneChassis_VIKAnt.description>Экономичный промышленный дрон. +3 к навыкам программ, усиленные захваты. Поставляется только ВИК. Трофей требует перепрошивки на стенде программирования.</EA_DroneChassis_VIKAnt.description>
+  <EA_Drone_VIKGhost.label>ВИК «Призрак»</EA_Drone_VIKGhost.label>
+  <EA_Drone_VIKGhost.description>Мобильная маскировка и обнаружение невидимых противников. Атаки и повреждения раскрывают позицию. Поставляется только ВИК. Трофей требует перепрошивки на стенде программирования.</EA_Drone_VIKGhost.description>
+  <EA_DroneChassis_VIKGhost.label>корпус ВИК «Призрак»</EA_DroneChassis_VIKGhost.label>
+  <EA_DroneChassis_VIKGhost.description>Мобильная маскировка и обнаружение невидимых противников. Атаки и повреждения раскрывают позицию. Поставляется только ВИК. Трофей требует перепрошивки на стенде программирования.</EA_DroneChassis_VIKGhost.description>
+  <EA_Drone_VIKArchitect.label>ВИК «Архитектор»</EA_Drone_VIKArchitect.label>
+  <EA_Drone_VIKArchitect.description>Строительство 18. Ремонтирует повреждения соседних дронов. Поставляется только ВИК. Трофей требует перепрошивки на стенде программирования.</EA_Drone_VIKArchitect.description>
+  <EA_DroneChassis_VIKArchitect.label>корпус ВИК «Архитектор»</EA_DroneChassis_VIKArchitect.label>
+  <EA_DroneChassis_VIKArchitect.description>Строительство 18. Ремонтирует повреждения соседних дронов. Поставляется только ВИК. Трофей требует перепрошивки на стенде программирования.</EA_DroneChassis_VIKArchitect.description>
+  <EA_Drone_VIKValkyrie.label>ВИК «Валькирия»</EA_Drone_VIKValkyrie.label>
+  <EA_Drone_VIKValkyrie.description>Медицина 18. Эвакуирует раненых и стабилизирует кровотечения. Поставляется только ВИК. Трофей требует перепрошивки на стенде программирования.</EA_Drone_VIKValkyrie.description>
+  <EA_DroneChassis_VIKValkyrie.label>корпус ВИК «Валькирия»</EA_DroneChassis_VIKValkyrie.label>
+  <EA_DroneChassis_VIKValkyrie.description>Медицина 18. Эвакуирует раненых и стабилизирует кровотечения. Поставляется только ВИК. Трофей требует перепрошивки на стенде программирования.</EA_DroneChassis_VIKValkyrie.description>
+  <EA_Drone_VIKPaladin.label>ВИК «Паладин»</EA_Drone_VIKPaladin.label>
+  <EA_Drone_VIKPaladin.description>Проецирует защитное поле на ближайших союзников. Соседние щиты делят нагрузку. Поставляется только ВИК. Трофей требует перепрошивки на стенде программирования.</EA_Drone_VIKPaladin.description>
+  <EA_DroneChassis_VIKPaladin.label>корпус ВИК «Паладин»</EA_DroneChassis_VIKPaladin.label>
+  <EA_DroneChassis_VIKPaladin.description>Проецирует защитное поле на ближайших союзников. Соседние щиты делят нагрузку. Поставляется только ВИК. Трофей требует перепрошивки на стенде программирования.</EA_DroneChassis_VIKPaladin.description>
+  <EA_Drone_VIKPrometheus.label>ВИК «Прометей»</EA_Drone_VIKPrometheus.label>
+  <EA_Drone_VIKPrometheus.description>Автономный реактор питает дронов и аккумуляторы. При гибели происходит взрыв. Поставляется только ВИК. Трофей требует перепрошивки на стенде программирования.</EA_Drone_VIKPrometheus.description>
+  <EA_DroneChassis_VIKPrometheus.label>корпус ВИК «Прометей»</EA_DroneChassis_VIKPrometheus.label>
+  <EA_DroneChassis_VIKPrometheus.description>Автономный реактор питает дронов и аккумуляторы. При гибели происходит взрыв. Поставляется только ВИК. Трофей требует перепрошивки на стенде программирования.</EA_DroneChassis_VIKPrometheus.description>
+  <EA_Drone_VIKArk.label>ВИК «Ковчег»</EA_Drone_VIKArk.label>
+  <EA_Drone_VIKArk.description>Реактор, ремонтная мастерская, грузовое отделение, ангар и мобильный узел управления. Поставляется только ВИК. Трофей требует перепрошивки на стенде программирования.</EA_Drone_VIKArk.description>
+  <EA_DroneChassis_VIKArk.label>корпус ВИК «Ковчег»</EA_DroneChassis_VIKArk.label>
+  <EA_DroneChassis_VIKArk.description>Реактор, ремонтная мастерская, грузовое отделение, ангар и мобильный узел управления. Поставляется только ВИК. Трофей требует перепрошивки на стенде программирования.</EA_DroneChassis_VIKArk.description>
+  <EA_Drone_VIKEye.label>ВИК «Око»</EA_Drone_VIKEye.label>
+  <EA_Drone_VIKEye.description>Покрывает командной сетью всю карту. Обнаруживает скрытые цели, координирует огонь дронов. Поставляется только ВИК. Трофей требует перепрошивки на стенде программирования.</EA_Drone_VIKEye.description>
+  <EA_DroneChassis_VIKEye.label>корпус ВИК «Око»</EA_DroneChassis_VIKEye.label>
+  <EA_DroneChassis_VIKEye.description>Покрывает командной сетью всю карту. Обнаруживает скрытые цели, координирует огонь дронов. Поставляется только ВИК. Трофей требует перепрошивки на стенде программирования.</EA_DroneChassis_VIKEye.description>
+  <EA_TitanDock.label>верфь огромных дронов</EA_TitanDock.label>
+  <EA_TitanDock.description>Сборка «Левиафана» и «Небосвода». Во время сборки требуется 6 кВт.</EA_TitanDock.description>
+</LanguageData>

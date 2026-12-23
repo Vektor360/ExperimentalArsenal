@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_VIK_AutonomousCore>MEC autonomous command core</EA_VIK_AutonomousCore>
+  <EA_Drone_NoControlCenter>not linked</EA_Drone_NoControlCenter><EA_Drone_ControlCenterStatus>Control center: {0}</EA_Drone_ControlCenterStatus>
+  <EA_Drone_ProgramEmpty>empty</EA_Drone_ProgramEmpty><EA_Drone_ProgramSlot>Small program slot {0}: {1}</EA_Drone_ProgramSlot><EA_Drone_MediumProgramSlot>MEDIUM program bay {0}: {1}</EA_Drone_MediumProgramSlot>
+  <EA_Drone_NeedsMediumSlot>This matrix requires the enlarged program bay of a medium drone.</EA_Drone_NeedsMediumSlot>
+  <EA_Drone_NeedsSmallSlot>This compact program can only be installed in a small auxiliary bay.</EA_Drone_NeedsSmallSlot>
+  <EA_Drone_NotEnoughControlCapacity>The control center does not have enough free network capacity for this chassis.</EA_Drone_NotEnoughControlCapacity>
+  <EA_Drone_AwaitingPrograms>No autonomous programs installed</EA_Drone_AwaitingPrograms><EA_Drone_DirectControlActive>Direct control active</EA_Drone_DirectControlActive>
+  <EA_Drone_DirectMove>Direct movement</EA_Drone_DirectMove><EA_Drone_DirectMoveDesc>Order this drone to move to a selected reachable cell while a controller operates its linked center.</EA_Drone_DirectMoveDesc>
+  <EA_Drone_Halt>Halt</EA_Drone_Halt><EA_Drone_HaltDesc>Interrupt the drone's current direct order.</EA_Drone_HaltDesc><EA_Drone_DirectControlRequired>A staffed linked control center must have direct control enabled.</EA_Drone_DirectControlRequired>
+  <EA_Drone_LinkedCount>Linked small drones: {0} / {1}</EA_Drone_LinkedCount><EA_Drone_OperatorStatus>Operator: {0}</EA_Drone_OperatorStatus><EA_Drone_NoOperator>none</EA_Drone_NoOperator><EA_Drone_AutomaticMode>Automatic program mode</EA_Drone_AutomaticMode>
+  <EA_Drone_DirectControl>Direct control</EA_Drone_DirectControl><EA_Drone_DirectControlToggleDesc>While an operator remains at this console, enable direct orders for all linked drones.</EA_Drone_DirectControlToggleDesc><EA_Drone_OperatorRequired>An operator must be working at the control center.</EA_Drone_OperatorRequired>
+  <EA_Drone_CommissionGround>Commission ground drone</EA_Drone_CommissionGround><EA_Drone_CommissionGroundDesc>Consume one nearby MND-1 chassis and bind the activated drone to this center.</EA_Drone_CommissionGroundDesc>
+  <EA_Drone_CommissionAir>Commission aerial drone</EA_Drone_CommissionAir><EA_Drone_CommissionAirDesc>Consume one nearby MVD-1 chassis and bind the activated drone to this center.</EA_Drone_CommissionAirDesc>
+  <EA_Drone_CapacityReached>This center has reached its capacity of eight small drones.</EA_Drone_CapacityReached><EA_Drone_NoNearbyChassis>No {0} is available within six cells.</EA_Drone_NoNearbyChassis><EA_Drone_Commissioned>{0} has been linked to {1}.</EA_Drone_Commissioned>
+  <EA_Drone_OperateCenter>Operate {0}</EA_Drone_OperateCenter><EA_Drone_InspectPrograms>Inspect drone programs</EA_Drone_InspectPrograms><EA_Drone_InspectProgramsDesc>Select a colony drone and inspect its two program slots.</EA_Drone_InspectProgramsDesc>
+  <EA_Drone_NoDronesForProgramming>No colony drones are available for programming.</EA_Drone_NoDronesForProgramming><EA_Drone_ProgramsNotResearched>{0} has two empty slots. Behavior programs require the next research project.</EA_Drone_ProgramsNotResearched>
+  <EA_Drone_OpenNetwork>Drone network</EA_Drone_OpenNetwork><EA_Drone_OpenNetworkDesc>Open the control center network, assign chassis to slots and inspect connected drones.</EA_Drone_OpenNetworkDesc>
+  <EA_Drone_NetworkTitle>{0}: drone network</EA_Drone_NetworkTitle><EA_Drone_NetworkSlots>Control slots: {0}</EA_Drone_NetworkSlots>
+  <EA_Drone_ChassisInventory>Available drone chassis</EA_Drone_ChassisInventory><EA_Drone_NoAvailableChassis>No unassigned drone chassis are currently stored on this map.</EA_Drone_NoAvailableChassis>
+  <EA_Drone_Details>Drone details</EA_Drone_Details><EA_Drone_SelectForDetails>Select a chassis or an active drone to inspect it.</EA_Drone_SelectForDetails>
+  <EA_Drone_DragHint>Drag this chassis into an empty control slot.</EA_Drone_DragHint><EA_Drone_SlotEmpty>Control slot {0}: empty</EA_Drone_SlotEmpty><EA_Drone_SlotPending>Awaiting delivery or activation: {0}. Right-click to cancel.</EA_Drone_SlotPending>
+  <EA_Drone_HaulOrderCreated>Delivery ordered for {0} to network slot {1}.</EA_Drone_HaulOrderCreated>
+  <EA_Drone_StatMoveSpeed>Movement speed</EA_Drone_StatMoveSpeed><EA_Drone_StatSharpArmor>Sharp armor</EA_Drone_StatSharpArmor><EA_Drone_StatBluntArmor>Blunt armor</EA_Drone_StatBluntArmor><EA_Drone_ProgramModules>Program modules</EA_Drone_ProgramModules>
+</LanguageData>

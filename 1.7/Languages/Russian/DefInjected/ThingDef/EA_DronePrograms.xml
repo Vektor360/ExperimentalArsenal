@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_DroneProgramModule_Cleaning.label>модуль программы уборки</EA_DroneProgramModule_Cleaning.label><EA_DroneProgramModule_Cleaning.description>Защищённая кассета с программой уборки и компактным щёточным оборудованием.</EA_DroneProgramModule_Cleaning.description>
+  <EA_DroneProgramModule_Hauling.label>модуль программы переноса</EA_DroneProgramModule_Hauling.label><EA_DroneProgramModule_Hauling.description>Кассета логистических алгоритмов со складными грузовыми захватами.</EA_DroneProgramModule_Hauling.description>
+  <EA_DroneProgramModule_Construction.label>модуль строительной программы</EA_DroneProgramModule_Construction.label><EA_DroneProgramModule_Construction.description>Инженерная кассета с компактным приводным манипулятором.</EA_DroneProgramModule_Construction.description>
+  <EA_DroneProgramModule_Firefighting.label>модуль программы пожаротушения</EA_DroneProgramModule_Firefighting.label><EA_DroneProgramModule_Firefighting.description>Аварийная кассета с небольшим запасом огнетушащей смеси.</EA_DroneProgramModule_Firefighting.description>
+  <EA_DroneProgramModule_Guard.label>модуль охранной программы</EA_DroneProgramModule_Guard.label><EA_DroneProgramModule_Guard.description>Боевая кассета с распознаванием угроз и компактным лёгким оружием.</EA_DroneProgramModule_Guard.description>
+  <EA_DroneProgramModule_Hunting.label>модуль охотничьей программы</EA_DroneProgramModule_Hunting.label><EA_DroneProgramModule_Hunting.description>Кассета анализа целей с лёгкой винтовкой и оптикой для поиска животных.</EA_DroneProgramModule_Hunting.description>
+  <EA_Projectile_DroneLight.label>лёгкая пуля дрона</EA_Projectile_DroneLight.label>
+</LanguageData>

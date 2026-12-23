@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_MEC_OpenInterface>Open MEC access interface</EA_MEC_OpenInterface>
+  <EA_MEC_OpenInterfaceDesc>Open the colony's contractor status, reputation, ranks and available MEC privileges.</EA_MEC_OpenInterfaceDesc>
+  <EA_MEC_InterfaceTitle>MEC CONTRACTOR ACCESS</EA_MEC_InterfaceTitle>
+  <EA_MEC_InterfaceSubtitle>Military Engineering Coalition — authenticated industrial partner network</EA_MEC_InterfaceSubtitle>
+  <EA_MEC_ReputationValue>Reputation: {0}</EA_MEC_ReputationValue>
+  <EA_MEC_NextRankProgress>{0} / {1} reputation</EA_MEC_NextRankProgress>
+  <EA_MEC_MaxRank>Maximum contractor rank</EA_MEC_MaxRank>
+  <EA_MEC_RankList>Contractor ranks</EA_MEC_RankList>
+  <EA_MEC_Privileges>Current privileges</EA_MEC_Privileges>
+  <EA_MEC_PrivilegesNotice>Privileges are recorded now; contracts, purchases and support actions will be connected in later stages.</EA_MEC_PrivilegesNotice>
+  <EA_MEC_InspectStatus>Contractor rank: {0}\nMEC reputation: {1}</EA_MEC_InspectStatus>
+  <EA_MEC_Rank_Independent>Independent contractor</EA_MEC_Rank_Independent>
+  <EA_MEC_Rank_IndependentDesc>An unaffiliated settlement registered in the MEC contractor network.</EA_MEC_Rank_IndependentDesc>
+  <EA_MEC_Rank_Trusted>Trusted contractor</EA_MEC_Rank_Trusted>
+  <EA_MEC_Rank_TrustedDesc>A contractor cleared for routine Coalition assignments.</EA_MEC_Rank_TrustedDesc>
+  <EA_MEC_Rank_Certified>Certified industrial partner</EA_MEC_Rank_Certified>
+  <EA_MEC_Rank_CertifiedDesc>A proven partner trusted with restricted industrial systems.</EA_MEC_Rank_CertifiedDesc>
+  <EA_MEC_Rank_Senior>Senior sector contractor</EA_MEC_Rank_Senior>
+  <EA_MEC_Rank_SeniorDesc>A priority contractor authorized for dangerous sector operations.</EA_MEC_Rank_SeniorDesc>
+  <EA_MEC_Rank_Strategic>Strategic partner</EA_MEC_Rank_Strategic>
+  <EA_MEC_Rank_StrategicDesc>A rare settlement recognized as part of the Coalition's strategic network.</EA_MEC_Rank_StrategicDesc>
+  <EA_MEC_Privilege_Status>Authenticated access to contractor status and MEC communications.</EA_MEC_Privilege_Status>
+  <EA_MEC_Privilege_BasicContracts>Clearance for basic engineering contracts and routine delegations.</EA_MEC_Privilege_BasicContracts>
+  <EA_MEC_Privilege_IndustrialModules>Clearance for proprietary industrial and logistics modules.</EA_MEC_Privilege_IndustrialModules>
+  <EA_MEC_Privilege_PriorityContracts>Priority access to high-risk sector contracts.</EA_MEC_Privilege_PriorityContracts>
+  <EA_MEC_Privilege_AdvancedModules>Clearance for medical, combat and command modules.</EA_MEC_Privilege_AdvancedModules>
+  <EA_MEC_Privilege_FullCatalogue>Access to the complete authorized MEC technology catalogue.</EA_MEC_Privilege_FullCatalogue>
+  <EA_MEC_Privilege_EmergencySupport>Authorization to request Coalition emergency support.</EA_MEC_Privilege_EmergencySupport>
+  <EA_MEC_ReputationChanged>MEC reputation {0}; current value: {1}. Reason: {2}</EA_MEC_ReputationChanged>
+  <EA_MEC_ReputationReasonGeneric>contractor status update</EA_MEC_ReputationReasonGeneric>
+  <EA_MEC_ReputationReasonDebug>developer test</EA_MEC_ReputationReasonDebug>
+  <EA_MEC_RankChangedLabel>New MEC contractor rank</EA_MEC_RankChangedLabel>
+  <EA_MEC_RankChangedText>The colony has received the MEC contractor rank: {0}.</EA_MEC_RankChangedText>
+  <EA_MEC_DebugAdd>DEV: +5 reputation</EA_MEC_DebugAdd>
+  <EA_MEC_DebugRemove>DEV: -5 reputation</EA_MEC_DebugRemove>
+  <EA_MEC_DebugReset>DEV: reset reputation</EA_MEC_DebugReset>
+  <EA_MEC_DebugControlsDesc>Developer-only controls for testing MEC ranks and interface states.</EA_MEC_DebugControlsDesc>
+  <EA_MEC_DebugResetAid>DEV: reset aid cooldown</EA_MEC_DebugResetAid>
+  <EA_MEC_ConnectTerminal>Establish secure MEC connection</EA_MEC_ConnectTerminal>
+  <EA_MEC_CannotConnectNoPower>Cannot connect: the MEC access interface has no power.</EA_MEC_CannotConnectNoPower>
+  <EA_MEC_Operator>Operator: {0}</EA_MEC_Operator>
+  <EA_MEC_OverviewTitle>Overview</EA_MEC_OverviewTitle>
+  <EA_MEC_TradeTitle>Trade</EA_MEC_TradeTitle>
+  <EA_MEC_TradePlaceholder>The remote supply catalogue is being prepared. Humanitarian supplies are already available through the Privileges section.</EA_MEC_TradePlaceholder>
+  <EA_MEC_TechnologiesTitle>Technologies</EA_MEC_TechnologiesTitle>
+  <EA_MEC_TechnologiesPlaceholder>Technical licenses and restricted research packages will become available during the next stage of MEC integration.</EA_MEC_TechnologiesPlaceholder>
+  <EA_MEC_HumanitarianTitle>Humanitarian privileges</EA_MEC_HumanitarianTitle>
+  <EA_MEC_AidAvailable>request available</EA_MEC_AidAvailable>
+  <EA_MEC_AidCooldown>available in {0} days</EA_MEC_AidCooldown>
+  <EA_MEC_AidSharedCooldown>Shared humanitarian channel: {0}.</EA_MEC_AidSharedCooldown>
+  <EA_MEC_FoodAid>Food assistance</EA_MEC_FoodAid>
+  <EA_MEC_FoodAidDesc>Access level {0}. Request a free emergency food shipment appropriate to the colony's current contractor rank.</EA_MEC_FoodAidDesc>
+  <EA_MEC_MedicalAid>Medical assistance</EA_MEC_MedicalAid>
+  <EA_MEC_MedicalAidDesc>Access level {0}. Request a free medical shipment appropriate to the colony's current contractor rank.</EA_MEC_MedicalAidDesc>
+  <EA_MEC_SelectAid>Select shipment</EA_MEC_SelectAid>
+  <EA_MEC_AidExplanation>Both privileges share one 20-day cooldown. Higher access levels unlock better supplies; senior and strategic partners also receive larger shipments. Reputation is not spent.</EA_MEC_AidExplanation>
+  <EA_MEC_AidOption>{0} ×{1} — access level {2}</EA_MEC_AidOption>
+  <EA_MEC_AidLocked>locked</EA_MEC_AidLocked>
+  <EA_MEC_AidIncomingLabel>MEC humanitarian shipment</EA_MEC_AidIncomingLabel>
+  <EA_MEC_AidIncomingText>MEC has authorized a humanitarian delivery: {0} ×{1}. The shared support channel will recharge in 20 days.</EA_MEC_AidIncomingText>
+  <EA_MEC_ConnectionOnline>SECURE LINK ONLINE</EA_MEC_ConnectionOnline>
+  <EA_MEC_ConnectionOffline>CONNECTION LOST</EA_MEC_ConnectionOffline>
+  <EA_MEC_GamePaused>GAME PAUSED</EA_MEC_GamePaused>
+  <EA_MEC_HistoryTitle>Cooperation history</EA_MEC_HistoryTitle>
+  <EA_MEC_HistoryDesc>Recorded changes to the colony's contractor reputation and access status.</EA_MEC_HistoryDesc>
+  <EA_MEC_SecureChannelNotice>Encrypted MEC contractor channel. Unauthorized access is recorded.</EA_MEC_SecureChannelNotice>
+  <EA_MEC_CurrentClearance>CURRENT CONTRACTOR CLEARANCE</EA_MEC_CurrentClearance>
+  <EA_MEC_AccessLevelShort>ACCESS {0}</EA_MEC_AccessLevelShort>
+  <EA_MEC_AccessLevelLong>Humanitarian access level {0} / 5</EA_MEC_AccessLevelLong>
+  <EA_MEC_SummaryTrade>REMOTE TRADE</EA_MEC_SummaryTrade>
+  <EA_MEC_SummaryTechnology>TECHNICAL ACCESS</EA_MEC_SummaryTechnology>
+  <EA_MEC_SummaryAid>HUMANITARIAN CHANNEL</EA_MEC_SummaryAid>
+  <EA_MEC_SummaryPreparing>awaiting integration</EA_MEC_SummaryPreparing>
+  <EA_MEC_SummaryAidCooldown>recharging</EA_MEC_SummaryAidCooldown>
+  <EA_MEC_RecentActivity>Recent activity</EA_MEC_RecentActivity>
+  <EA_MEC_CategoryFood>Food and logistical supplies</EA_MEC_CategoryFood>
+  <EA_MEC_CategoryMedicine>Medicine and trauma equipment</EA_MEC_CategoryMedicine>
+  <EA_MEC_CategoryEquipment>Weapons and industrial equipment</EA_MEC_CategoryEquipment>
+  <EA_MEC_CategoryDrones>Drones and program modules</EA_MEC_CategoryDrones>
+  <EA_MEC_CategoryLicenses>Research licenses</EA_MEC_CategoryLicenses>
+  <EA_MEC_CategoryData>Technical data archives</EA_MEC_CategoryData>
+  <EA_MEC_CategoryProjects>Restricted experimental projects</EA_MEC_CategoryProjects>
+  <EA_MEC_ChannelLocked>CHANNEL LOCKED</EA_MEC_ChannelLocked>
+  <EA_MEC_AidUnavailable>Channel recharging</EA_MEC_AidUnavailable>
+  <EA_MEC_NoHistory>No cooperation events have been recorded yet.</EA_MEC_NoHistory>
+  <EA_MEC_DaysAgo>{0} days ago</EA_MEC_DaysAgo>
+  <EA_MEC_HistoryTotal>Total: {0}</EA_MEC_HistoryTotal>
+  <EA_MEC_FooterStatus>Clearance: {0}  •  MEC reputation: {1}</EA_MEC_FooterStatus>
+  <EA_MEC_Disconnect>Disconnect</EA_MEC_Disconnect>
+  <EA_MEC_FoodSelectionTitle>Select food shipment</EA_MEC_FoodSelectionTitle>
+  <EA_MEC_MedicalSelectionTitle>Select medical shipment</EA_MEC_MedicalSelectionTitle>
+  <EA_MEC_SelectionNotice>Selecting a shipment consumes the shared humanitarian request for the next 20 days. Reputation is not spent.</EA_MEC_SelectionNotice>
+  <EA_MEC_RequiresAccess>Requires access {0}</EA_MEC_RequiresAccess>
+  <EA_MEC_ConfirmAid>Request {0} ×{1}? Both humanitarian privileges will then be unavailable for 20 days.</EA_MEC_ConfirmAid>
+</LanguageData>

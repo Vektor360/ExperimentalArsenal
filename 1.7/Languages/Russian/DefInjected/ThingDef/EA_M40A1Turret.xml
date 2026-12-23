@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Turret_MFortyAOne.label>106-мм безоткатное орудие M40A1</EA_Turret_MFortyAOne.label>
+  <EA_Turret_MFortyAOne.description>Обслуживаемое 106-мм безоткатное орудие на треноге. Пристрелочная пуля предшествует точному противоброневому снаряду, сочетающему высокий прямой урон с небольшим кумулятивным взрывом. При выстреле позади казённой части возникает опасный конус реактивной струи длиной пять клеток. Близкая стена отражает струю, обжигая оператора, повреждая установку и заполняя позицию дымом.</EA_Turret_MFortyAOne.description>
+  <EA_Gun_MFortyAOneTurret.label>106-мм безоткатное орудие M40A1</EA_Gun_MFortyAOneTurret.label>
+  <EA_Gun_MFortyAOneTurret.description>Установленное на треноге безоткатное орудие с пристрелочным пулемётом и опасной реактивной струёй позади.</EA_Gun_MFortyAOneTurret.description>
+  <EA_Projectile_M40Spotting.label>пристрелочная пуля M40</EA_Projectile_M40Spotting.label>
+  <EA_Projectile_M40Heat.label>кумулятивный снаряд M40</EA_Projectile_M40Heat.label>
+</LanguageData>

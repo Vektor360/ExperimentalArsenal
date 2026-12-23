@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>EA_Gun_Vector</defName>
+    <label>KSV-39 "Vector"</label>
+    <description>A precision semiautomatic rifle built around a guided projectile and an optical target-tracking unit. During its deliberate lock-on cycle the sight follows a moving target, after which the bullet can make one limited mid-flight correction. It cannot curve around walls, heavy cover remains effective, and blind smoke disables guidance. Its ten-round magazine accepts only specialized Vector guided cartridges.</description>
+    <graphicData>
+      <texPath>Things/Item/Equipment/WeaponRanged/EA_Vector39</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponClasses><li>LongShots</li></weaponClasses>
+    <recipeMaker>
+      <researchPrerequisite>EA_ActiveAmmunition</researchPrerequisite>
+      <skillRequirements><Crafting>10</Crafting></skillRequirements>
+      <displayPriority>450</displayPriority>
+    </recipeMaker>
+    <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+    <statBases>
+      <WorkToMake>62000</WorkToMake>
+      <Mass>5.8</Mass>
+      <MarketValue>980</MarketValue>
+      <AccuracyTouch>0.42</AccuracyTouch>
+      <AccuracyShort>0.71</AccuracyShort>
+      <AccuracyMedium>0.91</AccuracyMedium>
+      <AccuracyLong>0.88</AccuracyLong>
+      <RangedWeapon_Cooldown>1.85</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>45</Steel>
+      <Plasteel>20</Plasteel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>ExperimentalArsenal.Verb_Vector39Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>EA_Projectile_Vector39Guided</defaultProjectile>
+        <warmupTime>1.65</warmupTime>
+        <range>39.9</range>
+        <soundCast>Shot_SniperRifle</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>6</muzzleFlashScale>
+      </li>
+    </verbs>
+    <weaponTags>
+      <li>IndustrialGunAdvanced</li>
+      <li>LongShots</li>
+    </weaponTags>
+    <tools>
+      <li><label>stock</label><capacities><li>Blunt</li></capacities><power>8</power><cooldownTime>2</cooldownTime></li>
+      <li><label>barrel</label><capacities><li>Blunt</li><li>Poke</li></capacities><power>7</power><cooldownTime>2</cooldownTime></li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable"/>
+      <li><compClass>ExperimentalArsenal.CompEquippable_Vector39</compClass></li>
+      <li Class="CompProperties_Styleable"/>
+      <li Class="CompProperties_Art">
+        <nameMaker>NamerArtWeaponGun</nameMaker>
+        <descriptionMaker>ArtDescription_WeaponGun</descriptionMaker>
+        <minQualityForArtistic>Excellent</minQualityForArtistic>
+      </li>
+      <li><compClass>CompQuality</compClass></li>
+      <li Class="CompProperties_Biocodable"/>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_Vector39Guided</defName>
+    <label>Vector guided bullet</label>
+    <thingClass>ExperimentalArsenal.Projectile_Vector39Guided</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.42</drawSize>
+      <color>(160,255,105)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>14</damageAmountBase>
+      <armorPenetrationBase>0.27</armorPenetrationBase>
+      <stoppingPower>0.65</stoppingPower>
+      <speed>75</speed>
+    </projectile>
+  </ThingDef>
+</Defs>

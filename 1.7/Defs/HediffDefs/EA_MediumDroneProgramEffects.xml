@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef><defName>EA_DroneMediumCarry40</defName><label>medium powered handling</label><description>Powered handling hardware controlled by a medium program module.</description><hediffClass>HediffWithComps</hediffClass><stages><li><statOffsets><CarryingCapacity>40</CarryingCapacity></statOffsets></li></stages></HediffDef>
+  <HediffDef><defName>EA_DroneMediumCarry90</defName><label>medium logistics handling</label><description>High-capacity cargo clamps controlled by a medium logistics matrix.</description><hediffClass>HediffWithComps</hediffClass><stages><li><statOffsets><CarryingCapacity>90</CarryingCapacity></statOffsets></li></stages></HediffDef>
+  <HediffDef><defName>EA_DroneMediumWorkSpeed</defName><label>medium production acceleration</label><description>Parallel industrial control routines improve the drone's labor throughput.</description><hediffClass>HediffWithComps</hediffClass><stages><li><statFactors><GeneralLaborSpeed>1.15</GeneralLaborSpeed></statFactors></li></stages></HediffDef>
+</Defs>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Ampulomet_ModeCommand>Payload: {0}</EA_Ampulomet_ModeCommand>
+  <EA_Ampulomet_ModeDescription>Current payload: {0}. Click to switch to {1} ampoules.</EA_Ampulomet_ModeDescription>
+  <EA_Ampulomet_CurrentMode>Ampulomet payload: {0}</EA_Ampulomet_CurrentMode>
+  <EA_Ampulomet_ModeIncendiary>white phosphorus</EA_Ampulomet_ModeIncendiary>
+  <EA_Ampulomet_ModeSmoke>smoke</EA_Ampulomet_ModeSmoke>
+</LanguageData>

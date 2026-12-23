@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="EA_DroneDiskUnlockBase" Abstract="True">
+    <thingClass>ExperimentalArsenal.Thing_DroneDiskResearchUnlock</thingClass>
+    <category>Item</category><drawerType>None</drawerType><selectable>false</selectable>
+    <thingCategories><li>Manufactured</li></thingCategories>
+    <statBases><MarketValue>0</MarketValue><Mass>0</Mass></statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_DroneDiskUnlockBase">
+    <defName>EA_DroneDiskUnlock_Infrastructure</defName><label>decoded drone-infrastructure archive</label>
+    <modExtensions><li Class="ExperimentalArsenal.DroneDiskResearchExtension"><project>EA_DroneInfrastructure</project></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="EA_DroneDiskUnlockBase">
+    <defName>EA_DroneDiskUnlock_BasicPrograms</defName><label>decoded basic-program archive</label>
+    <modExtensions><li Class="ExperimentalArsenal.DroneDiskResearchExtension"><project>EA_BasicDronePrograms</project></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="EA_DroneDiskUnlockBase">
+    <defName>EA_DroneDiskUnlock_AdvancedChassis</defName><label>decoded advanced-chassis archive</label>
+    <modExtensions><li Class="ExperimentalArsenal.DroneDiskResearchExtension"><project>EA_AdvancedSmallDroneChassis</project></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="EA_DroneDiskUnlockBase">
+    <defName>EA_DroneDiskUnlock_TacticalPrograms</defName><label>decoded tactical-program archive</label>
+    <modExtensions><li Class="ExperimentalArsenal.DroneDiskResearchExtension"><project>EA_TacticalDronePrograms</project></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="EA_DroneDiskUnlockBase">
+    <defName>EA_DroneDiskUnlock_MediumSystems</defName><label>decoded medium-drone archive</label>
+    <modExtensions><li Class="ExperimentalArsenal.DroneDiskResearchExtension"><project>EA_MediumDroneChassis</project></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>EA_DecodeDroneInfrastructureDisk</defName><label>decode drone-infrastructure disk</label>
+    <description>Extract basic drone-workshop and control-network plans from a captured encrypted MEC disk.</description>
+    <jobString>Decoding drone infrastructure archive.</jobString><workAmount>6000</workAmount><workSkill>Intellectual</workSkill>
+    <skillRequirements><Intellectual>8</Intellectual></skillRequirements><researchPrerequisite>EA_PirateSignalInterception</researchPrerequisite>
+    <ingredients><li><filter><thingDefs><li>EA_MECResearchDisk_Infrastructure</li></thingDefs></filter><count>1</count></li></ingredients>
+    <products><EA_DroneDiskUnlock_Infrastructure>1</EA_DroneDiskUnlock_Infrastructure></products>
+    <recipeUsers><li>EA_DroneAssemblyBench</li><li>EA_DroneProgrammingCenter</li></recipeUsers><effectWorking>Research</effectWorking>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>EA_DecodeBasicProgramsDisk</defName><label>decode basic-program disk</label>
+    <description>Extract fundamental utility behavior packages from a captured encrypted MEC disk.</description>
+    <jobString>Decoding basic drone programs.</jobString><workAmount>7000</workAmount><workSkill>Intellectual</workSkill>
+    <skillRequirements><Intellectual>8</Intellectual></skillRequirements><researchPrerequisite>EA_PirateSignalInterception</researchPrerequisite>
+    <ingredients><li><filter><thingDefs><li>EA_MECResearchDisk_BasicPrograms</li></thingDefs></filter><count>1</count></li></ingredients>
+    <products><EA_DroneDiskUnlock_BasicPrograms>1</EA_DroneDiskUnlock_BasicPrograms></products>
+    <recipeUsers><li>EA_DroneAssemblyBench</li><li>EA_DroneProgrammingCenter</li></recipeUsers><effectWorking>Research</effectWorking>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>EA_DecodeAdvancedChassisDisk</defName><label>decode advanced-chassis disk</label>
+    <description>Extract advanced compact-drone chassis specifications from a captured encrypted MEC disk.</description>
+    <jobString>Decoding advanced drone chassis.</jobString><workAmount>8000</workAmount><workSkill>Intellectual</workSkill>
+    <skillRequirements><Intellectual>9</Intellectual></skillRequirements><researchPrerequisite>EA_PirateSignalInterception</researchPrerequisite>
+    <ingredients><li><filter><thingDefs><li>EA_MECResearchDisk_AdvancedChassis</li></thingDefs></filter><count>1</count></li></ingredients>
+    <products><EA_DroneDiskUnlock_AdvancedChassis>1</EA_DroneDiskUnlock_AdvancedChassis></products>
+    <recipeUsers><li>EA_DroneAssemblyBench</li><li>EA_DroneProgrammingCenter</li></recipeUsers><effectWorking>Research</effectWorking>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>EA_DecodeTacticalProgramsDisk</defName><label>decode tactical-program disk</label>
+    <description>Extract advanced tactical and support behavior packages from a captured encrypted MEC disk.</description>
+    <jobString>Decoding tactical drone programs.</jobString><workAmount>9000</workAmount><workSkill>Intellectual</workSkill>
+    <skillRequirements><Intellectual>9</Intellectual></skillRequirements><researchPrerequisite>EA_PirateSignalInterception</researchPrerequisite>
+    <ingredients><li><filter><thingDefs><li>EA_MECResearchDisk_TacticalPrograms</li></thingDefs></filter><count>1</count></li></ingredients>
+    <products><EA_DroneDiskUnlock_TacticalPrograms>1</EA_DroneDiskUnlock_TacticalPrograms></products>
+    <recipeUsers><li>EA_DroneAssemblyBench</li><li>EA_DroneProgrammingCenter</li></recipeUsers><effectWorking>Research</effectWorking>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>EA_DecodeMediumSystemsDisk</defName><label>decode medium-drone systems disk</label>
+    <description>Extract reinforced medium-drone chassis specifications from a captured encrypted MEC disk.</description>
+    <jobString>Decoding medium drone systems.</jobString><workAmount>10000</workAmount><workSkill>Intellectual</workSkill>
+    <skillRequirements><Intellectual>10</Intellectual></skillRequirements><researchPrerequisite>EA_PirateSignalInterception</researchPrerequisite>
+    <ingredients><li><filter><thingDefs><li>EA_MECResearchDisk_MediumSystems</li></thingDefs></filter><count>1</count></li></ingredients>
+    <products><EA_DroneDiskUnlock_MediumSystems>1</EA_DroneDiskUnlock_MediumSystems></products>
+    <recipeUsers><li>EA_DroneAssemblyBench</li><li>EA_DroneProgrammingCenter</li></recipeUsers><effectWorking>Research</effectWorking>
+  </RecipeDef>
+</Defs>

@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Abstract="True" Name="EA_ColossalArtilleryBuildingBase" ParentName="BuildingBase">
+    <thingClass>ExperimentalArsenal.Building_ColossalArtillery</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <stealable>false</stealable>
+    <rotatable>true</rotatable>
+    <size>(5,5)</size>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-3)</interactionCellOffset>
+    <passability>PassThroughOnly</passability>
+    <pathCost>80</pathCost>
+    <fillPercent>0.58</fillPercent>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>Security</designationCategory>
+    <tickerType>Normal</tickerType>
+    <placeWorkers>
+      <li>ExperimentalArsenal.PlaceWorker_FieldEmplacementTop</li>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>EA_MonumentalBombards</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="EA_ColossalArtilleryBuildingBase">
+    <defName>EA_Turret_TsarCannon</defName>
+    <label>Tsar Cannon emplacement</label>
+    <description>A combat reconstruction of the monumental 890 mm Tsar Cannon. Its immense siege bomb can tear open fortifications or erase a tightly packed assault, but every shot requires a separate manufactured shell and a laborious reload.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/EA_TsarCannonBase</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(5,5)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Building/Security/EA_TsarCannonGun</uiIconPath>
+    <uiIconScale>0.9</uiIconScale>
+    <constructionSkillPrerequisite>11</constructionSkillPrerequisite>
+    <costList>
+      <Steel>850</Steel>
+      <WoodLog>160</WoodLog>
+      <ComponentIndustrial>12</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <MaxHitPoints>1500</MaxHitPoints>
+      <Flammability>0.25</Flammability>
+      <WorkToBuild>52000</WorkToBuild>
+      <Mass>40000</Mass>
+      <MarketValue>5200</MarketValue>
+      <Beauty>-35</Beauty>
+      <ShootingAccuracyTurret>1</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <turretGunDef>EA_Gun_TsarCannon</turretGunDef>
+      <turretBurstWarmupTime>8</turretBurstWarmupTime>
+      <turretBurstCooldownTime>38</turretBurstCooldownTime>
+      <turretTopDrawSize>5.7</turretTopDrawSize>
+      <turretTopOffset>(0,0.12)</turretTopOffset>
+    </building>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="CompProperties_Mannable">
+        <manWorkType>Violent</manWorkType>
+      </li>
+      <li Class="ExperimentalArsenal.CompProperties_ColossalArtilleryCrew" />
+      <li Class="CompProperties_Refuelable">
+        <fuelLabel>890 mm siege bombs</fuelLabel>
+        <fuelGizmoLabel>loaded siege bomb</fuelGizmoLabel>
+        <outOfFuelMessage>Needs an 890 mm siege bomb</outOfFuelMessage>
+        <fuelFilter>
+          <thingDefs>
+            <li>EA_Ammo_890mmSiegeBomb</li>
+          </thingDefs>
+        </fuelFilter>
+        <fuelCapacity>1</fuelCapacity>
+        <fuelMultiplier>1</fuelMultiplier>
+        <initialFuelPercent>0</initialFuelPercent>
+        <autoRefuelPercent>1</autoRefuelPercent>
+        <showFuelGizmo>true</showFuelGizmo>
+        <minimumFueledThreshold>1</minimumFueledThreshold>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <fuelIconPath>Things/Item/Resource/EA_Ammo_890mmSiegeBomb</fuelIconPath>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>EA_Gun_TsarCannon</defName>
+    <label>890 mm Tsar Cannon</label>
+    <description>A monumental smoothbore bombard firing immense black-powder siege bombs.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/EA_TsarCannonGun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(5.7,5.7)</drawSize>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.12</AccuracyTouch>
+      <AccuracyShort>0.38</AccuracyShort>
+      <AccuracyMedium>0.57</AccuracyMedium>
+      <AccuracyLong>0.45</AccuracyLong>
+      <RangedWeapon_Cooldown>38</RangedWeapon_Cooldown>
+      <Mass>39000</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>EA_Projectile_TsarSiegeBomb</defaultProjectile>
+        <warmupTime>8</warmupTime>
+        <range>120</range>
+        <minRange>20</minRange>
+        <burstShotCount>1</burstShotCount>
+        <forcedMissRadius>6.5</forcedMissRadius>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>22</muzzleFlashScale>
+        <consumeFuelPerShot>1</consumeFuelPerShot>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_TsarSiegeBomb</defName>
+    <label>890 mm siege bomb</label>
+    <thingClass>Projectile_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/ShellHighExplosive</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.4</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>125</damageAmountBase>
+      <armorPenetrationBase>0.35</armorPenetrationBase>
+      <stoppingPower>4</stoppingPower>
+      <speed>24</speed>
+      <explosionRadius>6.2</explosionRadius>
+      <flyOverhead>true</flyOverhead>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="EA_ColossalArtilleryBuildingBase">
+    <defName>EA_Turret_DardanellesGun</defName>
+    <label>Dardanelles bombard emplacement</label>
+    <description>A reconstructed 600 mm Ottoman great bombard assembled from two threaded bronze barrel sections. It is more accurate and faster to reload than the Tsar Cannon, concentrating its enormous projectile against a single fortified position.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/EA_DardanellesBase</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(5,5)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Building/Security/EA_DardanellesGun</uiIconPath>
+    <uiIconScale>0.9</uiIconScale>
+    <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+    <costList>
+      <Steel>650</Steel>
+      <WoodLog>220</WoodLog>
+      <ComponentIndustrial>9</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <MaxHitPoints>1250</MaxHitPoints>
+      <Flammability>0.35</Flammability>
+      <WorkToBuild>43000</WorkToBuild>
+      <Mass>16800</Mass>
+      <MarketValue>4300</MarketValue>
+      <Beauty>-30</Beauty>
+      <ShootingAccuracyTurret>1</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <turretGunDef>EA_Gun_Dardanelles</turretGunDef>
+      <turretBurstWarmupTime>6</turretBurstWarmupTime>
+      <turretBurstCooldownTime>28</turretBurstCooldownTime>
+      <turretTopDrawSize>5.5</turretTopDrawSize>
+      <turretTopOffset>(0,0.08)</turretTopOffset>
+    </building>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="CompProperties_Mannable">
+        <manWorkType>Violent</manWorkType>
+      </li>
+      <li Class="ExperimentalArsenal.CompProperties_ColossalArtilleryCrew" />
+      <li Class="CompProperties_Refuelable">
+        <fuelLabel>600 mm bombard shot</fuelLabel>
+        <fuelGizmoLabel>loaded bombard shot</fuelGizmoLabel>
+        <outOfFuelMessage>Needs a 600 mm bombard shot</outOfFuelMessage>
+        <fuelFilter>
+          <thingDefs>
+            <li>EA_Ammo_600mmBombardShot</li>
+          </thingDefs>
+        </fuelFilter>
+        <fuelCapacity>1</fuelCapacity>
+        <fuelMultiplier>1</fuelMultiplier>
+        <initialFuelPercent>0</initialFuelPercent>
+        <autoRefuelPercent>1</autoRefuelPercent>
+        <showFuelGizmo>true</showFuelGizmo>
+        <minimumFueledThreshold>1</minimumFueledThreshold>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <fuelIconPath>Things/Item/Resource/EA_Ammo_600mmBombardShot</fuelIconPath>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>EA_Gun_Dardanelles</defName>
+    <label>600 mm Dardanelles bombard</label>
+    <description>A two-piece bronze great bombard firing enormous iron-bound shot.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/EA_DardanellesGun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(5.5,5.5)</drawSize>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.14</AccuracyTouch>
+      <AccuracyShort>0.46</AccuracyShort>
+      <AccuracyMedium>0.66</AccuracyMedium>
+      <AccuracyLong>0.54</AccuracyLong>
+      <RangedWeapon_Cooldown>28</RangedWeapon_Cooldown>
+      <Mass>16000</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>EA_Projectile_DardanellesShot</defaultProjectile>
+        <warmupTime>6</warmupTime>
+        <range>140</range>
+        <minRange>18</minRange>
+        <burstShotCount>1</burstShotCount>
+        <forcedMissRadius>4.5</forcedMissRadius>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>20</muzzleFlashScale>
+        <consumeFuelPerShot>1</consumeFuelPerShot>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_DardanellesShot</defName>
+    <label>600 mm bombard shot</label>
+    <thingClass>Projectile_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/ShellHighExplosive</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>105</damageAmountBase>
+      <armorPenetrationBase>0.32</armorPenetrationBase>
+      <stoppingPower>3.5</stoppingPower>
+      <speed>27</speed>
+      <explosionRadius>5</explosionRadius>
+      <flyOverhead>true</flyOverhead>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="EA_ColossalArtilleryBuildingBase">
+    <defName>EA_Turret_MalletMortar</defName>
+    <label>Mallet's mortar emplacement</label>
+    <description>A reconstructed 36-inch segmented Victorian siege mortar. Its slow and inaccurate shell can cross an entire battlefield before producing a blast large enough to erase an entrenched formation.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/EA_MalletMortarBase</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(5,5)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Building/Security/EA_MalletMortarGun</uiIconPath>
+    <uiIconScale>0.9</uiIconScale>
+    <constructionSkillPrerequisite>12</constructionSkillPrerequisite>
+    <costList>
+      <Steel>1050</Steel>
+      <ComponentIndustrial>16</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <MaxHitPoints>1750</MaxHitPoints>
+      <Flammability>0.1</Flammability>
+      <WorkToBuild>62000</WorkToBuild>
+      <Mass>42000</Mass>
+      <MarketValue>6500</MarketValue>
+      <Beauty>-40</Beauty>
+      <ShootingAccuracyTurret>1</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <turretGunDef>EA_Gun_MalletMortar</turretGunDef>
+      <turretBurstWarmupTime>10</turretBurstWarmupTime>
+      <turretBurstCooldownTime>45</turretBurstCooldownTime>
+      <turretTopDrawSize>5.4</turretTopDrawSize>
+      <turretTopOffset>(0,0.05)</turretTopOffset>
+    </building>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="CompProperties_Mannable">
+        <manWorkType>Violent</manWorkType>
+      </li>
+      <li Class="ExperimentalArsenal.CompProperties_ColossalArtilleryCrew" />
+      <li Class="CompProperties_Refuelable">
+        <fuelLabel>914 mm mortar shells</fuelLabel>
+        <fuelGizmoLabel>loaded mortar shell</fuelGizmoLabel>
+        <outOfFuelMessage>Needs a 914 mm mortar shell</outOfFuelMessage>
+        <fuelFilter>
+          <thingDefs>
+            <li>EA_Ammo_914mmMalletShell</li>
+          </thingDefs>
+        </fuelFilter>
+        <fuelCapacity>1</fuelCapacity>
+        <fuelMultiplier>1</fuelMultiplier>
+        <initialFuelPercent>0</initialFuelPercent>
+        <autoRefuelPercent>1</autoRefuelPercent>
+        <showFuelGizmo>true</showFuelGizmo>
+        <minimumFueledThreshold>1</minimumFueledThreshold>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <fuelIconPath>Things/Item/Resource/EA_Ammo_914mmMalletShell</fuelIconPath>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>EA_Gun_MalletMortar</defName>
+    <label>914 mm Mallet mortar</label>
+    <description>A segmented 36-inch siege mortar intended to deliver an overwhelming explosive shell across the whole battlefield.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/EA_MalletMortarGun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(5.4,5.4)</drawSize>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.08</AccuracyTouch>
+      <AccuracyShort>0.28</AccuracyShort>
+      <AccuracyMedium>0.49</AccuracyMedium>
+      <AccuracyLong>0.38</AccuracyLong>
+      <RangedWeapon_Cooldown>45</RangedWeapon_Cooldown>
+      <Mass>41000</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>EA_Projectile_MalletShell</defaultProjectile>
+        <warmupTime>10</warmupTime>
+        <range>180</range>
+        <minRange>30</minRange>
+        <burstShotCount>1</burstShotCount>
+        <forcedMissRadius>8</forcedMissRadius>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>26</muzzleFlashScale>
+        <consumeFuelPerShot>1</consumeFuelPerShot>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_MalletShell</defName>
+    <label>914 mm mortar shell</label>
+    <thingClass>Projectile_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/ShellHighExplosive</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.6</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>145</damageAmountBase>
+      <armorPenetrationBase>0.38</armorPenetrationBase>
+      <stoppingPower>5</stoppingPower>
+      <speed>20</speed>
+      <explosionRadius>7.2</explosionRadius>
+      <flyOverhead>true</flyOverhead>
+    </projectile>
+  </ThingDef>
+</Defs>

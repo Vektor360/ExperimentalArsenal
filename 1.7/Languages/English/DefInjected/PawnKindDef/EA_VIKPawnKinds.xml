@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_VIK_Engineer.label>MEC field engineer</EA_VIK_Engineer.label><EA_VIK_Quartermaster.label>MEC contract quartermaster</EA_VIK_Quartermaster.label>
+  <EA_VIK_Security.label>MEC security contractor</EA_VIK_Security.label><EA_VIK_HeavySecurity.label>MEC armored contractor</EA_VIK_HeavySecurity.label>
+  <EA_VIK_SectorDirector.label>MEC sector director</EA_VIK_SectorDirector.label>
+  <EA_VIK_LogisticsDrone.label>MEC Bison logistics drone</EA_VIK_LogisticsDrone.label><EA_VIK_EngineeringDrone.label>MEC Atlas engineering drone</EA_VIK_EngineeringDrone.label>
+  <EA_VIK_CombatDrone.label>MEC Bastion combat drone</EA_VIK_CombatDrone.label><EA_VIK_DefenseDrone.label>MEC Beacon defense drone</EA_VIK_DefenseDrone.label>
+</LanguageData>

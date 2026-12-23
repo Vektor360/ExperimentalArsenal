@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EA_ImpulseControl.label>управление импульсом</EA_ImpulseControl.label>
+  <EA_ImpulseControl.description>Разработка подвижных ствольных агрегатов, накопителей отдачи и противодвижущихся балансиров, позволяющих произвести следующий выстрел до того, как первый импульс нарушит наведение. Эти системы исключительно точны в начале цикла, но теряют устойчивость при превышении расчётного режима.</EA_ImpulseControl.description>
+</LanguageData>

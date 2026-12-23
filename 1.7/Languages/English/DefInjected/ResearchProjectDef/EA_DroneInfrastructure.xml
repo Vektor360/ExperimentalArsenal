@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_DroneInfrastructure.label>support drone infrastructure</EA_DroneInfrastructure.label>
+  <EA_DroneInfrastructure.description>Separate autonomous machines from individual mechanitors by linking standardized small drones to fixed colony control centers. Dedicated assembly, command and programming stations provide a foundation for modular work and combat behavior packages.</EA_DroneInfrastructure.description>
+</LanguageData>

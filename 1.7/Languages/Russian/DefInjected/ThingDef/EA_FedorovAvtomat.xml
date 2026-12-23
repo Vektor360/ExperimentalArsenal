@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Gun_FedorovAvtomat.label>автомат Фёдорова</EA_Gun_FedorovAvtomat.label>
+  <EA_Gun_FedorovAvtomat.description>Ранняя автоматическая винтовка под мощный патрон с экспериментальной газоотводной автоматикой. Точная очередь из трёх выстрелов наносит серьёзный урон, но тяжёлому механизму требуется длительное восстановление после каждой очереди.</EA_Gun_FedorovAvtomat.description>
+  <EA_Bullet_FedorovAvtomat.label>пуля автомата Фёдорова</EA_Bullet_FedorovAvtomat.label>
+</LanguageData>

@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>EA_ExperimentalAutomaticWeapons</defName>
+    <label>experimental automatic weapons</label>
+    <description>Develop unconventional gas-operated mechanisms, reinforced receivers and prototype feed systems for experimental automatic firearms.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>EA_ExperimentalWeapons</tab>
+    <prerequisites>
+      <li>GasOperation</li>
+    </prerequisites>
+    <researchViewX>1.0</researchViewX>
+    <researchViewY>1.0</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>EA_ExtremeConfigurations</defName>
+    <label>extreme configurations</label>
+    <description>Develop weapons built around unconventional layouts, extreme packaging and mechanisms pushed beyond the limits of ordinary industrial firearms.</description>
+    <baseCost>2500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>EA_ExperimentalWeapons</tab>
+    <prerequisites>
+      <li>EA_ExperimentalAutomaticWeapons</li>
+      <li>PrecisionRifling</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <researchViewX>3.0</researchViewX>
+    <researchViewY>0.5</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>EA_UnconventionalAmmunition</defName>
+    <label>unconventional ammunition</label>
+    <description>Apply advanced precision manufacturing to unusual cartridges, projectile designs and ammunition systems that conventional weapons cannot use.</description>
+    <baseCost>2500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>EA_ExperimentalWeapons</tab>
+    <prerequisites>
+      <li>EA_ExperimentalAutomaticWeapons</li>
+      <li>PrecisionRifling</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <researchViewX>3.0</researchViewX>
+    <researchViewY>1.5</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>EA_ExperimentalDefensiveEmplacements</defName>
+    <label>experimental defensive emplacements</label>
+    <description>Develop unconventional crew-served defensive weapons that trade automation and electrical power for low construction cost and exceptional performance in the hands of a trained operator.</description>
+    <baseCost>3000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>EA_ExperimentalWeapons</tab>
+    <prerequisites>
+      <li>EA_ExperimentalAutomaticWeapons</li>
+      <li>GunTurrets</li>
+      <li>Mortars</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <researchViewX>3.0</researchViewX>
+    <researchViewY>2.5</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>EA_SpecializedFirePositions</defName>
+    <label>specialized fire positions</label>
+    <description>Develop field emplacements optimized for sharply different defensive tasks: cheap high-angle fragmentation fire, high-velocity armor penetration and chemical area denial.</description>
+    <baseCost>4200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>EA_ExperimentalWeapons</tab>
+    <prerequisites>
+      <li>EA_ExperimentalDefensiveEmplacements</li>
+      <li>PrecisionRifling</li>
+      <li>BiofuelRefining</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <researchViewX>5.0</researchViewX>
+    <researchViewY>2.5</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>EA_ActiveAmmunition</defName>
+    <label>active ammunition</label>
+    <description>Develop projectiles that are no longer passive pieces of metal. Miniature control systems correct their trajectory, programmable fuzes choose the moment of activation, and specialized structures alter their behavior during flight or on impact.</description>
+    <baseCost>4800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>EA_ExperimentalWeapons</tab>
+    <prerequisites>
+      <li>EA_UnconventionalAmmunition</li>
+      <li>MicroelectronicsBasics</li>
+      <li>PrecisionRifling</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>5.0</researchViewX>
+    <researchViewY>1.5</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>EA_MonumentalBombards</defName>
+    <label>monumental bombards</label>
+    <description>Abandon practical dimensions and reconstruct the greatest smoothbore siege weapons of history. Monumental barrels, reinforced foundations and individually manufactured shells turn entire defensive sectors into targets, while reusable roller crates make their impossible ammunition barely manageable.</description>
+    <baseCost>5000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>EA_ExperimentalWeapons</tab>
+    <prerequisites>
+      <li>EA_SpecializedFirePositions</li>
+      <li>Mortars</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <researchViewX>7.0</researchViewX>
+    <researchViewY>2.5</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>EA_ImpulseControl</defName>
+    <label>impulse control</label>
+    <description>Develop moving barrel groups, recoil accumulators and opposed balancing mechanisms that fire before the first impulse can disturb the next shot. These systems offer exceptional opening accuracy, but become unstable when pushed beyond their designed cycle.</description>
+    <baseCost>4800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>EA_ExperimentalWeapons</tab>
+    <prerequisites>
+      <li>EA_ExtremeConfigurations</li>
+      <li>PrecisionRifling</li>
+      <li>Fabrication</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>5.0</researchViewX>
+    <researchViewY>0.5</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>EA_ArtilleryGigantomania</defName>
+    <label>artillery gigantomania</label>
+    <description>Turn an entire colony into the firing mechanism of strategic siege artillery. Railway mountings, mechanical loading plants and inter-tile firing tables allow enormous shells to cross a section of the planet before striking settlements and remote threats.</description>
+    <baseCost>9600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>EA_ExperimentalWeapons</tab>
+    <prerequisites>
+      <li>EA_MonumentalBombards</li>
+      <li>MicroelectronicsBasics</li>
+      <li>PrecisionRifling</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>9.0</researchViewX>
+    <researchViewY>2.5</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>EA_AutonomousCombatModules</defName>
+    <label>autonomous combat modules</label>
+    <description>Combine compact sensors, threat-analysis processors and independent actuators into wearable systems that intercept explosives, cover a fighter's flanks, shape directional shields and stabilize casualties without interrupting their wearer.</description>
+    <baseCost>5500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>EA_ExperimentalWeapons</tab>
+    <prerequisites>
+      <li>EA_ActiveAmmunition</li>
+      <li>MicroelectronicsBasics</li>
+      <li>PoweredArmor</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>7.0</researchViewX>
+    <researchViewY>1.5</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>EA_ReactivePersonalProtection</defName>
+    <label>reactive personal protection</label>
+    <description>Integrate replaceable counter-explosive plates, reinforced powered frames and anti-fragmentation underlayers into a single heavy combat armor family. Reactive arrays blunt rockets and artillery fragments, but their violent discharge consumes expensive cassettes and endangers nearby allies.</description>
+    <baseCost>6200</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>EA_ExperimentalWeapons</tab>
+    <prerequisites>
+      <li>EA_AutonomousCombatModules</li>
+      <li>CataphractArmor</li>
+      <li>AdvancedFabrication</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>9.0</researchViewX>
+    <researchViewY>1.5</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>EA_PirateSignalInterception</defName>
+    <label>pirate signal interception</label>
+    <description>Assemble illegal spectrum analyzers, spoofed guidance transmitters and patched military receivers into a system capable of diverting passing transport pods. Interception offers an illicit route to restricted drone technology, but every stolen shipment leaves a digital trail for MEC counterintelligence.</description>
+    <baseCost>3800</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>EA_ExperimentalWeapons</tab>
+    <prerequisites>
+      <li>MicroelectronicsBasics</li>
+      <li>Fabrication</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>9.0</researchViewX>
+    <researchViewY>3.7</researchViewY>
+  </ResearchProjectDef>
+</Defs>

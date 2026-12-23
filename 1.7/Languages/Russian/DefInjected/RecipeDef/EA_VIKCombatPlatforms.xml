@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EA_DecodeVIKCombatPlatformsDisk.label>расшифровать диск боевых платформ ВИК</EA_DecodeVIKCombatPlatformsDisk.label>
+  <EA_DecodeVIKCombatPlatformsDisk.description>Изучите диагностику робототехники. Расшифровка расходует диск и добавляет одну запись в общий архив ВИК. Для открытия технологий требуются исследования.</EA_DecodeVIKCombatPlatformsDisk.description>
+  <EA_DecodeVIKCombatPlatformsDisk.jobString>Расшифровка боевых доктрин ВИК.</EA_DecodeVIKCombatPlatformsDisk.jobString>
+</LanguageData>

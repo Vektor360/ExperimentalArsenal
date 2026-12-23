@@ -1,0 +1,652 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_VIKProtectedCore</defName>
+    <label>MEC protected computing core</label>
+    <description>A sealed military computation core containing proprietary MEC threat analysis and autonomous combat doctrine. It is required to construct an MEC combat platform and cannot be manufactured by ordinary colonial industry.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_VIKProtectedCore</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.82</drawSize>
+    </graphicData>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <stackLimit>10</stackLimit>
+    <techLevel>Spacer</techLevel>
+    <tradeability>All</tradeability>
+    <statBases>
+      <MarketValue>3200</MarketValue>
+      <Mass>8</Mass>
+      <MaxHitPoints>190</MaxHitPoints>
+      <Flammability>0.03</Flammability>
+      <DeteriorationRate>0.15</DeteriorationRate>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase" Name="EA_VIKCombatChassisBase" Abstract="True">
+    <stackLimit>1</stackLimit>
+    <techLevel>Spacer</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <Flammability>0.04</Flammability>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>EA_VIKCombatPlatforms</researchPrerequisite>
+      <recipeUsers>
+        <li>EA_DroneAssemblyBench</li>
+      </recipeUsers>
+      <workAmount>24000</workAmount>
+      <workSkill>Crafting</workSkill>
+      <skillRequirements>
+        <Crafting>14</Crafting>
+      </skillRequirements>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_VIKCombatChassisBase">
+    <defName>EA_DroneChassis_VIKCombatBastion</defName>
+    <label>PBP-4 Bastion chassis</label>
+    <description>A folded MEC heavy defensive platform containing two medium program bays and a protected doctrinal core.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_VIKCombatBastion</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.25</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>6800</MarketValue>
+      <Mass>138</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>88</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <EA_CircuitBoard>8</EA_CircuitBoard>
+      <EA_Microprocessor>5</EA_Microprocessor>
+      <EA_Servo>8</EA_Servo>
+      <EA_Composite>20</EA_Composite>
+      <EA_PowerBlock>4</EA_PowerBlock>
+      <EA_VIKProtectedCore>1</EA_VIKProtectedCore>
+      <EA_VIKComposite>4</EA_VIKComposite>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_VIKCombatPlatforms</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_VIKCombatChassisBase">
+    <defName>EA_DroneChassis_VIKCombatLynx</defName>
+    <label>SHBP-7 Lynx chassis</label>
+    <description>A folded MEC quadruped assault platform containing two medium program bays and a protected doctrinal core.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_VIKCombatLynx</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.20</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>6500</MarketValue>
+      <Mass>92</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>60</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <EA_CircuitBoard>8</EA_CircuitBoard>
+      <EA_Microprocessor>6</EA_Microprocessor>
+      <EA_Servo>12</EA_Servo>
+      <EA_Composite>14</EA_Composite>
+      <EA_PowerBlock>3</EA_PowerBlock>
+      <EA_VIKProtectedCore>1</EA_VIKProtectedCore>
+      <EA_VIKComposite>3</EA_VIKComposite>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_VIKCombatPlatforms</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_VIKCombatChassisBase">
+    <defName>EA_DroneChassis_VIKCombatPeregrine</defName>
+    <label>VBP-3 Peregrine chassis</label>
+    <description>A folded MEC aerial interceptor containing two medium program bays and a protected doctrinal core.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_VIKCombatPeregrine</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.22</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>7200</MarketValue>
+      <Mass>69</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>46</Steel>
+      <ComponentIndustrial>9</ComponentIndustrial>
+      <EA_CircuitBoard>8</EA_CircuitBoard>
+      <EA_Microprocessor>7</EA_Microprocessor>
+      <EA_Servo>10</EA_Servo>
+      <EA_Composite>12</EA_Composite>
+      <EA_PowerBlock>5</EA_PowerBlock>
+      <EA_VIKProtectedCore>1</EA_VIKProtectedCore>
+      <EA_VIKComposite>4</EA_VIKComposite>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_VIKCombatPlatforms</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_VIKCombatChassisBase">
+    <defName>EA_DroneChassis_VIKCombatCorrector</defName>
+    <label>RBP-6 Corrector chassis</label>
+    <description>A folded MEC targeting and guided-missile platform containing two medium program bays and a protected doctrinal core.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_VIKCombatCorrector</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.22</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>7600</MarketValue>
+      <Mass>108</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>75</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+      <EA_CircuitBoard>10</EA_CircuitBoard>
+      <EA_Microprocessor>9</EA_Microprocessor>
+      <EA_Servo>6</EA_Servo>
+      <EA_Composite>17</EA_Composite>
+      <EA_PowerBlock>4</EA_PowerBlock>
+      <EA_VIKProtectedCore>1</EA_VIKProtectedCore>
+      <EA_VIKComposite>4</EA_VIKComposite>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_VIKCombatPlatforms</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneBase" Name="EA_VIKCombatPlatformBase" Abstract="True">
+    <statBases>
+      <CarryingCapacity>62</CarryingCapacity>
+      <MechEnergyUsageFactor>3.6</MechEnergyUsageFactor>
+    </statBases>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>2</programSlots>
+        <smallProgramSlots>0</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <controllerCapacityCost>3</controllerCapacityCost>
+        <programSkillBonus>1</programSkillBonus>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>48</Steel>
+      <Plasteel>15</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <ThingDef ParentName="EA_VIKCombatPlatformBase">
+    <defName>EA_Drone_VIKCombatBastion</defName>
+    <label>PBP-4 Bastion</label>
+    <description>A heavily armored MEC defensive platform. Its protected core can autonomously hold a combat line, shield badly wounded allies and suppress approaching threats.</description>
+    <statBases>
+      <MarketValue>6800</MarketValue>
+      <MoveSpeed>3.25</MoveSpeed>
+      <ArmorRating_Sharp>0.82</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.55</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.68</ArmorRating_Heat>
+      <MechEnergyUsageFactor>3.9</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_GroundDroneBody</body>
+      <baseBodySize>1.20</baseBodySize>
+      <baseHealthScale>2.20</baseHealthScale>
+    </race>
+    <tools>
+      <li>
+        <label>armored ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>13</power>
+        <cooldownTime>3.0</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>2</programSlots>
+        <smallProgramSlots>0</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <controllerCapacityCost>3</controllerCapacityCost>
+        <programSkillBonus>1</programSkillBonus>
+      </li>
+      <li Class="ExperimentalArsenal.CompProperties_VIKCombatAI">
+        <doctrine>Bastion</doctrine>
+        <weaponDef>EA_Weapon_DroneVIKBastionGun</weaponDef>
+        <preferredRange>25</preferredRange>
+      </li>
+    </comps>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_VIKCombatBastionDrone</defName>
+    <label>PBP-4 Bastion</label>
+    <race>EA_Drone_VIKCombatBastion</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>225</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_Drone_VIKCombatBastion</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.20</drawSize>
+          <shadowData>
+            <volume>(1.55,1.05,0.55)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_VIKCombatPlatformBase">
+    <defName>EA_Drone_VIKCombatLynx</defName>
+    <label>SHBP-7 Lynx</label>
+    <description>A fast MEC quadruped assault platform. Its doctrinal core hunts dangerous weapons, countercharges enemies crossing the defense line and changes to cautious ranged combat below half integrity.</description>
+    <statBases>
+      <MarketValue>6500</MarketValue>
+      <MoveSpeed>5.8</MoveSpeed>
+      <ArmorRating_Sharp>0.57</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.42</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.52</ArmorRating_Heat>
+      <MechEnergyUsageFactor>4.0</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_WalkerDroneBody</body>
+      <baseBodySize>1.00</baseBodySize>
+      <baseHealthScale>1.55</baseHealthScale>
+    </race>
+    <tools>
+      <li>
+        <label>powered assault claws</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>16</power>
+        <armorPenetration>0.28</armorPenetration>
+        <cooldownTime>1.65</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>2</programSlots>
+        <smallProgramSlots>0</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <controllerCapacityCost>3</controllerCapacityCost>
+        <programSkillBonus>1</programSkillBonus>
+      </li>
+      <li Class="ExperimentalArsenal.CompProperties_VIKCombatAI">
+        <doctrine>Lynx</doctrine>
+        <weaponDef>EA_Weapon_DroneVIKLynxGun</weaponDef>
+        <preferredRange>14</preferredRange>
+      </li>
+    </comps>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_VIKCombatLynxDrone</defName>
+    <label>SHBP-7 Lynx</label>
+    <race>EA_Drone_VIKCombatLynx</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>205</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_Drone_VIKCombatLynx</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.05</drawSize>
+          <shadowData>
+            <volume>(1.35,0.92,0.56)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_VIKCombatPlatformBase">
+    <defName>EA_Drone_VIKCombatPeregrine</defName>
+    <label>VBP-3 Peregrine</label>
+    <description>A medium MEC aerial interceptor. Its doctrinal core selects flanking firing points exposed to no more than one enemy and aggressively pursues retreating priority targets.</description>
+    <statBases>
+      <MarketValue>7200</MarketValue>
+      <MoveSpeed>6.8</MoveSpeed>
+      <ArmorRating_Sharp>0.44</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.28</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.50</ArmorRating_Heat>
+      <MechEnergyUsageFactor>4.3</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_AirDroneBody</body>
+      <baseBodySize>0.95</baseBodySize>
+      <baseHealthScale>1.25</baseHealthScale>
+    </race>
+    <tools>
+      <li>
+        <label>ducted fan strike</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>5</power>
+        <cooldownTime>2.5</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>2</programSlots>
+        <smallProgramSlots>0</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <controllerCapacityCost>3</controllerCapacityCost>
+        <programSkillBonus>1</programSkillBonus>
+        <highFlightCapable>true</highFlightCapable>
+        <highFlightEvasion>0.55</highFlightEvasion>
+        <highFlightEnergyPerTick>0.000012</highFlightEnergyPerTick>
+      </li>
+      <li Class="ExperimentalArsenal.CompProperties_VIKCombatAI">
+        <doctrine>Peregrine</doctrine>
+        <weaponDef>EA_Weapon_DroneVIKPeregrineGun</weaponDef>
+        <preferredRange>18</preferredRange>
+      </li>
+    </comps>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_VIKCombatPeregrineDrone</defName>
+    <label>VBP-3 Peregrine</label>
+    <race>EA_Drone_VIKCombatPeregrine</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>195</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_Drone_VIKCombatPeregrine</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.25</drawSize>
+          <shadowData>
+            <volume>(1.55,1.05,0.50)</volume>
+            <offset>(0,0,-0.20)</offset>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_VIKCombatPlatformBase">
+    <defName>EA_Drone_VIKCombatCorrector</defName>
+    <label>RBP-6 Corrector</label>
+    <description>A MEC target-designation and guided-missile platform. It marks the most dangerous enemy and reserves its missiles for heavy armor, exceptional weapons or tightly packed groups.</description>
+    <statBases>
+      <MarketValue>7600</MarketValue>
+      <MoveSpeed>3.9</MoveSpeed>
+      <ArmorRating_Sharp>0.62</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.40</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.58</ArmorRating_Heat>
+      <MechEnergyUsageFactor>3.8</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_GroundDroneBody</body>
+      <baseBodySize>1.08</baseBodySize>
+      <baseHealthScale>1.70</baseHealthScale>
+    </race>
+    <tools>
+      <li>
+        <label>sensor housing impact</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>2.8</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>2</programSlots>
+        <smallProgramSlots>0</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <controllerCapacityCost>3</controllerCapacityCost>
+        <programSkillBonus>1</programSkillBonus>
+      </li>
+      <li Class="ExperimentalArsenal.CompProperties_VIKCombatAI">
+        <doctrine>Corrector</doctrine>
+        <weaponDef>EA_Weapon_DroneVIKCorrectorLauncher</weaponDef>
+        <preferredRange>30</preferredRange>
+      </li>
+    </comps>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_VIKCombatCorrectorDrone</defName>
+    <label>RBP-6 Corrector</label>
+    <race>EA_Drone_VIKCombatCorrector</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>235</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_Drone_VIKCombatCorrector</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.12</drawSize>
+          <shadowData>
+            <volume>(1.42,0.98,0.52)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_DroneVIKBastion</defName>
+    <label>MEC heavy drone bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>14</damageAmountBase>
+      <armorPenetrationBase>0.30</armorPenetrationBase>
+      <stoppingPower>0.75</stoppingPower>
+      <speed>92</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_DroneVIKLynx</defName>
+    <label>MEC assault drone bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>13</damageAmountBase>
+      <armorPenetrationBase>0.27</armorPenetrationBase>
+      <stoppingPower>0.55</stoppingPower>
+      <speed>88</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_DroneVIKPeregrine</defName>
+    <label>MEC interceptor flechette</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>9</damageAmountBase>
+      <armorPenetrationBase>0.39</armorPenetrationBase>
+      <stoppingPower>0.20</stoppingPower>
+      <speed>135</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_DroneVIKCorrectorMissile</defName>
+    <label>MEC guided micro-missile</label>
+    <thingClass>Projectile_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/LauncherShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.65</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>24</damageAmountBase>
+      <armorPenetrationBase>0.42</armorPenetrationBase>
+      <stoppingPower>1.4</stoppingPower>
+      <speed>46</speed>
+      <explosionRadius>2.2</explosionRadius>
+      <soundExplode>Explosion_Bomb</soundExplode>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="LightMechanoidGunRanged" Name="EA_VIKCombatWeaponBase" Abstract="True">
+    <tradeability>None</tradeability>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneProgram_VIK</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.35</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>0</MarketValue>
+      <Mass>0</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="EA_VIKCombatWeaponBase">
+    <defName>EA_Weapon_DroneVIKBastionGun</defName>
+    <label>integrated Bastion heavy gun</label>
+    <statBases>
+      <AccuracyTouch>0.66</AccuracyTouch>
+      <AccuracyShort>0.82</AccuracyShort>
+      <AccuracyMedium>0.76</AccuracyMedium>
+      <AccuracyLong>0.52</AccuracyLong>
+      <RangedWeapon_Cooldown>2.25</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>EA_Projectile_DroneVIKBastion</defaultProjectile>
+        <warmupTime>0.85</warmupTime>
+        <range>35</range>
+        <burstShotCount>7</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <soundCast>Shot_HeavySMG</soundCast>
+        <muzzleFlashScale>7</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="EA_VIKCombatWeaponBase">
+    <defName>EA_Weapon_DroneVIKLynxGun</defName>
+    <label>integrated Lynx assault gun</label>
+    <statBases>
+      <AccuracyTouch>0.80</AccuracyTouch>
+      <AccuracyShort>0.84</AccuracyShort>
+      <AccuracyMedium>0.68</AccuracyMedium>
+      <AccuracyLong>0.36</AccuracyLong>
+      <RangedWeapon_Cooldown>1.45</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>EA_Projectile_DroneVIKLynx</defaultProjectile>
+        <warmupTime>0.42</warmupTime>
+        <range>29</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <soundCast>Shot_AssaultRifle</soundCast>
+        <muzzleFlashScale>6</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="EA_VIKCombatWeaponBase">
+    <defName>EA_Weapon_DroneVIKPeregrineGun</defName>
+    <label>integrated Peregrine flechette gun</label>
+    <statBases>
+      <AccuracyTouch>0.54</AccuracyTouch>
+      <AccuracyShort>0.82</AccuracyShort>
+      <AccuracyMedium>0.86</AccuracyMedium>
+      <AccuracyLong>0.70</AccuracyLong>
+      <RangedWeapon_Cooldown>1.65</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>EA_Projectile_DroneVIKPeregrine</defaultProjectile>
+        <warmupTime>0.52</warmupTime>
+        <range>36</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+        <soundCast>Shot_AssaultRifle</soundCast>
+        <muzzleFlashScale>5</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="EA_VIKCombatWeaponBase">
+    <defName>EA_Weapon_DroneVIKCorrectorLauncher</defName>
+    <label>integrated Corrector missile launcher</label>
+    <statBases>
+      <AccuracyTouch>0.30</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.86</AccuracyMedium>
+      <AccuracyLong>0.76</AccuracyLong>
+      <RangedWeapon_Cooldown>6.0</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>EA_Projectile_DroneVIKCorrectorMissile</defaultProjectile>
+        <warmupTime>1.45</warmupTime>
+        <range>39</range>
+        <minRange>6</minRange>
+        <burstShotCount>1</burstShotCount>
+        <forcedMissRadius>1.1</forcedMissRadius>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef>
+    <defName>EA_VIKCombatResearchUnlock</defName>
+    <label>MEC combat-platform decryption result</label>
+    <thingClass>ExperimentalArsenal.Thing_VIKResearchUnlock</thingClass>
+    <category>Item</category>
+    <drawerType>None</drawerType>
+    <selectable>false</selectable>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>0</MarketValue>
+      <Mass>0</Mass>
+    </statBases>
+  </ThingDef>
+  <RecipeDef>
+    <defName>EA_DecodeVIKCombatPlatformsDisk</defName>
+    <label>decode MEC combat-platform disk</label>
+    <description>Adds one entry to the shared research archive. Further research is required.</description>
+    <jobString>Decoding MEC combat-platform doctrine.</jobString>
+    <workAmount>12000</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <skillRequirements>
+      <Intellectual>10</Intellectual>
+    </skillRequirements>
+    <researchPrerequisite>EA_Diagnostics</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>EA_MECResearchDisk_CombatPlatforms</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <EA_DiskRecord>1</EA_DiskRecord>
+    </products>
+    <recipeUsers>
+      <li>EA_DroneAssemblyBench</li>
+      <li>EA_DroneProgrammingCenter</li>
+    </recipeUsers>
+    <effectWorking>Research</effectWorking>
+  </RecipeDef>
+</Defs>

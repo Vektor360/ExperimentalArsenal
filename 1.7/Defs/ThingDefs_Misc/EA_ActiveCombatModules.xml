@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Abstract="True" Name="EA_ActiveModuleBase" ParentName="ApparelBase">
+    <techLevel>Spacer</techLevel>
+    <tickerType>Normal</tickerType>
+    <thingCategories><li>ApparelUtility</li></thingCategories>
+    <tradeTags><li>Clothing</li><li>Armor</li></tradeTags>
+    <generateAllowChance>0.03</generateAllowChance>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints><Flammability>0.25</Flammability><EquipDelay>2.5</EquipDelay>
+    </statBases>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedPack</unfinishedThingDef>
+      <researchPrerequisite>EA_AutonomousCombatModules</researchPrerequisite>
+      <recipeUsers><li>FabricationBench</li></recipeUsers>
+      <useIngredientsForColor>false</useIngredientsForColor>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking><soundWorking>Recipe_Machining</soundWorking>
+      <skillRequirements><Crafting>9</Crafting></skillRequirements>
+    </recipeMaker>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity><careIfWornByCorpse>false</careIfWornByCorpse>
+      <careIfDamaged>false</careIfDamaged><wearPerDay>0</wearPerDay>
+      <bodyPartGroups><li>Waist</li></bodyPartGroups><layers><li>Belt</li></layers>
+      <wornGraphicData>
+        <renderUtilityAsPack>true</renderUtilityAsPack>
+        <north><offset>(0,-0.15)</offset></north>
+        <south><offset>(0,0.10)</offset><scale>(1.25,1)</scale></south>
+        <east><offset>(-0.34,-0.04)</offset></east>
+        <west><offset>(0.34,-0.04)</offset></west>
+        <male><scale>(0.80,0.80)</scale></male><female><scale>(0.76,0.76)</scale></female>
+        <thin><scale>(0.72,0.72)</scale></thin><hulk><scale>(0.92,0.92)</scale></hulk><fat><scale>(0.90,0.90)</scale></fat>
+      </wornGraphicData>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_ActiveModuleBase">
+    <defName>EA_Apparel_Obereg</defName><label>KAZ-6 Obereg active protection module</label>
+    <description>A compact active-protection radar and six interceptor tubes. It automatically detects hostile grenades, rockets and explosive shells, detonating them several cells away. Saturation attacks, smoke and EMP can defeat it.</description>
+    <graphicData><texPath>Things/Pawn/Humanlike/Apparel/EA_Obereg/EA_Obereg</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.78</drawSize></graphicData>
+    <apparel><wornGraphicPath>Things/Pawn/Humanlike/Apparel/EA_Obereg/EA_Obereg</wornGraphicPath></apparel>
+    <statBases><WorkToMake>16000</WorkToMake><Mass>6.2</Mass><MarketValue>1650</MarketValue></statBases>
+    <costList><Steel>45</Steel><Plasteel>20</Plasteel><ComponentIndustrial>3</ComponentIndustrial><ComponentSpacer>1</ComponentSpacer></costList>
+    <comps>
+      <li Class="CompProperties_ApparelReloadable"><maxCharges>6</maxCharges><ammoDef>EA_Ammo_OberegCassette</ammoDef><ammoCountToRefill>1</ammoCountToRefill><baseReloadTicks>240</baseReloadTicks><soundReload>Standard_Reload</soundReload><chargeNoun>interceptor</chargeNoun><displayGizmoWhileDrafted>true</displayGizmoWhileDrafted><displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted></li>
+      <li Class="ExperimentalArsenal.CompProperties_Obereg"/>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_ActiveModuleBase">
+    <defName>EA_Apparel_Argus</defName><label>NBM-40 Argus shoulder module</label>
+    <description>A permanently mounted intelligent shoulder gun. In perimeter mode it watches the wearer's flanks and rear for charging enemies. In synchronized mode it adds a short micro-caliber burst after the wearer's own shot.</description>
+    <graphicData><texPath>Things/Pawn/Humanlike/Apparel/EA_Argus/EA_Argus</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize></graphicData>
+    <apparel><wornGraphicPath>Things/Pawn/Humanlike/Apparel/EA_Argus/EA_Argus</wornGraphicPath></apparel>
+    <statBases><WorkToMake>14500</WorkToMake><Mass>7.0</Mass><MarketValue>1450</MarketValue></statBases>
+    <costList><Steel>55</Steel><Plasteel>15</Plasteel><ComponentIndustrial>4</ComponentIndustrial><ComponentSpacer>1</ComponentSpacer></costList>
+    <comps>
+      <li Class="CompProperties_ApparelReloadable"><maxCharges>60</maxCharges><ammoDef>EA_Ammo_ArgusMicro</ammoDef><ammoCountPerCharge>1</ammoCountPerCharge><baseReloadTicks>210</baseReloadTicks><soundReload>Standard_Reload</soundReload><chargeNoun>micro-round</chargeNoun><displayGizmoWhileDrafted>true</displayGizmoWhileDrafted><displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted></li>
+      <li Class="ExperimentalArsenal.CompProperties_Argus"/>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_ActiveModuleBase">
+    <defName>EA_Apparel_Zaslon</defName><label>Zaslon directional shield module</label>
+    <description>A wearable directional energy shield that permits the wearer to fire. Its threat computer automatically narrows or widens the protected arc to cover visible ranged enemies while conserving capacitor energy.</description>
+    <graphicData><texPath>Things/Pawn/Humanlike/Apparel/EA_Zaslon/EA_Zaslon</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.76</drawSize></graphicData>
+    <apparel><wornGraphicPath>Things/Pawn/Humanlike/Apparel/EA_Zaslon/EA_Zaslon</wornGraphicPath></apparel>
+    <statBases><WorkToMake>18000</WorkToMake><Mass>5.8</Mass><MarketValue>1900</MarketValue></statBases>
+    <costList><Plasteel>35</Plasteel><Uranium>15</Uranium><ComponentIndustrial>3</ComponentIndustrial><ComponentSpacer>2</ComponentSpacer></costList>
+    <comps><li Class="ExperimentalArsenal.CompProperties_Zaslon"/></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_ActiveModuleBase">
+    <defName>EA_Apparel_Feldsher</defName><label>Feldsher emergency medical module</label>
+    <description>An autonomous medical backpack with four treatment charges. It can tend a nearby ally while its wearer keeps fighting, or spend two charges to stabilize its own downed wearer before inducing protective anesthesia.</description>
+    <graphicData><texPath>Things/Pawn/Humanlike/Apparel/EA_Feldsher/EA_Feldsher</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.78</drawSize></graphicData>
+    <apparel><wornGraphicPath>Things/Pawn/Humanlike/Apparel/EA_Feldsher/EA_Feldsher</wornGraphicPath></apparel>
+    <statBases><WorkToMake>15500</WorkToMake><Mass>6.0</Mass><MarketValue>1700</MarketValue></statBases>
+    <costList><Steel>30</Steel><Plasteel>18</Plasteel><ComponentIndustrial>3</ComponentIndustrial><ComponentSpacer>1</ComponentSpacer><MedicineIndustrial>8</MedicineIndustrial></costList>
+    <comps>
+      <li Class="CompProperties_ApparelReloadable"><maxCharges>4</maxCharges><ammoDef>EA_Ammo_FeldsherCassette</ammoDef><ammoCountToRefill>1</ammoCountToRefill><baseReloadTicks>240</baseReloadTicks><soundReload>Standard_Reload</soundReload><chargeNoun>medical charge</chargeNoun><displayGizmoWhileDrafted>true</displayGizmoWhileDrafted><displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted></li>
+      <li Class="ExperimentalArsenal.CompProperties_Feldsher"/>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_Ammo_OberegCassette</defName><label>Obereg interceptor cassette</label><description>A sealed rack of six miniature active-protection interceptors.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_OberegCassette</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.72</drawSize></graphicData>
+    <stackLimit>20</stackLimit><techLevel>Spacer</techLevel><thingCategories><li>Manufactured</li></thingCategories>
+    <statBases><MarketValue>95</MarketValue><Mass>1.8</Mass><Flammability>0.35</Flammability></statBases>
+    <recipeMaker><researchPrerequisite>EA_AutonomousCombatModules</researchPrerequisite><recipeUsers><li>FabricationBench</li></recipeUsers><workAmount>700</workAmount><workSkill>Crafting</workSkill><skillRequirements><Crafting>8</Crafting></skillRequirements></recipeMaker>
+    <costList><Steel>8</Steel><Plasteel>3</Plasteel><ComponentIndustrial>1</ComponentIndustrial><Chemfuel>6</Chemfuel></costList>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_Ammo_ArgusMicro</defName><label>6x35 mm Argus micro-round</label><description>A compact caseless cartridge for the NBM-40 shoulder module.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_ArgusAmmo</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.70</drawSize></graphicData>
+    <stackLimit>600</stackLimit><techLevel>Spacer</techLevel><thingCategories><li>Manufactured</li></thingCategories>
+    <statBases><MarketValue>0.9</MarketValue><Mass>0.018</Mass><Flammability>0.55</Flammability></statBases>
+    <recipeMaker><researchPrerequisite>EA_AutonomousCombatModules</researchPrerequisite><recipeUsers><li>FabricationBench</li></recipeUsers><productCount>120</productCount><workAmount>650</workAmount><workSkill>Crafting</workSkill></recipeMaker>
+    <costList><Steel>8</Steel><Chemfuel>4</Chemfuel></costList>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_Ammo_FeldsherCassette</defName><label>Feldsher medical cassette</label><description>A four-dose sterile cartridge containing coagulants, analgesics, anesthetic and autonomous surgical consumables.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_FeldsherCassette</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.70</drawSize></graphicData>
+    <stackLimit>25</stackLimit><techLevel>Spacer</techLevel><thingCategories><li>Manufactured</li></thingCategories>
+    <statBases><MarketValue>110</MarketValue><Mass>0.9</Mass><Flammability>0.25</Flammability></statBases>
+    <recipeMaker><researchPrerequisite>EA_AutonomousCombatModules</researchPrerequisite><recipeUsers><li>FabricationBench</li></recipeUsers><workAmount>600</workAmount><workSkill>Crafting</workSkill><skillRequirements><Crafting>7</Crafting></skillRequirements></recipeMaker>
+    <costList><MedicineIndustrial>6</MedicineIndustrial><Plasteel>2</Plasteel><ComponentIndustrial>1</ComponentIndustrial></costList>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_ArgusMicro</defName><label>Argus micro-round</label>
+    <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <projectile><damageDef>Bullet</damageDef><damageAmountBase>5</damageAmountBase><armorPenetrationBase>0.09</armorPenetrationBase><stoppingPower>0.2</stoppingPower><speed>68</speed></projectile>
+  </ThingDef>
+</Defs>

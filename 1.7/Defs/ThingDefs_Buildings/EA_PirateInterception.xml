@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_PirateInterceptionConsole</defName>
+    <label>pirate interception console</label>
+    <description>An illegal radio-intelligence workstation assembled from patched military receivers, spoofed transport guidance systems and stolen encryption hardware. A researcher can use it to discover short-lived transport signals and divert their cargo, but every interception leaves a digital trail that may draw MEC retaliation.</description>
+    <thingClass>ExperimentalArsenal.Building_PirateInterceptionConsole</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData><texPath>Things/Building/Production/EA_PirateInterceptionConsole</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(3.35,2.25)</drawSize></graphicData>
+    <uiIconPath>Things/Building/Production/EA_PirateInterceptionConsole</uiIconPath>
+    <size>(3,2)</size><rotatable>true</rotatable><passability>PassThroughOnly</passability><pathCost>45</pathCost><fillPercent>0.55</fillPercent>
+    <altitudeLayer>Building</altitudeLayer><terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded><designationCategory>EA_Drones</designationCategory>
+    <hasInteractionCell>true</hasInteractionCell><interactionCellOffset>(0,0,-1)</interactionCellOffset><surfaceType>Item</surfaceType><minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories><li>BuildingsProduction</li></thingCategories>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <statBases><MaxHitPoints>310</MaxHitPoints><WorkToBuild>7200</WorkToBuild><Flammability>0.18</Flammability><Beauty>-5</Beauty><Mass>125</Mass></statBases>
+    <costList><Steel>150</Steel><Plasteel>25</Plasteel><ComponentIndustrial>8</ComponentIndustrial><ComponentSpacer>1</ComponentSpacer></costList>
+    <comps>
+      <li Class="CompProperties_Power"><compClass>CompPowerTrader</compClass><basePowerConsumption>900</basePowerConsumption><shortCircuitInRain>true</shortCircuitInRain></li>
+      <li Class="CompProperties_Flickable"/><li Class="CompProperties_Breakdownable"/>
+    </comps>
+    <placeWorkers><li>PlaceWorker_PreventInteractionSpotOverlap</li></placeWorkers>
+    <researchPrerequisites><li>EA_PirateSignalInterception</li></researchPrerequisites>
+  </ThingDef>
+</Defs>

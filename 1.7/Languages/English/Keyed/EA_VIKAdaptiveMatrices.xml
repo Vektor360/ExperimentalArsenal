@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Drone_VectorCommand>Vector thrust</EA_Drone_VectorCommand>
+  <EA_Drone_VectorCommandDesc>Select a landing cell. A ground drone can jump up to 14 cells; an aerial drone can dash up to 28. Costs 15% energy and recharges for 30 seconds.</EA_Drone_VectorCommandDesc>
+  <EA_Drone_VectorInvalidTarget>Vector thrust requires an empty, walkable, unroofed landing cell within {0} cells.</EA_Drone_VectorInvalidTarget>
+  <EA_Drone_HarpoonCommand>Magnetic harpoon</EA_Drone_HarpoonCommand>
+  <EA_Drone_HarpoonCommandDesc>Pull a small or medium hostile pawn from up to 15 cells into an empty cell beside this drone. Costs 10% energy.</EA_Drone_HarpoonCommandDesc>
+  <EA_Drone_HarpoonInvalidTarget>The harpoon requires line of sight to a hostile small or medium target within 15 cells. Large targets and drones in high flight cannot be pulled.</EA_Drone_HarpoonInvalidTarget>
+  <EA_Drone_HarpoonNoLandingCell>There is no free cell beside the drone for the pulled target.</EA_Drone_HarpoonNoLandingCell>
+  <EA_Drone_SpecialCooldown>System recharging: {0}.</EA_Drone_SpecialCooldown>
+  <EA_Drone_SpecialLowEnergy>At least {0} energy is required.</EA_Drone_SpecialLowEnergy>
+  <EA_Drone_MirageConcealed>Mirage: concealed</EA_Drone_MirageConcealed>
+  <EA_Drone_MirageVisible>Mirage: visible; concealment forms after 3 seconds at rest</EA_Drone_MirageVisible>
+  <EA_Drone_AegisTriggered>AEGIS</EA_Drone_AegisTriggered>
+  <EA_Drone_AegisActive>Aegis shield: active ({0})</EA_Drone_AegisActive>
+  <EA_Drone_AegisReady>Aegis shield: charged</EA_Drone_AegisReady>
+  <EA_Drone_AegisCooldown>Aegis shield recharge: {0}</EA_Drone_AegisCooldown>
+  <EA_VIKAdaptiveResearchUnlockedTitle>Adaptive MEC matrices decoded</EA_VIKAdaptiveResearchUnlockedTitle>
+  <EA_VIKAdaptiveResearchUnlockedText>The Vector, Mirage, Aegis and Harpoon medium program modules can now be assembled at a drone programming center.</EA_VIKAdaptiveResearchUnlockedText>
+</LanguageData>

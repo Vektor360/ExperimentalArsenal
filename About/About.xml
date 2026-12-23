@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ModMetaData>
+
+  <name>Experimental Arsenal</name>
+
+  <author>aefa1</author>
+
+  <packageId>aefa.experimentalarsenal</packageId>
+
+  <modVersion>0.60.4</modVersion>
+
+  <supportedVersions>
+
+    <li>1.7</li>
+
+  </supportedVersions>
+
+  <modDependencies><li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li></modDependencies>
+
+  <loadAfter>
+
+    <li>brrainz.harmony</li>
+
+    <li>CETeam.CombatExtended</li>
+
+  </loadAfter>
+
+  <description>Adds experimental firearms, artillery and unconventional weapon systems, including physical ammunition, crew-served defensive emplacements and specialized field artillery.</description>
+
+</ModMetaData>
+
+
+
+

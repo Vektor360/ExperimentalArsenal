@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_Shell_M40A1Heat</defName>
+    <label>106 mm M40 shaped-charge shell</label>
+    <description>A complete 106 mm high-explosive anti-tank round for the M40A1 recoilless rifle. The gun can hold three rounds; additional shells must be hauled from a stockpile.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_Shell_M40A1Heat</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.78</drawSize>
+    </graphicData>
+    <stackLimit>25</stackLimit>
+    <techLevel>Industrial</techLevel>
+    <thingCategories><li>Manufactured</li></thingCategories>
+    <statBases>
+      <MaxHitPoints>70</MaxHitPoints>
+      <MarketValue>48</MarketValue>
+      <Mass>2.8</Mass>
+      <Flammability>0.65</Flammability>
+      <DeteriorationRate>1.5</DeteriorationRate>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+      <Chemfuel>10</Chemfuel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_ExperimentalDefensiveEmplacements</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <workAmount>1500</workAmount>
+      <targetCountAdjustment>5</targetCountAdjustment>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers><li>TableMachining</li></recipeUsers>
+      <skillRequirements><Crafting>6</Crafting></skillRequirements>
+      <displayPriority>435</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+</Defs>

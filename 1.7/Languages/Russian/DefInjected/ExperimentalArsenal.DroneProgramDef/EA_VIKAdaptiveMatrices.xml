@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_DroneProgram_VIKVector.label>реактивная матрица «Вектор»</EA_DroneProgram_VIKVector.label>
+  <EA_DroneProgram_VIKVector.description>Управляет компактными реактивными движителями. Наземные дроны перепрыгивают препятствия, а воздушные совершают значительно более дальний рывок.</EA_DroneProgram_VIKVector.description>
+  <EA_DroneProgram_VIKMirage.label>миметическая матрица «Мираж»</EA_DroneProgram_VIKMirage.label>
+  <EA_DroneProgram_VIKMirage.description>Координирует адаптивные оптические поверхности. Неподвижный дрон исчезает из дальнего автоматического целеуказания, пока не двинется, не атакует или не получит урон.</EA_DroneProgram_VIKMirage.description>
+  <EA_DroneProgram_VIKAegis.label>аварийная защитная матрица «Эгида»</EA_DroneProgram_VIKAegis.label>
+  <EA_DroneProgram_VIKAegis.description>Распознаёт потенциально смертельный удар, отменяет его и поднимает кратковременный аварийный щит. Герметичный конденсатор перезаряжается двое суток.</EA_DroneProgram_VIKAegis.description>
+  <EA_DroneProgram_VIKHarpoon.label>матрица магнитной лебёдки «Гарпун»</EA_DroneProgram_VIKHarpoon.label>
+  <EA_DroneProgram_VIKHarpoon.description>Управляет силовым крюком и магнитной лебёдкой, способной подтянуть малую или среднюю враждебную цель в радиус ближнего боя с пятнадцати клеток.</EA_DroneProgram_VIKHarpoon.description>
+</LanguageData>

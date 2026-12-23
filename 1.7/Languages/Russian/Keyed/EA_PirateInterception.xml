@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_PirateSearchToggle>Поиск транспортных сигналов</EA_PirateSearchToggle>
+  <EA_PirateSearchToggleDesc>Разрешить исследователям искать уязвимые сигналы транспортных капсул. Комплекс потребляет 900 Вт и постепенно оставляет цифровой след только после фактического перехвата.</EA_PirateSearchToggleDesc>
+  <EA_PirateOpenSignal>Открыть перехваченный сигнал</EA_PirateOpenSignal>
+  <EA_PirateOpenSignalDesc>Выбрать способ перехвата. Сигнал исчезнет через {0}.</EA_PirateOpenSignalDesc>
+  <EA_PirateForceOperate>Работать за объектом «{0}»</EA_PirateForceOperate>
+  <EA_PirateInspectSignal>Сигнал: {0}\nДо ухода цели: {1}</EA_PirateInspectSignal>
+  <EA_PirateInspectSearch>Поиск: {0}\nПрогресс обнаружения: {1}</EA_PirateInspectSearch>
+  <EA_PirateInspectTrace>Цифровой след: {0}%</EA_PirateInspectTrace>
+  <EA_PirateSearchActive>активен</EA_PirateSearchActive>
+  <EA_PirateSearchStopped>остановлен</EA_PirateSearchStopped>
+  <EA_PirateSignalDetected_Label>Обнаружен транспортный сигнал</EA_PirateSignalDetected_Label>
+  <EA_PirateSignalDetected_Text>Пиратский комплекс обнаружил цель: {0}.\n\nЗащита сигнала: {1}/5.\nОжидаемая ценность: {2}/5.\n\nТранспорт покинет сектор примерно через шесть часов. Выберите комплекс перехвата, чтобы подменить координаты, сбить транспорт или попытаться захватить весь груз.</EA_PirateSignalDetected_Text>
+  <EA_PirateSignalExpired_Label>Транспортный сигнал потерян</EA_PirateSignalExpired_Label>
+  <EA_PirateSignalExpired_Text>Перехваченный транспорт покинул сектор до того, как колония успела вмешаться. Комплекс возобновит поиск следующей цели.</EA_PirateSignalExpired_Text>
+  <EA_PirateInterceptionSuccess_Label>Перехват завершён</EA_PirateInterceptionSuccess_Label>
+  <EA_PirateInterceptionSuccess_Text>Операция против цели «{0}» завершена. Текущий цифровой след колонии: {1}%.</EA_PirateInterceptionSuccess_Text>
+  <EA_PirateWindowTitle>ПИРАТСКИЙ ПЕРЕХВАТ ТРАНСПОРТА</EA_PirateWindowTitle>
+  <EA_PirateWindowCountdown>До потери сигнала: {0}</EA_PirateWindowCountdown>
+  <EA_PirateWindowRatings>Защита {0}/5 · ценность {1}/5</EA_PirateWindowRatings>
+  <EA_PirateIntercept>Начать перехват</EA_PirateIntercept>
+  <EA_PirateModeSpoof>Подменить координаты</EA_PirateModeSpoof>
+  <EA_PirateModeSpoofDesc>Незаметно изменить точку доставки. Груза будет значительно меньше, зато цифровой след уменьшен вдвое. Военный транспорт может уйти, оставив только случайную техническую добычу.</EA_PirateModeSpoofDesc>
+  <EA_PirateModeShoot>Сбить транспорт</EA_PirateModeShoot>
+  <EA_PirateModeShootDesc>Нарушить работу капсулы и вынудить её аварийно сесть. Обычный объём добычи и средний цифровой след. Военный экипаж или дроны переживут падение и вступят в бой.</EA_PirateModeShootDesc>
+  <EA_PirateModeSeize>Полный захват</EA_PirateModeSeize>
+  <EA_PirateModeSeizeDesc>Взломать управление и увести весь транспорт к колонии. Примерно на 40% больше добычи, но резко возрастает цифровой след, а военный груз окажет максимальное сопротивление.</EA_PirateModeSeizeDesc>
+  <EA_PirateRetaliation_Label>Карательная экспедиция ВИК</EA_PirateRetaliation_Label>
+  <EA_PirateRetaliation_Text>Контрразведка Военно-инженерной коалиции сопоставила украденные навигационные ключи с вашей колонией. Ударная группа получила приказ уничтожить пиратский комплекс и вернуть закрытые технологии.</EA_PirateRetaliation_Text>
+  <EA_PirateSignal_Cargo_Label>гражданская грузовая капсула</EA_PirateSignal_Cargo_Label>
+  <EA_PirateSignal_Cargo_Desc>Слабо защищённая автоматическая доставка промышленных материалов. Самая безопасная цель, хотя содержимое контейнера определено лишь приблизительно.</EA_PirateSignal_Cargo_Desc>
+  <EA_PirateSignal_Technical_Label>техническая доставка</EA_PirateSignal_Technical_Label>
+  <EA_PirateSignal_Technical_Desc>Транспорт с компонентами, программными модулями и запасными частями дронов. Защита навигационного канала выше обычной.</EA_PirateSignal_Technical_Desc>
+  <EA_PirateSignal_CombatDrones_Label>транспорт боевых дронов</EA_PirateSignal_CombatDrones_Label>
+  <EA_PirateSignal_CombatDrones_Desc>Грузовые капсулы перевозят активируемые боевые машины ВИК. Осторожная подмена может дать детали, но аварийная посадка разбудит охранные протоколы.</EA_PirateSignal_CombatDrones_Desc>
+  <EA_PirateSignal_AssaultTransport_Label>боевой десантный транспорт</EA_PirateSignal_AssaultTransport_Label>
+  <EA_PirateSignal_AssaultTransport_Desc>Военный канал, ошибочно попавший в диапазон комплекса. Любая грубая попытка перехвата направит хорошо вооружённый десант прямо к колонии.</EA_PirateSignal_AssaultTransport_Desc>
+  <EA_PirateSignal_SecretTransfer_Label>секретная перевозка ВИК</EA_PirateSignal_SecretTransfer_Label>
+  <EA_PirateSignal_SecretTransfer_Desc>Редкий закрытый транспорт с исследовательским архивом. Захват гарантирует диск ещё не освоенного направления дронов, но ВИК неизбежно отследит его навигационный ключ и подготовит сильный ответный удар.</EA_PirateSignal_SecretTransfer_Desc>
+</LanguageData>

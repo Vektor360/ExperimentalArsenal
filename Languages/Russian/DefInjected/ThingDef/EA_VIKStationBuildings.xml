@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_VIKSentryTurret.label>автономная турель ВИК</EA_VIKSentryTurret.label>
+  <EA_VIKSentryTurret.description>Укреплённая автономная турель инженерных станций ВИК. Герметичный локальный источник питания позволяет ей работать даже при повреждении общей сети.</EA_VIKSentryTurret.description>
+  <EA_VIKHeavySentry.label>тяжёлая автономная турель ВИК</EA_VIKHeavySentry.label>
+  <EA_VIKHeavySentry.description>Двуствольная автономная турель, защищающая редкие инженерные станции Коалиции.</EA_VIKHeavySentry.description>
+  <EA_VIKPowerCore.label>компактный энергоблок ВИК</EA_VIKPowerCore.label>
+  <EA_VIKPowerCore.description>Герметичный турбинно-конденсаторный энергоблок Коалиции. Несколько резервирующих блоков делают станцию устойчивой к повреждению сети.</EA_VIKPowerCore.description>
+  <EA_VIKChargingHub.label>сервисный узел дронов ВИК</EA_VIKChargingHub.label>
+  <EA_VIKChargingHub.description>Двойная индукционная платформа для быстрой зарядки и диагностики дронов Коалиции.</EA_VIKChargingHub.description>
+  <EA_VIKAssemblyBay.label>сборочный док дронов ВИК</EA_VIKAssemblyBay.label>
+  <EA_VIKAssemblyBay.description>Военный док сборки и капитального обслуживания дронов. Парные манипуляторы помогают инженерам работать с малыми и средними корпусами.</EA_VIKAssemblyBay.description>
+  <EA_VIKSecureWarehouse.label>защищённый технологический склад ВИК</EA_VIKSecureWarehouse.label>
+  <EA_VIKSecureWarehouse.description>Бронированный склад Коалиции с климат-контролем для корпусов дронов, программных модулей, компонентов и стратегических материалов.</EA_VIKSecureWarehouse.description>
+</LanguageData>

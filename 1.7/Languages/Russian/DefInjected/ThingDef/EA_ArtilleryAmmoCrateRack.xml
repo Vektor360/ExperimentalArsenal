@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_ArtilleryAmmoCrateRack.label>артиллерийский ящик боеприпасов</EA_ArtilleryAmmoCrateRack.label>
+  <EA_ArtilleryAmmoCrateRack.description>Усиленный герметичный артиллерийский ящик, используемый как компактный стеллаж для снарядов. Принимает только боеприпасы сверхтяжёлой артиллерии и вмещает восемь стопок — на две больше обычного стеллажа. Команда «Подготовить к переносу» закрывает ящик вместе со всеми снарядами внутри; после этого его можно переносить, хранить на складе и устанавливать на новом месте.</EA_ArtilleryAmmoCrateRack.description>
+  <EA_MinifiedArtilleryAmmoCrate.label>закрытый артиллерийский ящик боеприпасов</EA_MinifiedArtilleryAmmoCrate.label>
+</LanguageData>

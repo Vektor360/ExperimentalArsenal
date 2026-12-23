@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Ampulomet_ModeCommand>Боеприпас: {0}</EA_Ampulomet_ModeCommand>
+  <EA_Ampulomet_ModeDescription>Текущий боеприпас: {0}. Нажмите, чтобы переключиться на ампулы типа «{1}».</EA_Ampulomet_ModeDescription>
+  <EA_Ampulomet_CurrentMode>Боеприпас ампуломёта: {0}</EA_Ampulomet_CurrentMode>
+  <EA_Ampulomet_ModeIncendiary>белый фосфор</EA_Ampulomet_ModeIncendiary>
+  <EA_Ampulomet_ModeSmoke>дымовой</EA_Ampulomet_ModeSmoke>
+</LanguageData>

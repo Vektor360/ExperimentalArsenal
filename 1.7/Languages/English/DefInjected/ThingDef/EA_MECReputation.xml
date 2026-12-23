@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_MECAccessTerminal.label>MEC access interface</EA_MECAccessTerminal.label>
+  <EA_MECAccessTerminal.description>A serialized, tamper-resistant Coalition communications terminal. It authenticates the colony as a contractor, displays MEC reputation and rank privileges, and will later provide access to Coalition contracts and restricted services. The interface cannot be manufactured by ordinary means.</EA_MECAccessTerminal.description>
+</LanguageData>

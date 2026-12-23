@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EA_DroneProgramModule_VIKVector.label>программный модуль «Вектор»</EA_DroneProgramModule_VIKVector.label>
+  <EA_DroneProgramModule_VIKVector.description>Защищённая средняя кассета с системой управления реактивной тягой и усиленными импульсными гироскопами.</EA_DroneProgramModule_VIKVector.description>
+  <EA_DroneProgramModule_VIKMirage.label>программный модуль «Мираж»</EA_DroneProgramModule_VIKMirage.label>
+  <EA_DroneProgramModule_VIKMirage.description>Защищённая средняя кассета, управляющая адаптивной оптикой и ложными электронными сигнатурами.</EA_DroneProgramModule_VIKMirage.description>
+  <EA_DroneProgramModule_VIKAegis.label>программный модуль «Эгида»</EA_DroneProgramModule_VIKAegis.label>
+  <EA_DroneProgramModule_VIKAegis.description>Защищённая средняя кассета с герметичным конденсатором аварийного щита.</EA_DroneProgramModule_VIKAegis.description>
+  <EA_DroneProgramModule_VIKHarpoon.label>программный модуль «Гарпун»</EA_DroneProgramModule_VIKHarpoon.label>
+  <EA_DroneProgramModule_VIKHarpoon.description>Защищённая средняя кассета с прицельной электроникой, регулятором натяжения троса и приводом магнитной лебёдки.</EA_DroneProgramModule_VIKHarpoon.description>
+  <EA_MECResearchDisk_AdaptiveMatrices.label>зашифрованный диск ВИК: адаптивные матрицы</EA_MECResearchDisk_AdaptiveMatrices.label>
+  <EA_MECResearchDisk_AdaptiveMatrices.description>Изучите диагностику робототехники. Расшифровка расходует диск и добавляет одну запись в общий архив ВИК. Для открытия технологий требуются исследования.</EA_MECResearchDisk_AdaptiveMatrices.description>
+  <EA_VIKAdaptiveResearchUnlock.label>результат расшифровки адаптивных матриц ВИК</EA_VIKAdaptiveResearchUnlock.label>
+</LanguageData>

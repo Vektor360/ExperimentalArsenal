@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchTabDef>
+    <defName>EA_ExperimentalWeapons</defName>
+    <label>experimental weapons</label>
+    <generalTitle>Experimental weapons research</generalTitle>
+    <generalDescription>Develop unconventional firearms, artillery and other prototype weapon systems.</generalDescription>
+  </ResearchTabDef>
+</Defs>

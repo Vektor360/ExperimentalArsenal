@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Gun_GyrojetCarbine.label>карабин Gyrojet</EA_Gun_GyrojetCarbine.label>
+  <EA_Gun_GyrojetCarbine.description>Экспериментальный лёгкий карабин, запускающий миниатюрные самодвижущиеся ракеты. Ракета медленно покидает ствол и почти безвредна в упор, но её двигатель разгоняет снаряд в полёте, резко повышая урон и бронепробиваемость на средней и дальней дистанции.</EA_Gun_GyrojetCarbine.description>
+  <EA_Projectile_Gyrojet.label>микроракета Gyrojet</EA_Projectile_Gyrojet.label>
+</LanguageData>

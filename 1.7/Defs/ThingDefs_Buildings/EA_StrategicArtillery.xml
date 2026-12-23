@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Abstract="True" Name="EA_StrategicArtilleryBase" ParentName="BuildingBase">
+    <thingClass>ExperimentalArsenal.Building_StrategicArtillery</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType><altitudeLayer>Building</altitudeLayer>
+    <stealable>false</stealable><rotatable>true</rotatable><hasInteractionCell>false</hasInteractionCell>
+    <passability>Standable</passability><pathCost>100</pathCost><fillPercent>0.65</fillPercent>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded><designationCategory>Security</designationCategory>
+    <tickerType>Normal</tickerType>
+    <placeWorkers><li>ExperimentalArsenal.PlaceWorker_FieldEmplacementTop</li></placeWorkers>
+    <researchPrerequisites><li>EA_ArtilleryGigantomania</li></researchPrerequisites>
+    <comps><li Class="CompProperties_Forbiddable"/><li Class="ExperimentalArsenal.CompProperties_StrategicArtillery"/></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_StrategicArtilleryBase">
+    <defName>EA_Turret_KarlGerat</defName><label>Karl-Gerät strategic mortar</label>
+    <description>A self-propelled 600 mm siege mortar immobilized on a reinforced firing bed. Four crew prepare one strategic shell at a time. Its short strategic reach is compensated by overwhelming blast against nearby sites and player maps.</description>
+    <size>(7,6)</size><graphicData><texPath>Things/Building/Security/EA_KarlGeratBase</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(7,6)</drawSize></graphicData>
+    <uiIconPath>Things/Building/Security/EA_KarlGeratGun</uiIconPath><uiIconScale>0.75</uiIconScale>
+    <constructionSkillPrerequisite>12</constructionSkillPrerequisite>
+    <costList><Steel>1800</Steel><Plasteel>120</Plasteel><ComponentIndustrial>25</ComponentIndustrial><ComponentSpacer>3</ComponentSpacer></costList>
+    <statBases><MaxHitPoints>2600</MaxHitPoints><Flammability>0.08</Flammability><WorkToBuild>90000</WorkToBuild><Mass>124000</Mass><MarketValue>18000</MarketValue><Beauty>-60</Beauty><ShootingAccuracyTurret>1</ShootingAccuracyTurret></statBases>
+    <building><ai_combatDangerous>true</ai_combatDangerous><turretGunDef>EA_Gun_KarlGeratStrategic</turretGunDef><turretTopDrawSize>6.3</turretTopDrawSize></building>
+    <comps Inherit="false"><li Class="CompProperties_Forbiddable"/><li Class="ExperimentalArsenal.CompProperties_StrategicArtillery"/><li Class="CompProperties_Refuelable"><fuelLabel>600 mm Karl shells</fuelLabel><fuelGizmoLabel>loaded strategic shell</fuelGizmoLabel><outOfFuelMessage>Needs a 600 mm Karl shell</outOfFuelMessage><fuelFilter><thingDefs><li>EA_Ammo_600mmKarlShell</li></thingDefs></fuelFilter><fuelCapacity>1</fuelCapacity><initialFuelPercent>0</initialFuelPercent><autoRefuelPercent>1</autoRefuelPercent><showFuelGizmo>false</showFuelGizmo><consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed><fuelIconPath>Things/Item/Resource/EA_Ammo_600mmKarlShell</fuelIconPath></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_StrategicArtilleryBase">
+    <defName>EA_Turret_Dora</defName><label>Dora railway gun</label>
+    <description>An 800 mm railway siege gun assembled on a colossal twin-track carriage. Six crew can prepare either a high-explosive shell for settlements and groups or a concrete-piercing shell for hardened sites.</description>
+    <size>(12,5)</size><graphicData><texPath>Things/Building/Security/EA_DoraBase</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(12,5)</drawSize></graphicData>
+    <uiIconPath>Things/Building/Security/EA_DoraGun</uiIconPath><uiIconScale>0.65</uiIconScale>
+    <constructionSkillPrerequisite>14</constructionSkillPrerequisite>
+    <costList><Steel>5000</Steel><Plasteel>350</Plasteel><ComponentIndustrial>60</ComponentIndustrial><ComponentSpacer>12</ComponentSpacer></costList>
+    <statBases><MaxHitPoints>5200</MaxHitPoints><Flammability>0.04</Flammability><WorkToBuild>220000</WorkToBuild><Mass>1350000</Mass><MarketValue>52000</MarketValue><Beauty>-100</Beauty><ShootingAccuracyTurret>1</ShootingAccuracyTurret></statBases>
+    <building><ai_combatDangerous>true</ai_combatDangerous><turretGunDef>EA_Gun_DoraStrategic</turretGunDef><turretTopDrawSize>8.5</turretTopDrawSize><turretTopOffset>(0.7,0)</turretTopOffset></building>
+    <comps Inherit="false"><li Class="CompProperties_Forbiddable"/><li Class="ExperimentalArsenal.CompProperties_StrategicArtillery"/><li Class="CompProperties_Refuelable"><fuelLabel>800 mm Dora shells</fuelLabel><fuelGizmoLabel>loaded strategic shell</fuelGizmoLabel><outOfFuelMessage>Needs an 800 mm Dora shell</outOfFuelMessage><fuelFilter><thingDefs><li>EA_Ammo_800mmDoraHE</li><li>EA_Ammo_800mmDoraPenetrator</li></thingDefs></fuelFilter><fuelCapacity>1</fuelCapacity><initialFuelPercent>0</initialFuelPercent><autoRefuelPercent>1</autoRefuelPercent><showFuelGizmo>false</showFuelGizmo><consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed><fuelIconPath>Things/Item/Resource/EA_Ammo_800mmDoraHE</fuelIconPath></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_StrategicArtilleryBase">
+    <defName>EA_Turret_ParisGun</defName><label>Paris Gun long-range battery</label>
+    <description>An extreme 210 mm long-range gun with an impossibly long barrel and a reinforced firing platform. It reaches 160 world tiles and sacrifices blast and accuracy for exceptional strategic range.</description>
+    <size>(9,4)</size><graphicData><texPath>Things/Building/Security/EA_ParisGunBase</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(9,4)</drawSize></graphicData>
+    <uiIconPath>Things/Building/Security/EA_ParisGunGun</uiIconPath><uiIconScale>0.65</uiIconScale>
+    <constructionSkillPrerequisite>13</constructionSkillPrerequisite>
+    <costList><Steel>2600</Steel><Plasteel>180</Plasteel><ComponentIndustrial>35</ComponentIndustrial><ComponentSpacer>6</ComponentSpacer></costList>
+    <statBases><MaxHitPoints>3300</MaxHitPoints><Flammability>0.05</Flammability><WorkToBuild>140000</WorkToBuild><Mass>256000</Mass><MarketValue>30000</MarketValue><Beauty>-75</Beauty><ShootingAccuracyTurret>1</ShootingAccuracyTurret></statBases>
+    <building><ai_combatDangerous>true</ai_combatDangerous><turretGunDef>EA_Gun_ParisStrategic</turretGunDef><turretTopDrawSize>7.5</turretTopDrawSize><turretTopOffset>(0.55,0)</turretTopOffset></building>
+    <comps Inherit="false"><li Class="CompProperties_Forbiddable"/><li Class="ExperimentalArsenal.CompProperties_StrategicArtillery"/><li Class="CompProperties_Refuelable"><fuelLabel>210 mm long-range shells</fuelLabel><fuelGizmoLabel>loaded strategic shell</fuelGizmoLabel><outOfFuelMessage>Needs a 210 mm long-range shell</outOfFuelMessage><fuelFilter><thingDefs><li>EA_Ammo_210mmParisShell</li></thingDefs></fuelFilter><fuelCapacity>1</fuelCapacity><initialFuelPercent>0</initialFuelPercent><autoRefuelPercent>1</autoRefuelPercent><showFuelGizmo>false</showFuelGizmo><consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed><fuelIconPath>Things/Item/Resource/EA_Ammo_210mmParisShell</fuelIconPath></li></comps>
+  </ThingDef>
+
+  <ThingDef Abstract="True" Name="EA_StrategicDisplayGun" ParentName="BaseWeaponTurret"><verbs><li><verbClass>Verb_Shoot</verbClass><defaultProjectile>EA_Projectile_StrategicDummy</defaultProjectile><range>0.1</range><warmupTime>100</warmupTime><burstShotCount>1</burstShotCount><targetParams><canTargetLocations>false</canTargetLocations><canTargetPawns>false</canTargetPawns><canTargetBuildings>false</canTargetBuildings></targetParams></li></verbs></ThingDef>
+  <ThingDef ParentName="EA_StrategicDisplayGun"><defName>EA_Gun_KarlGeratStrategic</defName><label>600 mm Karl mortar</label><graphicData><texPath>Things/Building/Security/EA_KarlGeratGun</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(6.3,6.3)</drawSize></graphicData></ThingDef>
+  <ThingDef ParentName="EA_StrategicDisplayGun"><defName>EA_Gun_DoraStrategic</defName><label>800 mm Dora gun</label><graphicData><texPath>Things/Building/Security/EA_DoraGun</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(8.5,8.5)</drawSize></graphicData></ThingDef>
+  <ThingDef ParentName="EA_StrategicDisplayGun"><defName>EA_Gun_ParisStrategic</defName><label>210 mm Paris Gun</label><graphicData><texPath>Things/Building/Security/EA_ParisGunGun</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(7.5,7.5)</drawSize></graphicData></ThingDef>
+  <ThingDef ParentName="BaseBullet"><defName>EA_Projectile_StrategicDummy</defName><label>strategic placeholder</label><graphicData><texPath>Things/Building/Security/EA_StrategicTransparentGun</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.01</drawSize></graphicData><projectile><damageDef>Blunt</damageDef><damageAmountBase>1</damageAmountBase><speed>1</speed></projectile></ThingDef>
+</Defs>

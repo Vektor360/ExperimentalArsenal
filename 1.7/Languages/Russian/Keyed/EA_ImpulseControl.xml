@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_AN94_ModeCommand>Режим огня: {0}</EA_AN94_ModeCommand>
+  <EA_AN94_ModeDescription>Текущий цикл стрельбы: {0}. Нажмите, чтобы переключиться на режим «{1}». В цикле из шести выстрелов первые две пули по-прежнему выпускаются сверхбыстро, после чего темп снижается, а восстановление увеличивается.</EA_AN94_ModeDescription>
+  <EA_AN94_CurrentMode>Цикл стрельбы АН-94: {0}</EA_AN94_CurrentMode>
+  <EA_AN94_ModeHyperburst>гиперочередь из двух</EA_AN94_ModeHyperburst>
+  <EA_AN94_ModeAutomatic>автоматическая очередь из шести</EA_AN94_ModeAutomatic>
+  <EA_RPR6_StabilityGizmo>Стабилизатор импульса</EA_RPR6_StabilityGizmo>
+  <EA_RPR6_StabilityReady>Стабилизатор импульса: готов</EA_RPR6_StabilityReady>
+  <EA_RPR6_StabilityRecovering>Стабилизатор импульса: восстановление ({0})</EA_RPR6_StabilityRecovering>
+</LanguageData>

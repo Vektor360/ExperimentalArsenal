@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>EA_VIKTargetMarked</defName><label>MEC target designation</label>
+    <description>This target is being continuously ranged and prioritized by an MEC combat network.</description>
+    <hediffClass>HediffWithComps</hediffClass><isBad>true</isBad>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>600</disappearsAfterTicks><showRemainingTime>false</showRemainingTime></li></comps>
+  </HediffDef>
+</Defs>

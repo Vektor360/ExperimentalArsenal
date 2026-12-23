@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Gun_PedersenDeviceRifle.label>винтовка с устройством Педерсена</EA_Gun_PedersenDeviceRifle.label>
+  <EA_Gun_PedersenDeviceRifle.description>Обычная винтовка, оснащённая экспериментальным устройством Педерсена и превращённая в лёгкое скорострельное полуавтоматическое оружие. Четыре быстрых выстрела отлично действуют против животных и легко защищённых целей, но слабый пистолетный патрон почти бесполезен против брони и крупных противников.</EA_Gun_PedersenDeviceRifle.description>
+  <EA_Bullet_PedersenDeviceRifle.label>пуля винтовки с устройством Педерсена</EA_Bullet_PedersenDeviceRifle.label>
+</LanguageData>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ShelfBase">
+    <defName>EA_StrategicAmmoContainer</defName><label>strategic ammunition container</label>
+    <description>A 3×2 weatherproof transport container with internal rollers and shell cradles. It stores twenty-four stacks of colossal or strategic artillery ammunition outdoors. Prepare it for transport to seal the entire mixed load inside a single haulable container.</description>
+    <thingClass>ExperimentalArsenal.Building_StrategicAmmoContainer</thingClass><minifiedDef>EA_MinifiedStrategicAmmoContainer</minifiedDef>
+    <graphicData><texPath>Things/Item/Resource/EA_StrategicAmmoContainerOpen</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(3.2,2.2)</drawSize></graphicData>
+    <uiIconPath>Things/Item/Resource/EA_StrategicAmmoContainerClosed</uiIconPath><rotatable>false</rotatable><size>(3,2)</size><stuffCategories Inherit="false"/>
+    <costList><Steel>150</Steel><Plasteel>12</Plasteel><ComponentIndustrial>2</ComponentIndustrial></costList>
+    <statBases><MaxHitPoints>700</MaxHitPoints><Mass>180</Mass><Flammability>0.12</Flammability><WorkToBuild>3600</WorkToBuild><Beauty>-3</Beauty></statBases>
+    <building><preventDeteriorationOnTop>true</preventDeteriorationOnTop><ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty><maxItemsInCell>4</maxItemsInCell><storageGroupTag>EA_StrategicAmmoContainer</storageGroupTag>
+      <fixedStorageSettings><filter><thingDefs><li>EA_Ammo_890mmSiegeBomb</li><li>EA_Ammo_600mmBombardShot</li><li>EA_Ammo_914mmMalletShell</li><li>EA_Ammo_600mmKarlShell</li><li>EA_Ammo_800mmDoraHE</li><li>EA_Ammo_800mmDoraPenetrator</li><li>EA_Ammo_210mmParisShell</li></thingDefs></filter></fixedStorageSettings>
+      <defaultStorageSettings><priority>Important</priority><filter><thingDefs><li>EA_Ammo_890mmSiegeBomb</li><li>EA_Ammo_600mmBombardShot</li><li>EA_Ammo_914mmMalletShell</li><li>EA_Ammo_600mmKarlShell</li><li>EA_Ammo_800mmDoraHE</li><li>EA_Ammo_800mmDoraPenetrator</li><li>EA_Ammo_210mmParisShell</li></thingDefs></filter></defaultStorageSettings>
+    </building>
+    <researchPrerequisites Inherit="false"><li>EA_ArtilleryGigantomania</li></researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="MinifiedThing"><defName>EA_MinifiedStrategicAmmoContainer</defName><label>packed strategic ammunition container</label><thingClass>ExperimentalArsenal.MinifiedArtilleryAmmoCrate</thingClass><graphicData><texPath>Things/Item/Resource/EA_StrategicAmmoContainerClosed</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.6</drawSize></graphicData></ThingDef>
+</Defs>

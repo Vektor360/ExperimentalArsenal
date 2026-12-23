@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Gun_Ribeyrolles.label>автоматический карабин Ribeyrolles 1918</EA_Gun_Ribeyrolles.label>
+  <EA_Gun_Ribeyrolles.description>Экспериментальный автоматический карабин под неустойчивый опытный патрон промежуточной мощности. Быстрая очередь из четырёх выстрелов опасна во время ближнего штурма, но резко падающая точность, небольшая дальность и умеренное бронепробитие делают оружие слабым в открытом поле.</EA_Gun_Ribeyrolles.description>
+  <EA_Bullet_Ribeyrolles.label>пуля автоматического карабина Ribeyrolles 1918</EA_Bullet_Ribeyrolles.label>
+</LanguageData>

@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_Ammo_890mmSiegeBomb</defName>
+    <label>890 mm siege bomb</label>
+    <description>An immense black-powder explosive bomb for the combat reconstruction of the Tsar Cannon.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_Ammo_890mmSiegeBomb</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+    <stackLimit>4</stackLimit>
+    <techLevel>Industrial</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <MarketValue>480</MarketValue>
+      <Mass>120</Mass>
+      <Flammability>0.8</Flammability>
+      <DeteriorationRate>1</DeteriorationRate>
+    </statBases>
+    <costList>
+      <Steel>90</Steel>
+      <Chemfuel>35</Chemfuel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_MonumentalBombards</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <workAmount>4200</workAmount>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>TableMachining</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>9</Crafting>
+      </skillRequirements>
+      <displayPriority>470</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_Ammo_600mmBombardShot</defName>
+    <label>600 mm iron-bound bombard shot</label>
+    <description>An enormous iron-bound explosive shot for the Dardanelles great bombard.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_Ammo_600mmBombardShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.95</drawSize>
+    </graphicData>
+    <stackLimit>6</stackLimit>
+    <techLevel>Industrial</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <MarketValue>330</MarketValue>
+      <Mass>75</Mass>
+      <Flammability>0.65</Flammability>
+      <DeteriorationRate>1</DeteriorationRate>
+    </statBases>
+    <costList>
+      <Steel>65</Steel>
+      <Chemfuel>24</Chemfuel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_MonumentalBombards</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <workAmount>3200</workAmount>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>TableMachining</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <displayPriority>471</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_Ammo_914mmMalletShell</defName>
+    <label>914 mm Mallet mortar shell</label>
+    <description>A vast fused explosive shell for Mallet's segmented 36-inch siege mortar.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_Ammo_914mmMalletShell</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.1</drawSize>
+    </graphicData>
+    <stackLimit>4</stackLimit>
+    <techLevel>Industrial</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <MarketValue>560</MarketValue>
+      <Mass>160</Mass>
+      <Flammability>0.85</Flammability>
+      <DeteriorationRate>1</DeteriorationRate>
+    </statBases>
+    <costList>
+      <Steel>110</Steel>
+      <Chemfuel>45</Chemfuel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_MonumentalBombards</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <workAmount>5200</workAmount>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>TableMachining</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>10</Crafting>
+      </skillRequirements>
+      <displayPriority>472</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_ArtilleryAmmoCrateEmpty</defName>
+    <label>empty colossal-artillery crate</label>
+    <description>A reusable weatherproof roller crate for packing and relocating several colossal artillery shells as one haulable load.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_ArtilleryAmmoCrateClosed</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.15</drawSize>
+    </graphicData>
+    <stackLimit>5</stackLimit>
+    <techLevel>Industrial</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <MarketValue>110</MarketValue>
+      <Mass>24</Mass>
+      <Flammability>0.35</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+    <costList>
+      <Steel>30</Steel>
+      <WoodLog>35</WoodLog>
+    </costList>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_Crate_890mmSiegeBombs</defName>
+    <label>crate of 890 mm siege bombs</label>
+    <description>A sealed roller crate containing four 890 mm siege bombs. It does not deteriorate outdoors and can be unpacked beside an emplacement.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_ArtilleryAmmoCrateClosed</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.25</drawSize>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <techLevel>Industrial</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <MarketValue>2030</MarketValue>
+      <Mass>68</Mass>
+      <Flammability>0.45</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+    <costList>
+      <EA_Ammo_890mmSiegeBomb>4</EA_Ammo_890mmSiegeBomb>
+      <EA_ArtilleryAmmoCrateEmpty>1</EA_ArtilleryAmmoCrateEmpty>
+    </costList>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_PackedArtilleryCrate">
+        <ammoDef>EA_Ammo_890mmSiegeBomb</ammoDef>
+        <emptyCrateDef>EA_ArtilleryAmmoCrateEmpty</emptyCrateDef>
+        <roundCount>4</roundCount>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_Crate_600mmBombardShot</defName>
+    <label>crate of 600 mm bombard shot</label>
+    <description>A sealed roller crate containing six 600 mm bombard projectiles. It does not deteriorate outdoors and can be unpacked beside an emplacement.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_ArtilleryAmmoCrateClosed</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.25</drawSize>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <techLevel>Industrial</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <MarketValue>2090</MarketValue>
+      <Mass>64</Mass>
+      <Flammability>0.4</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+    <costList>
+      <EA_Ammo_600mmBombardShot>6</EA_Ammo_600mmBombardShot>
+      <EA_ArtilleryAmmoCrateEmpty>1</EA_ArtilleryAmmoCrateEmpty>
+    </costList>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_PackedArtilleryCrate">
+        <ammoDef>EA_Ammo_600mmBombardShot</ammoDef>
+        <emptyCrateDef>EA_ArtilleryAmmoCrateEmpty</emptyCrateDef>
+        <roundCount>6</roundCount>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_Crate_914mmMalletShells</defName>
+    <label>crate of 914 mm Mallet shells</label>
+    <description>A sealed roller crate containing four 914 mm mortar shells. It does not deteriorate outdoors and can be unpacked beside an emplacement.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_ArtilleryAmmoCrateClosed</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.25</drawSize>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <techLevel>Industrial</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>280</MaxHitPoints>
+      <MarketValue>2390</MarketValue>
+      <Mass>72</Mass>
+      <Flammability>0.5</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+    <costList>
+      <EA_Ammo_914mmMalletShell>4</EA_Ammo_914mmMalletShell>
+      <EA_ArtilleryAmmoCrateEmpty>1</EA_ArtilleryAmmoCrateEmpty>
+    </costList>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_PackedArtilleryCrate">
+        <ammoDef>EA_Ammo_914mmMalletShell</ammoDef>
+        <emptyCrateDef>EA_ArtilleryAmmoCrateEmpty</emptyCrateDef>
+        <roundCount>4</roundCount>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

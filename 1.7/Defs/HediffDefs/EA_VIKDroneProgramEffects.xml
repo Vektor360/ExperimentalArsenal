@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef><defName>EA_DroneVIKIndustrialCoordinator</defName><label>VIK industrial coordination</label><description>Closed VIK industrial control and powered handling.</description><hediffClass>HediffWithComps</hediffClass><stages><li><statOffsets><CarryingCapacity>60</CarryingCapacity></statOffsets><statFactors><GeneralLaborSpeed>1.20</GeneralLaborSpeed></statFactors></li></stages></HediffDef>
+  <HediffDef><defName>EA_DroneVIKHeavyLogistics</defName><label>VIK heavy logistics</label><description>Closed VIK high-capacity cargo handling.</description><hediffClass>HediffWithComps</hediffClass><stages><li><statOffsets><CarryingCapacity>160</CarryingCapacity></statOffsets></li></stages></HediffDef>
+  <HediffDef><defName>EA_DroneVIKEmergencyMedical</defName><label>VIK emergency medical handling</label><description>Powered casualty-handling hardware controlled by the VIK medical matrix.</description><hediffClass>HediffWithComps</hediffClass><stages><li><statOffsets><CarryingCapacity>60</CarryingCapacity></statOffsets></li></stages></HediffDef>
+</Defs>

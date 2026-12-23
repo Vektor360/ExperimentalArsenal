@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Vector39_AmmoStatus>Магазин: {0} / {1}</EA_Vector39_AmmoStatus>
+  <EA_Vector39_Reload>Перезарядить «Вектор»</EA_Vector39_Reload>
+  <EA_Vector39_ReloadDesc>Загрузить до {0} корректируемых патронов. Время перезарядки: {1}.</EA_Vector39_ReloadDesc>
+  <EA_Vector39_MagazineFull>Магазин уже полон.</EA_Vector39_MagazineFull>
+  <EA_Vector39_NoAmmo>Нет доступных боеприпасов: {0}.</EA_Vector39_NoAmmo>
+  <EA_Vector39_LockLost>Захват цели «Вектора» потерян.</EA_Vector39_LockLost>
+  <EA_Vector39_RoundsShort>патр.</EA_Vector39_RoundsShort>
+  <EA_Vector39_MagazineGizmo>Магазин «Вектора»</EA_Vector39_MagazineGizmo>
+  <EA_Vector39_TakeAmmo>Набрать патроны «Вектор»...</EA_Vector39_TakeAmmo>
+  <EA_Vector39_TakeAmmoCount>Взять патроны «Вектор»: {0}</EA_Vector39_TakeAmmoCount>
+  <EA_Vector39_NoCarryCapacity>не хватает грузоподъёмности</EA_Vector39_NoCarryCapacity>
+  <EA_Vector39_ReserveStatus>Запас: {0} / {1}</EA_Vector39_ReserveStatus>
+  <EA_Vector39_ReloadingReport>Перезаряжает {0}.</EA_Vector39_ReloadingReport>
+</LanguageData>

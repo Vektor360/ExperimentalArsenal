@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_WeaponPanel_OpenDetailsTip>Open detailed weapon information.</EA_WeaponPanel_OpenDetailsTip>
+  <EA_WeaponPanel_ReserveCompact>Reserve: {0}</EA_WeaponPanel_ReserveCompact>
+  <EA_WeaponPanel_State>Weapon state</EA_WeaponPanel_State>
+  <EA_WeaponPanel_Magazine>Magazine</EA_WeaponPanel_Magazine>
+  <EA_WeaponPanel_Reserve>Carried reserve / desired</EA_WeaponPanel_Reserve>
+  <EA_WeaponPanel_Mode>Mode</EA_WeaponPanel_Mode>
+  <EA_WeaponPanel_System>System state</EA_WeaponPanel_System>
+  <EA_WeaponPanel_Feature>Special mechanic</EA_WeaponPanel_Feature>
+  <EA_WeaponPanel_Characteristics>Current characteristics</EA_WeaponPanel_Characteristics>
+  <EA_WeaponPanel_Ammunition>Ammunition</EA_WeaponPanel_Ammunition>
+  <EA_WeaponPanel_Damage>Projectile damage</EA_WeaponPanel_Damage>
+  <EA_WeaponPanel_ArmorPenetration>Armor penetration</EA_WeaponPanel_ArmorPenetration>
+  <EA_WeaponPanel_StoppingPower>Stopping power</EA_WeaponPanel_StoppingPower>
+  <EA_WeaponPanel_Range>Range</EA_WeaponPanel_Range>
+  <EA_WeaponPanel_Burst>Shots per burst</EA_WeaponPanel_Burst>
+  <EA_WeaponPanel_AimingTime>Aiming time</EA_WeaponPanel_AimingTime>
+  <EA_WeaponPanel_SecondsShort>s</EA_WeaponPanel_SecondsShort>
+  <EA_WeaponPanel_TargetDistance>Target distance</EA_WeaponPanel_TargetDistance>
+  <EA_WeaponPanel_BlastRadius>Detonation radius</EA_WeaponPanel_BlastRadius>
+  <EA_WeaponPanel_RoundsPerAttack>Rounds per attack</EA_WeaponPanel_RoundsPerAttack>
+  <EA_WeaponPanel_Acceleration>Acceleration: {0} cells</EA_WeaponPanel_Acceleration>
+  <EA_WeaponPanel_Heat>Heat: {0}/{1}</EA_WeaponPanel_Heat>
+  <EA_WeaponPanel_HeatState>Barrel block state</EA_WeaponPanel_HeatState>
+  <EA_WeaponPanel_Operator>Operator</EA_WeaponPanel_Operator>
+  <EA_WeaponPanel_None>none</EA_WeaponPanel_None>
+  <EA_WeaponPanel_Overheated>overheated</EA_WeaponPanel_Overheated>
+  <EA_WeaponPanel_Operational>operational</EA_WeaponPanel_Operational>
+  <EA_WeaponPanel_Emplacement>Crew-served defensive emplacement</EA_WeaponPanel_Emplacement>
+  <EA_WeaponPanel_StrategicArtillery>Super-heavy strategic artillery</EA_WeaponPanel_StrategicArtillery>
+  <EA_WeaponPanel_FireMissionActive>Fire mission active</EA_WeaponPanel_FireMissionActive>
+  <EA_WeaponPanel_FireMissionIdle>No fire mission assigned</EA_WeaponPanel_FireMissionIdle>
+  <EA_WeaponPanel_Preparation>Preparation: {0}</EA_WeaponPanel_Preparation>
+  <EA_WeaponPanel_Crew>Crew</EA_WeaponPanel_Crew>
+  <EA_WeaponPanel_WorldRange>World-map range</EA_WeaponPanel_WorldRange>
+  <EA_WeaponPanel_ModeGuided>Guided single fire</EA_WeaponPanel_ModeGuided>
+  <EA_WeaponPanel_GyrojetLive>{0} damage · {1} penetration</EA_WeaponPanel_GyrojetLive>
+  <EA_WeaponPanel_GyrojetOptimal>Optimal distance: 23–30 cells</EA_WeaponPanel_GyrojetOptimal>
+  <EA_WeaponPanel_FeatureConventional>Physical ammunition</EA_WeaponPanel_FeatureConventional>
+  <EA_WeaponPanel_FeatureConventionalDesc>This weapon uses physical cartridges, an internal magazine and a reserve carried by its wielder. An empty magazine must be reloaded.</EA_WeaponPanel_FeatureConventionalDesc>
+  <EA_WeaponPanel_FeatureGyrojet>Rocket acceleration</EA_WeaponPanel_FeatureGyrojet>
+  <EA_WeaponPanel_FeatureGyrojetDesc>The micro-rocket gains energy after leaving the barrel. Damage and penetration increase with distance travelled, making it extremely weak at point-blank range.</EA_WeaponPanel_FeatureGyrojetDesc>
+  <EA_WeaponPanel_FeatureTround>Selectable trounds</EA_WeaponPanel_FeatureTround>
+  <EA_WeaponPanel_FeatureTroundDesc>The open chamber accepts standard, armor-piercing, shot and incendiary triangular cartridges. Changing mode also changes the requested ammunition.</EA_WeaponPanel_FeatureTroundDesc>
+  <EA_WeaponPanel_FeatureGuidance>Trajectory correction</EA_WeaponPanel_FeatureGuidance>
+  <EA_WeaponPanel_FeatureGuidanceDesc>The optic tracks a target and the projectile can correct one small miss. Smoke and solid obstacles interfere with guidance.</EA_WeaponPanel_FeatureGuidanceDesc>
+  <EA_WeaponPanel_FeatureAirburst>Programmable detonation</EA_WeaponPanel_FeatureAirburst>
+  <EA_WeaponPanel_FeatureAirburstDesc>The rangefinder programs each fuse before firing. Airburst mode attacks targets behind low cover; contact mode attacks individual targets and structures.</EA_WeaponPanel_FeatureAirburstDesc>
+  <EA_WeaponPanel_FeatureRotary>Gas-driven rotor and heat</EA_WeaponPanel_FeatureRotary>
+  <EA_WeaponPanel_FeatureRotaryDesc>The eight-barrel block spins up and accelerates its fire. Sustained bursts accumulate heat and can temporarily stop the emplacement.</EA_WeaponPanel_FeatureRotaryDesc>
+  <EA_WeaponPanel_FeatureStrategic>Inter-tile fire mission</EA_WeaponPanel_FeatureStrategic>
+  <EA_WeaponPanel_FeatureStrategicDesc>The crew loads, lays and prepares a super-heavy gun. Preparation and shell flight time increase with distance. A tactical impact produces a central detonation, secondary ground bursts and a much wider destructive shockwave; firing near friendly forces or infrastructure is extremely dangerous.</EA_WeaponPanel_FeatureStrategicDesc>
+  <EA_WeaponPanel_ShockwaveRadius>Shockwave radius</EA_WeaponPanel_ShockwaveRadius>
+</LanguageData>

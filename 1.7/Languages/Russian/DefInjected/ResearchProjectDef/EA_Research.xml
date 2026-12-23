@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EA_ExperimentalAutomaticWeapons.label>Экспериментальная автоматика</EA_ExperimentalAutomaticWeapons.label>
+  <EA_ExperimentalAutomaticWeapons.description>Разработать необычные газоотводные механизмы, усиленные ствольные коробки и опытные системы питания для экспериментального автоматического оружия.</EA_ExperimentalAutomaticWeapons.description>
+  <EA_ExtremeConfigurations.label>Предельные компоновки</EA_ExtremeConfigurations.label>
+  <EA_ExtremeConfigurations.description>Разработать оружие с необычными схемами, предельно плотной компоновкой и механизмами, выходящими за привычные рамки промышленного стрелкового вооружения.</EA_ExtremeConfigurations.description>
+  <EA_UnconventionalAmmunition.label>Нетрадиционные боеприпасы</EA_UnconventionalAmmunition.label>
+  <EA_UnconventionalAmmunition.description>Применить развитое точное производство для создания необычных патронов, экспериментальных снарядов и систем боепитания, несовместимых с обычным оружием.</EA_UnconventionalAmmunition.description>
+  <EA_ExperimentalDefensiveEmplacements.label>Экспериментальные оборонительные установки</EA_ExperimentalDefensiveEmplacements.label>
+  <EA_ExperimentalDefensiveEmplacements.description>Разработать необычные обслуживаемые оборонительные системы, которые отказываются от автоматики и электропитания ради низкой стоимости строительства и высокой эффективности в руках подготовленного оператора.</EA_ExperimentalDefensiveEmplacements.description>
+  <EA_ActiveAmmunition.label>Активные боеприпасы</EA_ActiveAmmunition.label>
+  <EA_ActiveAmmunition.description>Разработать снаряды, которые больше не являются пассивными кусками металла. Миниатюрные системы управления корректируют траекторию, программируемые взрыватели выбирают момент срабатывания, а специальные конструкции изменяют поведение боеприпаса в полёте или при попадании.</EA_ActiveAmmunition.description>
+  <EA_ReactivePersonalProtection.label>Реактивная индивидуальная защита</EA_ReactivePersonalProtection.label>
+  <EA_ReactivePersonalProtection.description>Объединить сменные контрвзрывные пластины, усиленные силовые каркасы и противоосколочные поддоспешники в единое семейство тяжёлой боевой брони. Реактивные блоки ослабляют ракеты и артиллерийские осколки, но их мощное срабатывание расходует дорогие кассеты и угрожает ближайшим союзникам.</EA_ReactivePersonalProtection.description>
+</LanguageData>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RulePackDef>
+    <defName>EA_NamerFactionVIK</defName>
+    <rulePack><rulesStrings>
+      <li>r_name(p=5)->MEC Directorate</li>
+      <li>r_name(p=3)->Military Engineering Coalition</li>
+      <li>r_name->MEC Industrial Command</li>
+    </rulesStrings></rulePack>
+  </RulePackDef>
+
+  <RulePackDef>
+    <defName>EA_NamerSettlementVIK</defName>
+    <rulePack><rulesStrings>
+      <li>r_name->MEC Sector [vik_sector]</li>
+      <li>r_name->Engineering Station [vik_station]</li>
+      <li>r_name->Coalition Facility [vik_station]</li>
+      <li>vik_sector->Aegis</li><li>vik_sector->Vector</li><li>vik_sector->Bastion</li><li>vik_sector->Relay</li>
+      <li>vik_station->Kappa</li><li>vik_station->Sigma</li><li>vik_station->Twelve</li><li>vik_station->Seven</li>
+    </rulesStrings></rulePack>
+  </RulePackDef>
+
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EA_VIKFaction</defName>
+    <label>Military Engineering Coalition</label>
+    <description>The Military Engineering Coalition, usually shortened to MEC, is a disciplined network of military engineers, contract officers and autonomous-machine divisions. Its expeditions are small, heavily protected and supported by proprietary drones. MEC values fulfilled contracts, controlled access to technology and reliable industrial partners above ideology.</description>
+    <pawnSingular>MEC contractor</pawnSingular><pawnsPlural>MEC contractors</pawnsPlural>
+    <categoryTag>VIK</categoryTag><listOrderPriority>28</listOrderPriority>
+    <settlementGenerationWeight>0.55</settlementGenerationWeight><requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation><configurationListOrderPriority>9</configurationListOrderPriority>
+    <leaderTitle>chief sector engineer</leaderTitle><techLevel>Spacer</techLevel>
+    <factionIconPath>World/WorldObjects/EA_VIKFactionIcon</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/EA_VIKSettlementIcon</settlementTexturePath>
+    <factionNameMaker>EA_NamerFactionVIK</factionNameMaker><settlementNameMaker>EA_NamerSettlementVIK</settlementNameMaker>
+    <colorSpectrum><li>(0.94,0.96,0.98)</li><li>(1,1,1)</li></colorSpectrum>
+    <maxPawnCostPerTotalPointsCurve>
+      <points>
+        <li>(0,120)</li><li>(400,170)</li><li>(700,220)</li><li>(1300,300)</li><li>(100000,10000)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+    <classicIdeo>true</classicIdeo><canSiege>true</canSiege><canStageAttacks>true</canStageAttacks>
+    <fixedLeaderKinds><li>EA_VIK_SectorDirector</li></fixedLeaderKinds>
+    <caravanTraderKinds Inherit="False"><li>EA_VIK_EngineeringCaravan</li></caravanTraderKinds>
+    <visitorTraderKinds Inherit="False"><li>EA_VIK_EngineeringCaravan</li></visitorTraderKinds>
+    <baseTraderKinds Inherit="False"><li>EA_VIK_EngineeringCaravan</li></baseTraderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li><kindDef>Combat</kindDef><options><EA_VIK_Security>10</EA_VIK_Security><EA_VIK_HeavySecurity>4</EA_VIK_HeavySecurity><EA_VIK_CombatDrone>8</EA_VIK_CombatDrone><EA_VIK_DefenseDrone>3</EA_VIK_DefenseDrone><EA_VIKCombatBastionDrone>2</EA_VIKCombatBastionDrone><EA_VIKCombatLynxDrone>3</EA_VIKCombatLynxDrone><EA_VIKCombatPeregrineDrone>2</EA_VIKCombatPeregrineDrone><EA_VIKCombatCorrectorDrone>1</EA_VIKCombatCorrectorDrone></options></li>
+      <li><kindDef>Peaceful</kindDef><options><EA_VIK_Engineer>9</EA_VIK_Engineer><EA_VIK_Security>5</EA_VIK_Security><EA_VIK_EngineeringDrone>3</EA_VIK_EngineeringDrone></options></li>
+      <li><kindDef>Trader</kindDef>
+        <traders><EA_VIK_Quartermaster>1</EA_VIK_Quartermaster></traders>
+        <carriers><EA_VIK_LogisticsDrone>1</EA_VIK_LogisticsDrone></carriers>
+        <guards><EA_VIK_Security>8</EA_VIK_Security><EA_VIK_HeavySecurity>3</EA_VIK_HeavySecurity><EA_VIK_CombatDrone>5</EA_VIK_CombatDrone><EA_VIK_DefenseDrone>2</EA_VIK_DefenseDrone><EA_VIKCombatBastionDrone>1</EA_VIKCombatBastionDrone><EA_VIKCombatLynxDrone>2</EA_VIKCombatLynxDrone><EA_VIKCombatPeregrineDrone>1</EA_VIKCombatPeregrineDrone></guards>
+      </li>
+      <li><kindDef>Settlement</kindDef><options><EA_VIK_Engineer>7</EA_VIK_Engineer><EA_VIK_Security>8</EA_VIK_Security><EA_VIK_HeavySecurity>4</EA_VIK_HeavySecurity><EA_VIK_CombatDrone>6</EA_VIK_CombatDrone><EA_VIK_DefenseDrone>2</EA_VIK_DefenseDrone><EA_VIK_EngineeringDrone>3</EA_VIK_EngineeringDrone><EA_VIKCombatBastionDrone>2</EA_VIKCombatBastionDrone><EA_VIKCombatLynxDrone>2</EA_VIKCombatLynxDrone><EA_VIKCombatPeregrineDrone>2</EA_VIKCombatPeregrineDrone><EA_VIKCombatCorrectorDrone>1</EA_VIKCombatCorrectorDrone></options></li>
+    </pawnGroupMakers>
+  </FactionDef>
+</Defs>

@@ -1,0 +1,454 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ExperimentalArsenal.DroneProgramDef Name="EA_MediumProgramBase" Abstract="True">
+    <mediumProgram>true</mediumProgram>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Medium</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_MediumBlock</overlayPath>
+    <overlaySize>(0.70,0.52)</overlaySize>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef ParentName="EA_MediumProgramBase">
+    <defName>EA_DroneProgram_MediumEngineering</defName>
+    <label>medium engineering matrix</label>
+    <description>Combines construction level 14, technical repairs and material delivery. The reinforced handling package adds 40 kg of carrying capacity.</description>
+    <moduleDef>EA_DroneProgramModule_MediumEngineering</moduleDef>
+    <skill>Construction</skill>
+    <skillLevel>14</skillLevel>
+    <effectHediff>EA_DroneMediumCarry40</effectHediff>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef ParentName="EA_MediumProgramBase">
+    <defName>EA_DroneProgram_MediumMining</defName>
+    <label>medium mining matrix</label>
+    <description>Runs mining tasks at skill 14 and reinforces the cargo frame by 40 kg for hauling extracted material.</description>
+    <moduleDef>EA_DroneProgramModule_MediumMining</moduleDef>
+    <skill>Mining</skill>
+    <skillLevel>14</skillLevel>
+    <effectHediff>EA_DroneMediumCarry40</effectHediff>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef ParentName="EA_MediumProgramBase">
+    <defName>EA_DroneProgram_MediumLogistics</defName>
+    <label>medium logistics matrix</label>
+    <description>Allocates the large bay to predictive storage routing and powered clamps, adding 90 kg of carrying capacity.</description>
+    <moduleDef>EA_DroneProgramModule_MediumLogistics</moduleDef>
+    <effectHediff>EA_DroneMediumCarry90</effectHediff>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef ParentName="EA_MediumProgramBase">
+    <defName>EA_DroneProgram_MediumAgronomy</defName>
+    <label>medium agronomy matrix</label>
+    <description>Provides planting and harvesting routines equivalent to Plants skill 14, with industrial crop recognition and careful handling.</description>
+    <moduleDef>EA_DroneProgramModule_MediumAgronomy</moduleDef>
+    <skill>Plants</skill>
+    <skillLevel>14</skillLevel>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef ParentName="EA_MediumProgramBase">
+    <defName>EA_DroneProgram_MediumManufacturing</defName>
+    <label>medium manufacturing matrix</label>
+    <description>Provides Crafting skill 14 for machining, fabrication, weapons and apparel production.</description>
+    <moduleDef>EA_DroneProgramModule_MediumManufacturing</moduleDef>
+    <skill>Crafting</skill>
+    <skillLevel>14</skillLevel>
+    <effectHediff>EA_DroneMediumWorkSpeed</effectHediff>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef ParentName="EA_MediumProgramBase">
+    <defName>EA_DroneProgram_MediumAssault</defName>
+    <label>medium assault matrix</label>
+    <description>Installs a stabilized automatic weapon and aggressive target-selection routines for mobile frontline combat.</description>
+    <moduleDef>EA_DroneProgramModule_MediumAssault</moduleDef>
+    <combatProgram>true</combatProgram>
+    <skill>Shooting</skill>
+    <skillLevel>12</skillLevel>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef ParentName="EA_MediumProgramBase">
+    <defName>EA_DroneProgram_MediumFireSupport</defName>
+    <label>medium fire-support matrix</label>
+    <description>Installs a long-burst support weapon whose impacts disrupt enemy movement and aiming.</description>
+    <moduleDef>EA_DroneProgramModule_MediumFireSupport</moduleDef>
+    <combatProgram>true</combatProgram>
+    <skill>Shooting</skill>
+    <skillLevel>11</skillLevel>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef ParentName="EA_MediumProgramBase">
+    <defName>EA_DroneProgram_MediumActiveDefense</defName>
+    <label>medium active-defense matrix</label>
+    <description>Tracks hostile projectiles within ten cells and intercepts them with a high-output countermeasure array.</description>
+    <moduleDef>EA_DroneProgramModule_MediumActiveDefense</moduleDef>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef ParentName="EA_MediumProgramBase">
+    <defName>EA_DroneProgram_MediumMedicalEvacuation</defName>
+    <label>medium medical-evacuation matrix</label>
+    <description>Combines Medicine skill 12, casualty rescue, field treatment and emergency smoke deployment. Powered handling adds 40 kg capacity.</description>
+    <moduleDef>EA_DroneProgramModule_MediumMedicalEvacuation</moduleDef>
+    <skill>Medicine</skill>
+    <skillLevel>12</skillLevel>
+    <effectHediff>EA_DroneMediumCarry40</effectHediff>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef ParentName="EA_MediumProgramBase">
+    <defName>EA_DroneProgram_MediumCoordination</defName>
+    <label>medium coordination matrix</label>
+    <description>Turns the carrier into a mobile command repeater, marks distant hostile targets and transfers energy to nearby linked drones.</description>
+    <moduleDef>EA_DroneProgramModule_MediumCoordination</moduleDef>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="ResourceBase" Name="EA_MediumDroneProgramModuleBase" Abstract="True">
+    <thingClass>ThingWithComps</thingClass>
+    <stackLimit>3</stackLimit>
+    <techLevel>Spacer</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.92</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>520</MarketValue>
+      <Mass>4.5</Mass>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Flammability>0.10</Flammability>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>EA_MediumDronePrograms</researchPrerequisite>
+      <recipeUsers>
+        <li>EA_DroneProgrammingCenter</li>
+      </recipeUsers>
+      <workAmount>4200</workAmount>
+      <workSkill>Crafting</workSkill>
+      <skillRequirements>
+        <Crafting>10</Crafting>
+      </skillRequirements>
+      <effectWorking>Research</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase" Name="EA_MediumDroneWorkModuleBase" Abstract="True">
+    <costList>
+      <Steel>18</Steel>
+      <Plasteel>6</Plasteel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneProgramModuleBase" Name="EA_MediumDroneCombatModuleBase" Abstract="True">
+    <statBases>
+      <MarketValue>720</MarketValue>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+      <Plasteel>10</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneWorkModuleBase">
+    <defName>EA_DroneProgramModule_MediumEngineering</defName>
+    <label>medium engineering program module</label>
+    <description>A large industrial engineering matrix with load-control coprocessors.</description>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_MediumEngineering</program>
+      </li>
+    </comps>
+    <costList Inherit="False">
+      <EA_Microprocessor>2</EA_Microprocessor>
+      <EA_Servo>3</EA_Servo>
+      <Plasteel>4</Plasteel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_Construction</researchPrerequisite>
+      <researchPrerequisites>
+        <li>EA_MediumDronePrograms</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneWorkModuleBase">
+    <defName>EA_DroneProgramModule_MediumMining</defName>
+    <label>medium mining program module</label>
+    <description>A vibration-resistant excavation matrix for medium drones.</description>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_MediumMining</program>
+      </li>
+    </comps>
+    <costList Inherit="False">
+      <EA_Microprocessor>3</EA_Microprocessor>
+      <EA_Servo>3</EA_Servo>
+      <Plasteel>6</Plasteel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_SpecializedDroneWorkMatrices</researchPrerequisite>
+      <researchPrerequisites>
+        <li>EA_MediumDronePrograms</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneWorkModuleBase">
+    <defName>EA_DroneProgramModule_MediumLogistics</defName>
+    <label>medium logistics program module</label>
+    <description>A high-throughput cargo-routing matrix and powered clamp controller.</description>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_MediumLogistics</program>
+      </li>
+    </comps>
+    <costList Inherit="False">
+      <EA_Microprocessor>3</EA_Microprocessor>
+      <EA_Servo>3</EA_Servo>
+      <EA_CircuitBoard>4</EA_CircuitBoard>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_BasicDronePrograms</researchPrerequisite>
+      <researchPrerequisites>
+        <li>EA_MediumDronePrograms</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneWorkModuleBase">
+    <defName>EA_DroneProgramModule_MediumAgronomy</defName>
+    <label>medium agronomy program module</label>
+    <description>A broad-spectrum agricultural analysis and cultivation matrix.</description>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_MediumAgronomy</program>
+      </li>
+    </comps>
+    <costList Inherit="False">
+      <EA_Microprocessor>4</EA_Microprocessor>
+      <EA_Servo>2</EA_Servo>
+      <EA_CircuitBoard>4</EA_CircuitBoard>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_Agro</researchPrerequisite>
+      <researchPrerequisites>
+        <li>EA_MediumDronePrograms</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneWorkModuleBase">
+    <defName>EA_DroneProgramModule_MediumManufacturing</defName>
+    <label>medium manufacturing program module</label>
+    <description>A precision production matrix for powered fabrication equipment.</description>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_MediumManufacturing</program>
+      </li>
+    </comps>
+    <costList Inherit="False">
+      <EA_Microprocessor>4</EA_Microprocessor>
+      <EA_Servo>4</EA_Servo>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_SpecializedDroneWorkMatrices</researchPrerequisite>
+      <researchPrerequisites>
+        <li>EA_MediumDronePrograms</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneCombatModuleBase">
+    <defName>EA_DroneProgramModule_MediumAssault</defName>
+    <label>medium assault program module</label>
+    <description>A stabilized combat matrix with an integrated automatic weapon package.</description>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_MediumAssault</program>
+      </li>
+    </comps>
+    <costList Inherit="False">
+      <EA_Microprocessor>5</EA_Microprocessor>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <Plasteel>8</Plasteel>
+      <EA_CircuitBoard>5</EA_CircuitBoard>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_TacticalDronePrograms</researchPrerequisite>
+      <researchPrerequisites>
+        <li>EA_MediumDronePrograms</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneCombatModuleBase">
+    <defName>EA_DroneProgramModule_MediumFireSupport</defName>
+    <label>medium fire-support program module</label>
+    <description>A sustained-fire matrix with suppression telemetry and an integrated support weapon.</description>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_MediumFireSupport</program>
+      </li>
+    </comps>
+    <costList Inherit="False">
+      <EA_Microprocessor>4</EA_Microprocessor>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <EA_Servo>3</EA_Servo>
+      <Plasteel>5</Plasteel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_TacticalDronePrograms</researchPrerequisite>
+      <researchPrerequisites>
+        <li>EA_MediumDronePrograms</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneCombatModuleBase">
+    <defName>EA_DroneProgramModule_MediumActiveDefense</defName>
+    <label>medium active-defense program module</label>
+    <description>A large counter-projectile radar and interceptor-control matrix.</description>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_MediumActiveDefense</program>
+      </li>
+    </comps>
+    <costList Inherit="False">
+      <EA_Microprocessor>5</EA_Microprocessor>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <Plasteel>8</Plasteel>
+      <EA_CircuitBoard>4</EA_CircuitBoard>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_Defense</researchPrerequisite>
+      <researchPrerequisites>
+        <li>EA_MediumDronePrograms</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneCombatModuleBase">
+    <defName>EA_DroneProgramModule_MediumMedicalEvacuation</defName>
+    <label>medium medical-evacuation program module</label>
+    <description>A casualty triage, evacuation and field-treatment matrix.</description>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_MediumMedicalEvacuation</program>
+      </li>
+    </comps>
+    <costList Inherit="False">
+      <EA_Microprocessor>4</EA_Microprocessor>
+      <EA_Servo>3</EA_Servo>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <Plasteel>6</Plasteel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_DroneFieldSupportProtocols</researchPrerequisite>
+      <researchPrerequisites>
+        <li>EA_MediumDronePrograms</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneCombatModuleBase">
+    <defName>EA_DroneProgramModule_MediumCoordination</defName>
+    <label>medium coordination program module</label>
+    <description>A mobile command-network, target-designation and energy-distribution matrix.</description>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_MediumCoordination</program>
+      </li>
+    </comps>
+    <costList Inherit="False">
+      <EA_Microprocessor>6</EA_Microprocessor>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <Gold>5</Gold>
+      <EA_CircuitBoard>5</EA_CircuitBoard>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_Tactics</researchPrerequisite>
+      <researchPrerequisites>
+        <li>EA_MediumDronePrograms</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_DroneMediumAssault</defName>
+    <label>medium drone bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <armorPenetrationBase>0.22</armorPenetrationBase>
+      <stoppingPower>0.55</stoppingPower>
+      <speed>82</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_DroneMediumSuppression</defName>
+    <label>medium drone suppression bullet</label>
+    <thingClass>ExperimentalArsenal.Projectile_DroneSuppression</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <armorPenetrationBase>0.16</armorPenetrationBase>
+      <stoppingPower>0.45</stoppingPower>
+      <speed>78</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="LightMechanoidGunRanged">
+    <defName>EA_Weapon_DroneMediumAssaultGun</defName>
+    <label>integrated medium assault gun</label>
+    <description>A sealed automatic weapon belonging to a medium assault module.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.35</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>0</MarketValue>
+      <Mass>0</Mass>
+      <AccuracyTouch>0.72</AccuracyTouch>
+      <AccuracyShort>0.78</AccuracyShort>
+      <AccuracyMedium>0.66</AccuracyMedium>
+      <AccuracyLong>0.42</AccuracyLong>
+      <RangedWeapon_Cooldown>1.75</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>EA_Projectile_DroneMediumAssault</defaultProjectile>
+        <warmupTime>0.65</warmupTime>
+        <range>30</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+        <soundCast>Shot_AssaultRifle</soundCast>
+        <muzzleFlashScale>6</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="LightMechanoidGunRanged">
+    <defName>EA_Weapon_DroneMediumSupportGun</defName>
+    <label>integrated medium support gun</label>
+    <description>A sealed sustained-fire weapon belonging to a medium fire-support module.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Medium</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.35</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>0</MarketValue>
+      <Mass>0</Mass>
+      <AccuracyTouch>0.62</AccuracyTouch>
+      <AccuracyShort>0.74</AccuracyShort>
+      <AccuracyMedium>0.68</AccuracyMedium>
+      <AccuracyLong>0.48</AccuracyLong>
+      <RangedWeapon_Cooldown>2.35</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>EA_Projectile_DroneMediumSuppression</defaultProjectile>
+        <warmupTime>0.85</warmupTime>
+        <range>31</range>
+        <burstShotCount>8</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <soundCast>Shot_HeavySMG</soundCast>
+        <muzzleFlashScale>6</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

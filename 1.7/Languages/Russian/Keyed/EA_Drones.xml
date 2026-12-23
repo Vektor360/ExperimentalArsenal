@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_VIK_AutonomousCore>автономное командное ядро ВИК</EA_VIK_AutonomousCore>
+  <EA_Drone_NoControlCenter>не привязан</EA_Drone_NoControlCenter><EA_Drone_ControlCenterStatus>Центр управления: {0}</EA_Drone_ControlCenterStatus>
+  <EA_Drone_ProgramEmpty>пусто</EA_Drone_ProgramEmpty><EA_Drone_ProgramSlot>Малый программный слот {0}: {1}</EA_Drone_ProgramSlot><EA_Drone_MediumProgramSlot>СРЕДНЯЯ программная ячейка {0}: {1}</EA_Drone_MediumProgramSlot>
+  <EA_Drone_NeedsMediumSlot>Эта матрица помещается только в увеличенную ячейку среднего дрона.</EA_Drone_NeedsMediumSlot>
+  <EA_Drone_NeedsSmallSlot>Эту компактную программу можно установить только в малую вспомогательную ячейку.</EA_Drone_NeedsSmallSlot>
+  <EA_Drone_NotEnoughControlCapacity>У центра управления недостаточно свободной ёмкости сети для этого корпуса.</EA_Drone_NotEnoughControlCapacity>
+  <EA_Drone_AwaitingPrograms>Автономные программы не установлены</EA_Drone_AwaitingPrograms><EA_Drone_DirectControlActive>Прямое управление активно</EA_Drone_DirectControlActive>
+  <EA_Drone_DirectMove>Прямое перемещение</EA_Drone_DirectMove><EA_Drone_DirectMoveDesc>Приказать дрону переместиться в выбранную доступную клетку, пока оператор работает за связанным центром.</EA_Drone_DirectMoveDesc>
+  <EA_Drone_Halt>Остановить</EA_Drone_Halt><EA_Drone_HaltDesc>Прервать текущий прямой приказ дрона.</EA_Drone_HaltDesc><EA_Drone_DirectControlRequired>За связанным центром должен работать оператор, а прямое управление должно быть включено.</EA_Drone_DirectControlRequired>
+  <EA_Drone_LinkedCount>Привязано малых дронов: {0} / {1}</EA_Drone_LinkedCount><EA_Drone_OperatorStatus>Оператор: {0}</EA_Drone_OperatorStatus><EA_Drone_NoOperator>нет</EA_Drone_NoOperator><EA_Drone_AutomaticMode>Режим автономных программ</EA_Drone_AutomaticMode>
+  <EA_Drone_DirectControl>Прямое управление</EA_Drone_DirectControl><EA_Drone_DirectControlToggleDesc>Пока оператор остаётся за пультом, разрешить прямые приказы всем привязанным дронам.</EA_Drone_DirectControlToggleDesc><EA_Drone_OperatorRequired>За центром управления должен работать оператор.</EA_Drone_OperatorRequired>
+  <EA_Drone_CommissionGround>Ввести наземный дрон в строй</EA_Drone_CommissionGround><EA_Drone_CommissionGroundDesc>Израсходовать одно находящееся рядом шасси МНД-1 и привязать активированный дрон к этому центру.</EA_Drone_CommissionGroundDesc>
+  <EA_Drone_CommissionAir>Ввести воздушный дрон в строй</EA_Drone_CommissionAir><EA_Drone_CommissionAirDesc>Израсходовать одно находящееся рядом шасси МВД-1 и привязать активированный дрон к этому центру.</EA_Drone_CommissionAirDesc>
+  <EA_Drone_CapacityReached>Центр достиг предела в восемь малых дронов.</EA_Drone_CapacityReached><EA_Drone_NoNearbyChassis>В пределах шести клеток нет предмета «{0}».</EA_Drone_NoNearbyChassis><EA_Drone_Commissioned>{0} привязан к объекту «{1}».</EA_Drone_Commissioned>
+  <EA_Drone_OperateCenter>Работать за объектом «{0}»</EA_Drone_OperateCenter><EA_Drone_InspectPrograms>Проверить программы дронов</EA_Drone_InspectPrograms><EA_Drone_InspectProgramsDesc>Выбрать дрон колонии и проверить два его программных слота.</EA_Drone_InspectProgramsDesc>
+  <EA_Drone_NoDronesForProgramming>В колонии нет доступных для программирования дронов.</EA_Drone_NoDronesForProgramming><EA_Drone_ProgramsNotResearched>У дрона {0} два пустых слота. Программы поведения появятся в следующем исследовании.</EA_Drone_ProgramsNotResearched>
+  <EA_Drone_OpenNetwork>Сеть дронов</EA_Drone_OpenNetwork><EA_Drone_OpenNetworkDesc>Открыть сеть центра управления, назначить шасси в слоты и проверить подключённые дроны.</EA_Drone_OpenNetworkDesc>
+  <EA_Drone_NetworkTitle>{0}: сеть дронов</EA_Drone_NetworkTitle><EA_Drone_NetworkSlots>Слоты управления: {0}</EA_Drone_NetworkSlots>
+  <EA_Drone_ChassisInventory>Доступные шасси дронов</EA_Drone_ChassisInventory><EA_Drone_NoAvailableChassis>На этой карте сейчас нет свободных шасси дронов.</EA_Drone_NoAvailableChassis>
+  <EA_Drone_Details>Сведения о дроне</EA_Drone_Details><EA_Drone_SelectForDetails>Выберите шасси или действующий дрон для просмотра.</EA_Drone_SelectForDetails>
+  <EA_Drone_DragHint>Перетащите это шасси в свободный слот управления.</EA_Drone_DragHint><EA_Drone_SlotEmpty>Слот управления {0}: пусто</EA_Drone_SlotEmpty><EA_Drone_SlotPending>Ожидает доставки или активации: {0}. Нажмите правой кнопкой для отмены.</EA_Drone_SlotPending>
+  <EA_Drone_HaulOrderCreated>Создан приказ доставить {0} в сетевой слот {1}.</EA_Drone_HaulOrderCreated>
+  <EA_Drone_StatMoveSpeed>Скорость перемещения</EA_Drone_StatMoveSpeed><EA_Drone_StatSharpArmor>Защита от острого</EA_Drone_StatSharpArmor><EA_Drone_StatBluntArmor>Защита от дробящего</EA_Drone_StatBluntArmor><EA_Drone_ProgramModules>Программные модули</EA_Drone_ProgramModules>
+</LanguageData>

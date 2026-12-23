@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_Ammo_BlackerSpigotBomb</defName>
+    <label>29 mm Blacker spigot bomb</label>
+    <description>A heavy fin-stabilized fragmentation bomb for the Blacker Bombard. One bomb is consumed per shot.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_Ammo_BlackerSpigotBomb</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.72</drawSize></graphicData>
+    <stackLimit>25</stackLimit><techLevel>Industrial</techLevel><thingCategories><li>Manufactured</li></thingCategories>
+    <statBases><MaxHitPoints>60</MaxHitPoints><MarketValue>26</MarketValue><Mass>1.8</Mass><Flammability>0.55</Flammability><DeteriorationRate>1.5</DeteriorationRate></statBases>
+    <costList><Steel>18</Steel><Chemfuel>8</Chemfuel></costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_SpecializedFirePositions</researchPrerequisite><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking><workAmount>1100</workAmount><targetCountAdjustment>5</targetCountAdjustment><workSkill>Crafting</workSkill>
+      <recipeUsers><li>TableMachining</li></recipeUsers><skillRequirements><Crafting>5</Crafting></skillRequirements><displayPriority>446</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_Ammo_28x188Subcaliber</defName>
+    <label>28×188 mm tungsten-cored shell</label>
+    <description>A high-velocity subcaliber shell for the sPzB 41 squeeze-bore gun. Its small tungsten-alloy core gives exceptional penetration but is expensive to manufacture.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_Ammo_28x188Subcaliber</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.72</drawSize></graphicData>
+    <stackLimit>40</stackLimit><techLevel>Industrial</techLevel><thingCategories><li>Manufactured</li></thingCategories>
+    <statBases><MaxHitPoints>70</MaxHitPoints><MarketValue>32</MarketValue><Mass>0.9</Mass><Flammability>0.35</Flammability><DeteriorationRate>1.2</DeteriorationRate></statBases>
+    <costList><Steel>30</Steel><Plasteel>6</Plasteel><ComponentIndustrial>1</ComponentIndustrial></costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_SpecializedFirePositions</researchPrerequisite><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking><workAmount>1800</workAmount><targetCountAdjustment>12</targetCountAdjustment><workSkill>Crafting</workSkill>
+      <recipeUsers><li>TableMachining</li></recipeUsers><skillRequirements><Crafting>7</Crafting></skillRequirements><displayPriority>447</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_Ammo_125mmAmpoule</defName>
+    <label>125 mm chemical ampoule cassette</label>
+    <description>A reinforced carrier containing fragile 125 mm ampoules and interchangeable incendiary or smoke filling. One ampoule is consumed per shot.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_Ammo_125mmAmpoule</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.78</drawSize></graphicData>
+    <stackLimit>30</stackLimit><techLevel>Industrial</techLevel><thingCategories><li>Manufactured</li></thingCategories>
+    <statBases><MaxHitPoints>45</MaxHitPoints><MarketValue>22</MarketValue><Mass>1.35</Mass><Flammability>1.3</Flammability><DeteriorationRate>2</DeteriorationRate></statBases>
+    <costList><Steel>12</Steel><Chemfuel>14</Chemfuel></costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_SpecializedFirePositions</researchPrerequisite><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking><workAmount>1250</workAmount><targetCountAdjustment>8</targetCountAdjustment><workSkill>Crafting</workSkill>
+      <recipeUsers><li>TableMachining</li></recipeUsers><skillRequirements><Crafting>6</Crafting></skillRequirements><displayPriority>448</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+</Defs>

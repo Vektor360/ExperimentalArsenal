@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorkGiverDef>
+    <defName>EA_HaulToHeavyDroneDock</defName>
+    <label>deliver parts to assembly equipment</label>
+    <giverClass>ExperimentalArsenal.WorkGiver_HaulToHeavyDroneDock</giverClass>
+    <workType>Hauling</workType><priorityInType>105</priorityInType><verb>deliver</verb><gerund>delivering parts to</gerund>
+    <scanThings>true</scanThings><scanCells>false</scanCells>
+  </WorkGiverDef>
+  <WorkGiverDef>
+    <defName>EA_HaulDroneChassisToCenter</defName>
+    <label>deliver drone chassis</label>
+    <giverClass>ExperimentalArsenal.WorkGiver_DroneActivationHaul</giverClass>
+    <workType>Hauling</workType>
+    <priorityInType>85</priorityInType>
+    <verb>deliver</verb><gerund>delivering</gerund>
+    <scanThings>true</scanThings>
+    <directOrderable>true</directOrderable>
+  </WorkGiverDef>
+  <WorkGiverDef>
+    <defName>EA_ProgramDroneAtCenter</defName>
+    <label>install drone program</label>
+    <giverClass>ExperimentalArsenal.WorkGiver_DroneProgramming</giverClass>
+    <workType>Crafting</workType>
+    <priorityInType>90</priorityInType>
+    <verb>install</verb><gerund>installing</gerund>
+    <scanThings>true</scanThings>
+    <directOrderable>true</directOrderable>
+  </WorkGiverDef>
+</Defs>

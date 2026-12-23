@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Ammo_890mmSiegeBomb.label>890-мм осадная бомба</EA_Ammo_890mmSiegeBomb.label>
+  <EA_Ammo_890mmSiegeBomb.description>Огромная пороховая разрывная бомба для боевой реконструкции Царь-пушки.</EA_Ammo_890mmSiegeBomb.description>
+  <EA_Ammo_600mmBombardShot.label>600-мм окованный снаряд бомбарды</EA_Ammo_600mmBombardShot.label>
+  <EA_Ammo_600mmBombardShot.description>Огромный окованный железом разрывной снаряд для Дарданелльской великой бомбарды.</EA_Ammo_600mmBombardShot.description>
+  <EA_Ammo_914mmMalletShell.label>914-мм снаряд мортиры Маллета</EA_Ammo_914mmMalletShell.label>
+  <EA_Ammo_914mmMalletShell.description>Гигантский взрывной снаряд со взрывателем для сегментированной 36-дюймовой мортиры Маллета.</EA_Ammo_914mmMalletShell.description>
+  <EA_ArtilleryAmmoCrateEmpty.label>пустой ящик сверхтяжёлой артиллерии</EA_ArtilleryAmmoCrateEmpty.label>
+  <EA_ArtilleryAmmoCrateEmpty.description>Многоразовый герметичный ящик на роликах для упаковки и перевозки нескольких сверхтяжёлых артиллерийских снарядов одним грузом.</EA_ArtilleryAmmoCrateEmpty.description>
+  <EA_Crate_890mmSiegeBombs.label>ящик 890-мм осадных бомб</EA_Crate_890mmSiegeBombs.label>
+  <EA_Crate_890mmSiegeBombs.description>Герметичный ящик на роликах с четырьмя 890-мм осадными бомбами. Не портится под открытым небом и может быть распакован возле орудия.</EA_Crate_890mmSiegeBombs.description>
+  <EA_Crate_600mmBombardShot.label>ящик 600-мм снарядов бомбарды</EA_Crate_600mmBombardShot.label>
+  <EA_Crate_600mmBombardShot.description>Герметичный ящик на роликах с шестью 600-мм снарядами бомбарды. Не портится под открытым небом и может быть распакован возле орудия.</EA_Crate_600mmBombardShot.description>
+  <EA_Crate_914mmMalletShells.label>ящик 914-мм снарядов Маллета</EA_Crate_914mmMalletShells.label>
+  <EA_Crate_914mmMalletShells.description>Герметичный ящик на роликах с четырьмя 914-мм мортирными снарядами. Не портится под открытым небом и может быть распакован возле орудия.</EA_Crate_914mmMalletShells.description>
+</LanguageData>

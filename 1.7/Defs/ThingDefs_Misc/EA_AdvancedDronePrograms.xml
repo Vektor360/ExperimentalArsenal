@@ -1,0 +1,454 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Mining</defName>
+    <label>mining program</label>
+    <description>Ore recognition, safe excavation and autonomous mining routines.</description>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Advanced</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_StandardBlock</overlayPath>
+    <overlaySize>(0.38,0.38)</overlaySize>
+    <moduleDef>EA_DroneProgramModule_Mining</moduleDef>
+    <skill>Mining</skill>
+    <skillLevel>8</skillLevel>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_PrecisionAssembly</defName>
+    <label>precision assembly program</label>
+    <description>Machine-tool control and quality routines for advanced production benches.</description>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Advanced</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_StandardBlock</overlayPath>
+    <overlaySize>(0.38,0.38)</overlaySize>
+    <moduleDef>EA_DroneProgramModule_PrecisionAssembly</moduleDef>
+    <skill>Crafting</skill>
+    <skillLevel>8</skillLevel>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Agronomy</defName>
+    <label>agronomy program</label>
+    <description>Crop recognition, sowing, harvesting and plant-cutting routines.</description>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Advanced</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_StandardBlock</overlayPath>
+    <overlaySize>(0.38,0.38)</overlaySize>
+    <moduleDef>EA_DroneProgramModule_Agronomy</moduleDef>
+    <skill>Plants</skill>
+    <skillLevel>8</skillLevel>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Assault</defName>
+    <label>assault program</label>
+    <description>Aggressive target selection and controlled burst-fire routines.</description>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Advanced</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_StandardBlock</overlayPath>
+    <overlaySize>(0.38,0.38)</overlaySize>
+    <moduleDef>EA_DroneProgramModule_Assault</moduleDef>
+    <combatProgram>true</combatProgram>
+    <skill>Shooting</skill>
+    <skillLevel>9</skillLevel>
+    <conflictsWith>
+      <li>EA_DroneProgram_Guard</li>
+      <li>EA_DroneProgram_Hunting</li>
+      <li>EA_DroneProgram_Suppression</li>
+    </conflictsWith>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Suppression</defName>
+    <label>suppression program</label>
+    <description>Sustained fire that briefly disrupts the movement and aim of hit targets.</description>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Advanced</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_StandardBlock</overlayPath>
+    <overlaySize>(0.38,0.38)</overlaySize>
+    <moduleDef>EA_DroneProgramModule_Suppression</moduleDef>
+    <combatProgram>true</combatProgram>
+    <skill>Shooting</skill>
+    <skillLevel>7</skillLevel>
+    <conflictsWith>
+      <li>EA_DroneProgram_Guard</li>
+      <li>EA_DroneProgram_Hunting</li>
+      <li>EA_DroneProgram_Assault</li>
+    </conflictsWith>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Interceptor</defName>
+    <label>interceptor program</label>
+    <description>Tracks hostile grenades, rockets and shells and attempts to destroy them inside a short defensive radius.</description>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Advanced</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_StandardBlock</overlayPath>
+    <overlaySize>(0.38,0.38)</overlaySize>
+    <moduleDef>EA_DroneProgramModule_Interceptor</moduleDef>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_TargetDesignation</defName>
+    <label>target designation program</label>
+    <description>Marks a valuable visible enemy for the colony's firing line.</description>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Advanced</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_StandardBlock</overlayPath>
+    <overlaySize>(0.38,0.38)</overlaySize>
+    <moduleDef>EA_DroneProgramModule_TargetDesignation</moduleDef>
+    <skill>Shooting</skill>
+    <skillLevel>10</skillLevel>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_Evacuation</defName>
+    <label>evacuation program</label>
+    <description>Finds downed allies, carries them to safety and deploys a compact smoke screen when threatened.</description>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Advanced</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_StandardBlock</overlayPath>
+    <overlaySize>(0.38,0.38)</overlaySize>
+    <moduleDef>EA_DroneProgramModule_Evacuation</moduleDef>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_FieldMedic</defName>
+    <label>field medic program</label>
+    <description>Emergency triage and tending routines for colonists and animals.</description>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Advanced</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_StandardBlock</overlayPath>
+    <overlaySize>(0.38,0.38)</overlaySize>
+    <moduleDef>EA_DroneProgramModule_FieldMedic</moduleDef>
+    <skill>Medicine</skill>
+    <skillLevel>6</skillLevel>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ExperimentalArsenal.DroneProgramDef>
+    <defName>EA_DroneProgram_MobileCharging</defName>
+    <label>mobile charging program</label>
+    <description>Transfers part of the carrier's stored energy to nearby linked drones, with conversion losses.</description>
+    <iconPath>Things/Item/Resource/EA_DroneProgram_Advanced</iconPath>
+    <overlayPath>Things/Special/DronePrograms/EA_DroneProgram_StandardBlock</overlayPath>
+    <overlaySize>(0.38,0.38)</overlaySize>
+    <moduleDef>EA_DroneProgramModule_MobileCharging</moduleDef>
+  </ExperimentalArsenal.DroneProgramDef>
+  <ThingDef ParentName="EA_DroneProgramModuleBase" Name="EA_AdvancedDroneProgramModuleBase" Abstract="True">
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Advanced</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.72</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>260</MarketValue>
+      <Mass>1.35</Mass>
+    </statBases>
+    <recipeMaker>
+      <workAmount>2400</workAmount>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_AdvancedDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Mining</defName>
+    <label>mining program module</label>
+    <description>A sealed cassette containing excavation and ore-analysis routines.</description>
+    <costList Inherit="False">
+      <EA_CircuitBoard>3</EA_CircuitBoard>
+      <EA_Servo>2</EA_Servo>
+      <Steel>10</Steel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_SpecializedDroneWorkMatrices</researchPrerequisite>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Mining</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_AdvancedDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_PrecisionAssembly</defName>
+    <label>precision assembly program module</label>
+    <description>A sealed cassette containing advanced machine-tool control routines.</description>
+    <costList Inherit="False">
+      <EA_CircuitBoard>4</EA_CircuitBoard>
+      <EA_Servo>2</EA_Servo>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_SpecializedDroneWorkMatrices</researchPrerequisite>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_PrecisionAssembly</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_AdvancedDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Agronomy</defName>
+    <label>agronomy program module</label>
+    <description>A sealed cassette containing agricultural analysis routines.</description>
+    <costList Inherit="False">
+      <EA_CircuitBoard>3</EA_CircuitBoard>
+      <EA_Servo>1</EA_Servo>
+      <Steel>8</Steel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_Agro</researchPrerequisite>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Agronomy</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_AdvancedDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Assault</defName>
+    <label>assault program module</label>
+    <description>A hardened combat cassette with aggressive target-selection logic.</description>
+    <costList Inherit="False">
+      <EA_CircuitBoard>6</EA_CircuitBoard>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <Steel>10</Steel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_TacticalDronePrograms</researchPrerequisite>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Assault</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_AdvancedDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Suppression</defName>
+    <label>suppression program module</label>
+    <description>A hardened combat cassette for sustained suppressive fire.</description>
+    <costList Inherit="False">
+      <EA_CircuitBoard>5</EA_CircuitBoard>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <Steel>14</Steel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_TacticalDronePrograms</researchPrerequisite>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Suppression</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_AdvancedDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Interceptor</defName>
+    <label>interceptor program module</label>
+    <description>A fast sensor-and-response cassette for active projectile defence.</description>
+    <costList Inherit="False">
+      <EA_CircuitBoard>6</EA_CircuitBoard>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <Steel>6</Steel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_Defense</researchPrerequisite>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Interceptor</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_AdvancedDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_TargetDesignation</defName>
+    <label>target designation program module</label>
+    <description>A sensor cassette that shares firing solutions with colony combatants.</description>
+    <costList Inherit="False">
+      <EA_CircuitBoard>5</EA_CircuitBoard>
+      <EA_Microprocessor>2</EA_Microprocessor>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_Tactics</researchPrerequisite>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_TargetDesignation</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_AdvancedDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_Evacuation</defName>
+    <label>evacuation program module</label>
+    <description>A rescue-routing cassette with an integrated emergency smoke charge.</description>
+    <costList Inherit="False">
+      <EA_CircuitBoard>4</EA_CircuitBoard>
+      <EA_Servo>2</EA_Servo>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_DroneFieldSupportProtocols</researchPrerequisite>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_Evacuation</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_AdvancedDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_FieldMedic</defName>
+    <label>field medic program module</label>
+    <description>A sterile diagnostic cassette containing emergency treatment routines.</description>
+    <costList Inherit="False">
+      <EA_CircuitBoard>5</EA_CircuitBoard>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <Steel>8</Steel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_DroneFieldSupportProtocols</researchPrerequisite>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_FieldMedic</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="EA_AdvancedDroneProgramModuleBase">
+    <defName>EA_DroneProgramModule_MobileCharging</defName>
+    <label>mobile charging program module</label>
+    <description>A power-routing cassette for transferring energy to nearby drones.</description>
+    <costList Inherit="False">
+      <EA_CircuitBoard>4</EA_CircuitBoard>
+      <EA_PowerBlock>1</EA_PowerBlock>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_Energy</researchPrerequisite>
+      <researchPrerequisites>
+        <li>EA_BasicDronePrograms</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <comps>
+      <li Class="ExperimentalArsenal.CompProperties_DroneProgramModule">
+        <program>EA_DroneProgram_MobileCharging</program>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_DroneAssault</defName>
+    <label>drone assault bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <stoppingPower>0.45</stoppingPower>
+      <speed>76</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_DroneSuppression</defName>
+    <label>drone suppression bullet</label>
+    <thingClass>ExperimentalArsenal.Projectile_DroneSuppression</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>7</damageAmountBase>
+      <armorPenetrationBase>0.12</armorPenetrationBase>
+      <stoppingPower>0.25</stoppingPower>
+      <speed>68</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="LightMechanoidGunRanged">
+    <defName>EA_Weapon_DroneAssaultGun</defName>
+    <label>integrated drone assault gun</label>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Advanced</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.3</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>0</MarketValue>
+      <Mass>0</Mass>
+      <AccuracyTouch>0.68</AccuracyTouch>
+      <AccuracyShort>0.76</AccuracyShort>
+      <AccuracyMedium>0.63</AccuracyMedium>
+      <AccuracyLong>0.38</AccuracyLong>
+      <RangedWeapon_Cooldown>1.7</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>EA_Projectile_DroneAssault</defaultProjectile>
+        <warmupTime>0.55</warmupTime>
+        <range>27</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+        <soundCast>Shot_AssaultRifle</soundCast>
+        <muzzleFlashScale>4</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="LightMechanoidGunRanged">
+    <defName>EA_Weapon_DroneSuppressionGun</defName>
+    <label>integrated drone suppression gun</label>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneProgram_Advanced</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.3</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>0</MarketValue>
+      <Mass>0</Mass>
+      <AccuracyTouch>0.58</AccuracyTouch>
+      <AccuracyShort>0.68</AccuracyShort>
+      <AccuracyMedium>0.56</AccuracyMedium>
+      <AccuracyLong>0.30</AccuracyLong>
+      <RangedWeapon_Cooldown>2.1</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>EA_Projectile_DroneSuppression</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>29</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <soundCast>Shot_HeavySMG</soundCast>
+        <muzzleFlashScale>4</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+  <HediffDef>
+    <defName>EA_DroneSuppressed</defName>
+    <label>drone suppression</label>
+    <description>Disruptive automatic fire is forcing this target to move and aim less effectively.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>-0.25</MoveSpeed>
+        </statOffsets>
+        <statFactors>
+          <AimingDelayFactor>1.15</AimingDelayFactor>
+          <ShootingAccuracyPawn>0.88</ShootingAccuracyPawn>
+        </statFactors>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>240</disappearsAfterTicks>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>EA_DroneTargetDesignated</defName>
+    <label>designated target</label>
+    <description>A drone is broadcasting a precise firing solution for this target.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <stages>
+      <li>
+        <statFactors>
+          <IncomingDamageFactor>1.10</IncomingDamageFactor>
+        </statFactors>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>420</disappearsAfterTicks>
+      </li>
+    </comps>
+  </HediffDef>
+</Defs>

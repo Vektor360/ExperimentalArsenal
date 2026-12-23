@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_MediumDroneCharger.label>heavy drone charging platform</EA_MediumDroneCharger.label>
+  <EA_MediumDroneCharger.description>A reinforced four-cell induction platform built for the mass and power demands of heavy drones. It charges them rapidly without producing toxic waste.</EA_MediumDroneCharger.description>
+  <EA_StandardMediumDroneCharger.label>medium drone charging platform</EA_StandardMediumDroneCharger.label>
+  <EA_StandardMediumDroneCharger.description>A two-cell induction platform sized for medium drones. It charges them faster than a small cradle without producing toxic waste.</EA_StandardMediumDroneCharger.description>
+</LanguageData>

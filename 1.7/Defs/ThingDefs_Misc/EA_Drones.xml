@@ -1,0 +1,677 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneChassis_Ground</defName>
+    <label>MND-1 Mole ground drone chassis</label>
+    <description>A folded, uncommissioned MND-1 ground drone. Bring it within six cells of a powered drone control center to bind and activate it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_Ground</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <techLevel>Spacer</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>760</MarketValue>
+      <Mass>24</Mass>
+      <MaxHitPoints>140</MaxHitPoints>
+      <Flammability>0.15</Flammability>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>35</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <EA_CircuitBoard>3</EA_CircuitBoard>
+      <EA_Servo>2</EA_Servo>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_AdvancedSmallDroneChassis</researchPrerequisite>
+      <recipeUsers>
+        <li>EA_DroneAssemblyBench</li>
+      </recipeUsers>
+      <workAmount>6000</workAmount>
+      <workSkill>Crafting</workSkill>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneChassis_Air</defName>
+    <label>MVD-1 Swift aerial drone chassis</label>
+    <description>A folded, uncommissioned MVD-1 hovering drone. Bring it within six cells of a powered drone control center to bind and activate it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_Air</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.82</drawSize>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <techLevel>Spacer</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>900</MarketValue>
+      <Mass>16</Mass>
+      <MaxHitPoints>110</MaxHitPoints>
+      <Flammability>0.12</Flammability>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>25</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <EA_CircuitBoard>4</EA_CircuitBoard>
+      <EA_Servo>3</EA_Servo>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_SmallAir</researchPrerequisite>
+      <recipeUsers>
+        <li>EA_DroneAssemblyBench</li>
+      </recipeUsers>
+      <workAmount>7000</workAmount>
+      <workSkill>Crafting</workSkill>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="BaseMechanoid">
+    <defName>EA_Drone_GroundSmall</defName>
+    <label>MND-1 Mole</label>
+    <description>A compact tracked utility drone with two empty program slots. Without installed behavior packages it remains idle, but a staffed control center can issue direct movement orders.</description>
+    <statBases>
+      <MarketValue>760</MarketValue>
+      <MoveSpeed>4.2</MoveSpeed>
+      <ArmorRating_Sharp>0.35</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.20</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.35</ArmorRating_Heat>
+      <MechEnergyUsageFactor>1.8</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <intelligence>ToolUser</intelligence>
+      <thinkTreeMain>EA_DroneIdle</thinkTreeMain>
+      <body>EA_GroundDroneBody</body>
+      <baseBodySize>0.45</baseBodySize>
+      <baseHealthScale>0.85</baseHealthScale>
+      <mechEnabledWorkTypes>
+        <li>Construction</li>
+        <li>Hauling</li>
+        <li>Cleaning</li>
+        <li>Firefighter</li>
+        <li>Hunting</li>
+        <li>Mining</li>
+        <li>Growing</li>
+        <li>PlantCutting</li>
+        <li>Crafting</li>
+        <li>Smithing</li>
+        <li>Tailoring</li>
+        <li>Doctor</li>
+      </mechEnabledWorkTypes>
+      <lifeStageAges>
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Scyther_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Scyther_Death</soundDeath>
+          <soundCall>Pawn_Mech_Scyther_Call</soundCall>
+        </li>
+      </lifeStageAges>
+    </race>
+    <tools>
+      <li>
+        <label>chassis ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>4</power>
+        <cooldownTime>2.5</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>2</programSlots>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>18</Steel>
+      <Plasteel>2</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_SmallGroundDrone</defName>
+    <label>MND-1 Mole</label>
+    <race>EA_Drone_GroundSmall</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>30</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_GroundDrone</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.10</drawSize>
+          <shadowData>
+            <volume>(0.65,0.42,0.3)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="BaseMechanoid">
+    <defName>EA_Drone_AirSmall</defName>
+    <label>MVD-1 Swift</label>
+    <description>An economical light reconnaissance drone with two lateral program bays. Its low power draw keeps it useful for routine patrols even after more advanced aerial frames become available.</description>
+    <statBases>
+      <MarketValue>900</MarketValue>
+      <MoveSpeed>5.8</MoveSpeed>
+      <ArmorRating_Sharp>0.18</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.10</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.30</ArmorRating_Heat>
+      <MechEnergyUsageFactor>1.55</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <intelligence>ToolUser</intelligence>
+      <thinkTreeMain>EA_DroneIdle</thinkTreeMain>
+      <body>EA_AirDroneBody</body>
+      <baseBodySize>0.32</baseBodySize>
+      <baseHealthScale>0.42</baseHealthScale>
+      <mechEnabledWorkTypes>
+        <li>Construction</li>
+        <li>Hauling</li>
+        <li>Cleaning</li>
+        <li>Firefighter</li>
+        <li>Hunting</li>
+        <li>Mining</li>
+        <li>Growing</li>
+        <li>PlantCutting</li>
+        <li>Crafting</li>
+        <li>Smithing</li>
+        <li>Tailoring</li>
+        <li>Doctor</li>
+      </mechEnabledWorkTypes>
+      <lifeStageAges>
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Scyther_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Scyther_Death</soundDeath>
+          <soundCall>Pawn_Mech_Scyther_Call</soundCall>
+        </li>
+      </lifeStageAges>
+    </race>
+    <tools>
+      <li>
+        <label>landing skid strike</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>1</power>
+        <cooldownTime>3.2</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>2</programSlots>
+        <highFlightCapable>true</highFlightCapable>
+        <highFlightEvasion>0.30</highFlightEvasion>
+        <highFlightEnergyPerTick>0.00001111</highFlightEnergyPerTick>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>12</Steel>
+      <Plasteel>3</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_SmallAirDrone</defName>
+    <label>MVD-1 Swift</label>
+    <race>EA_Drone_AirSmall</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>24</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_AirDrone</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.25</drawSize>
+          <shadowData>
+            <volume>(0.78,0.38,0.42)</volume>
+            <offset>(0,0,-0.14)</offset>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneChassis_Badger</defName>
+    <label>MND-2 Badger armored drone chassis</label>
+    <description>A folded advanced tracked chassis with reinforced armor, heavy cargo clamps and three standardized program bays.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_Badger</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.92</drawSize>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <techLevel>Spacer</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>1320</MarketValue>
+      <Mass>38</Mass>
+      <MaxHitPoints>190</MaxHitPoints>
+      <Flammability>0.10</Flammability>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>70</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <EA_CircuitBoard>8</EA_CircuitBoard>
+      <EA_Servo>6</EA_Servo>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_AdvancedSmallDroneChassis</researchPrerequisite>
+      <recipeUsers>
+        <li>EA_DroneAssemblyBench</li>
+      </recipeUsers>
+      <workAmount>10000</workAmount>
+      <workSkill>Crafting</workSkill>
+      <skillRequirements>
+        <Crafting>9</Crafting>
+      </skillRequirements>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneChassis_Weaver</defName>
+    <label>MNSH-1 Weaver walking drone chassis</label>
+    <description>A folded articulated engineering chassis with three standardized program bays. Its adaptive coprocessor raises the effective skill of every installed skilled program.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_Weaver</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.88</drawSize>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <techLevel>Spacer</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>1440</MarketValue>
+      <Mass>22</Mass>
+      <MaxHitPoints>135</MaxHitPoints>
+      <Flammability>0.12</Flammability>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>55</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <EA_CircuitBoard>8</EA_CircuitBoard>
+      <EA_Servo>8</EA_Servo>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_AdvancedSmallDroneChassis</researchPrerequisite>
+      <recipeUsers>
+        <li>EA_DroneAssemblyBench</li>
+      </recipeUsers>
+      <workAmount>11000</workAmount>
+      <workSkill>Crafting</workSkill>
+      <skillRequirements>
+        <Crafting>10</Crafting>
+      </skillRequirements>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneChassis_Falcon</defName>
+    <label>MVD-2 Falcon aerial drone chassis</label>
+    <description>A folded high-performance aerial chassis with three program bays, vectored lift units and a dedicated high-altitude stabilization computer.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_Falcon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.88</drawSize>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <techLevel>Spacer</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>1720</MarketValue>
+      <Mass>18</Mass>
+      <MaxHitPoints>125</MaxHitPoints>
+      <Flammability>0.10</Flammability>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>48</Steel>
+      <ComponentIndustrial>9</ComponentIndustrial>
+      <EA_CircuitBoard>10</EA_CircuitBoard>
+      <EA_Servo>8</EA_Servo>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_SmallAir</researchPrerequisite>
+      <recipeUsers>
+        <li>EA_DroneAssemblyBench</li>
+      </recipeUsers>
+      <workAmount>12000</workAmount>
+      <workSkill>Crafting</workSkill>
+      <skillRequirements>
+        <Crafting>10</Crafting>
+      </skillRequirements>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_DroneChassis_Manta</defName>
+    <label>MGD-1 Manta hover drone chassis</label>
+    <description>A folded heavy-lift hover chassis with three program bays and a broad low-altitude gravitic cushion. It carries exceptional loads but cannot enter high-flight mode.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_Manta</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.92</drawSize>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <techLevel>Spacer</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>1580</MarketValue>
+      <Mass>30</Mass>
+      <MaxHitPoints>160</MaxHitPoints>
+      <Flammability>0.10</Flammability>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>42</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+      <EA_CircuitBoard>9</EA_CircuitBoard>
+      <EA_Servo>6</EA_Servo>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_SmallAir</researchPrerequisite>
+      <recipeUsers>
+        <li>EA_DroneAssemblyBench</li>
+      </recipeUsers>
+      <workAmount>11500</workAmount>
+      <workSkill>Crafting</workSkill>
+      <skillRequirements>
+        <Crafting>10</Crafting>
+      </skillRequirements>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="BaseMechanoid" Name="EA_AdvancedSmallDroneBase" Abstract="True">
+    <race>
+      <intelligence>ToolUser</intelligence>
+      <thinkTreeMain>EA_DroneIdle</thinkTreeMain>
+      <mechEnabledWorkTypes>
+        <li>Construction</li>
+        <li>Hauling</li>
+        <li>Cleaning</li>
+        <li>Firefighter</li>
+        <li>Hunting</li>
+        <li>Mining</li>
+        <li>Growing</li>
+        <li>PlantCutting</li>
+        <li>Crafting</li>
+        <li>Smithing</li>
+        <li>Tailoring</li>
+        <li>Doctor</li>
+      </mechEnabledWorkTypes>
+      <lifeStageAges>
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Scyther_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Scyther_Death</soundDeath>
+          <soundCall>Pawn_Mech_Scyther_Call</soundCall>
+        </li>
+      </lifeStageAges>
+    </race>
+  </ThingDef>
+  <ThingDef ParentName="EA_AdvancedSmallDroneBase">
+    <defName>EA_Drone_BadgerSmall</defName>
+    <label>MND-2 Badger</label>
+    <description>An armored three-program tracked drone. Slow and power-hungry, but difficult to disable and able to carry heavy loads.</description>
+    <statBases>
+      <MarketValue>1320</MarketValue>
+      <MoveSpeed>3.8</MoveSpeed>
+      <CarryingCapacity>90</CarryingCapacity>
+      <ArmorRating_Sharp>0.48</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.30</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.42</ArmorRating_Heat>
+      <MechEnergyUsageFactor>2.35</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_GroundDroneBody</body>
+      <baseBodySize>0.62</baseBodySize>
+      <baseHealthScale>1.10</baseHealthScale>
+    </race>
+    <tools>
+      <li>
+        <label>armored chassis ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>2.8</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>3</programSlots>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>28</Steel>
+      <Plasteel>5</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_AdvancedBadgerDrone</defName>
+    <label>MND-2 Badger</label>
+    <race>EA_Drone_BadgerSmall</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>42</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_Drone_Badger</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.20</drawSize>
+          <shadowData>
+            <volume>(0.75,0.48,0.34)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_AdvancedSmallDroneBase">
+    <defName>EA_Drone_WeaverSmall</defName>
+    <label>MNSH-1 Weaver</label>
+    <description>A light articulated three-program engineering drone. Every installed program that uses a pawn skill operates two skill levels above its normal rating.</description>
+    <statBases>
+      <MarketValue>1440</MarketValue>
+      <MoveSpeed>4.9</MoveSpeed>
+      <CarryingCapacity>48</CarryingCapacity>
+      <ArmorRating_Sharp>0.24</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.16</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.34</ArmorRating_Heat>
+      <MechEnergyUsageFactor>2.10</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_WalkerDroneBody</body>
+      <baseBodySize>0.42</baseBodySize>
+      <baseHealthScale>0.72</baseHealthScale>
+    </race>
+    <tools>
+      <li>
+        <label>articulated leg strike</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>3</power>
+        <cooldownTime>2.2</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>3</programSlots>
+        <programSkillBonus>2</programSkillBonus>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>18</Steel>
+      <Plasteel>4</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_AdvancedWeaverDrone</defName>
+    <label>MNSH-1 Weaver</label>
+    <race>EA_Drone_WeaverSmall</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>32</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_Drone_Weaver</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.16</drawSize>
+          <shadowData>
+            <volume>(0.62,0.48,0.35)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_AdvancedSmallDroneBase">
+    <defName>EA_Drone_FalconSmall</defName>
+    <label>MVD-2 Falcon</label>
+    <description>A fast three-program aerial drone optimized for sustained high-altitude operation. It is elusive in flight but expensive and energy-hungry at low altitude.</description>
+    <statBases>
+      <MarketValue>1720</MarketValue>
+      <MoveSpeed>6.4</MoveSpeed>
+      <CarryingCapacity>42</CarryingCapacity>
+      <ArmorRating_Sharp>0.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.12</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.34</ArmorRating_Heat>
+      <MechEnergyUsageFactor>2.75</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_AirDroneBody</body>
+      <baseBodySize>0.35</baseBodySize>
+      <baseHealthScale>0.50</baseHealthScale>
+    </race>
+    <tools>
+      <li>
+        <label>landing skid strike</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>1</power>
+        <cooldownTime>3.0</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>3</programSlots>
+        <highFlightCapable>true</highFlightCapable>
+        <highFlightEvasion>0.42</highFlightEvasion>
+        <highFlightEnergyPerTick>0.00000750</highFlightEnergyPerTick>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>14</Steel>
+      <Plasteel>6</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_AdvancedFalconDrone</defName>
+    <label>MVD-2 Falcon</label>
+    <race>EA_Drone_FalconSmall</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>38</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_Drone_Falcon</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.28</drawSize>
+          <shadowData>
+            <volume>(0.82,0.42,0.45)</volume>
+            <offset>(0,0,-0.14)</offset>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_AdvancedSmallDroneBase">
+    <defName>EA_Drone_MantaSmall</defName>
+    <label>MGD-1 Manta</label>
+    <description>A broad three-program heavy-lift hover drone. Its low-altitude cushion supports exceptional cargo, but cannot climb beyond melee reach.</description>
+    <statBases>
+      <MarketValue>1580</MarketValue>
+      <MoveSpeed>5.0</MoveSpeed>
+      <CarryingCapacity>125</CarryingCapacity>
+      <ArmorRating_Sharp>0.30</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.20</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.38</ArmorRating_Heat>
+      <MechEnergyUsageFactor>2.55</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_AirDroneBody</body>
+      <baseBodySize>0.55</baseBodySize>
+      <baseHealthScale>0.78</baseHealthScale>
+    </race>
+    <tools>
+      <li>
+        <label>lift-frame impact</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>4</power>
+        <cooldownTime>2.7</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>3</programSlots>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>22</Steel>
+      <Plasteel>5</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_AdvancedMantaDrone</defName>
+    <label>MGD-1 Manta</label>
+    <race>EA_Drone_MantaSmall</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>36</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_Drone_Manta</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.24</drawSize>
+          <shadowData>
+            <volume>(0.82,0.52,0.38)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+</Defs>

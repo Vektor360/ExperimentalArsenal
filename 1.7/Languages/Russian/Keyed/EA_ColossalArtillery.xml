@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_ColossalCrate_Contents>Содержимое: {0} × {1}</EA_ColossalCrate_Contents>
+  <EA_ColossalCrate_Unpack>Распаковать артиллерийский ящик</EA_ColossalCrate_Unpack>
+  <EA_ColossalCrate_UnpackDesc>Выгрузить {0} × {1} возле ящика. Пустой герметичный ящик будет возвращён.</EA_ColossalCrate_UnpackDesc>
+  <EA_ArtilleryRack_Prepare>Подготовить к переносу</EA_ArtilleryRack_Prepare>
+  <EA_ArtilleryRack_PrepareDesc>Закрыть артиллерийский ящик вместе со всеми находящимися внутри снарядами. Колонист подготовит его как единый переносимый, складируемый и повторно устанавливаемый предмет.</EA_ArtilleryRack_PrepareDesc>
+  <EA_ArtilleryRack_PackedContents>Снарядов внутри: {0}</EA_ArtilleryRack_PackedContents>
+  <EA_ColossalCrew_Status>Расчёт: {0}/{1} (заряжающих: {2}; время перезарядки ×{3})</EA_ColossalCrew_Status>
+  <EA_ColossalCrew_ManLoader>Встать заряжающим к {0}</EA_ColossalCrew_ManLoader>
+  <EA_ColossalCrew_CannotMan>Нельзя назначить заряжающим: пешка не способна манипулировать предметами</EA_ColossalCrew_CannotMan>
+  <EA_ColossalCrew_NoFreePosition>Нельзя назначить заряжающим: нет свободного места расчёта</EA_ColossalCrew_NoFreePosition>
+</LanguageData>

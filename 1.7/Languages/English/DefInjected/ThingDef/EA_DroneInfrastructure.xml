@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_DroneAssemblyBench.label>drone assembly bench</EA_DroneAssemblyBench.label>
+  <EA_DroneAssemblyBench.description>A precision assembly line for compact autonomous chassis. It produces sealed ground and aerial drone frames that must be brought to a powered control center for commissioning.</EA_DroneAssemblyBench.description>
+  <EA_DroneControlCenter.label>drone control center</EA_DroneControlCenter.label>
+  <EA_DroneControlCenter.description>A hardened communications and command station able to bind up to eight small drones. A seated operator can switch the network to direct-control mode and issue orders beyond installed programs.</EA_DroneControlCenter.description>
+  <EA_DroneProgrammingCenter.label>drone programming center</EA_DroneProgrammingCenter.label>
+  <EA_DroneProgrammingCenter.description>A diagnostic cradle and isolated compiler used to inspect and install drone behavior packages. The number of available program bays depends on the chassis.</EA_DroneProgrammingCenter.description>
+  <EA_DroneChassis_Ground.label>MND-1 Mole ground drone chassis</EA_DroneChassis_Ground.label>
+  <EA_DroneChassis_Ground.description>A folded, uncommissioned MND-1 ground drone. Bring it within six cells of a powered drone control center to bind and activate it.</EA_DroneChassis_Ground.description>
+  <EA_DroneChassis_Air.label>MVD-1 Swift aerial drone chassis</EA_DroneChassis_Air.label>
+  <EA_DroneChassis_Air.description>A folded, uncommissioned MVD-1 hovering drone. Bring it within six cells of a powered drone control center to bind and activate it.</EA_DroneChassis_Air.description>
+  <EA_Drone_GroundSmall.label>MND-1 Mole</EA_Drone_GroundSmall.label>
+  <EA_Drone_GroundSmall.description>A compact tracked utility drone with two empty program slots. Without installed behavior packages it remains idle, but a staffed control center can issue direct movement orders.</EA_Drone_GroundSmall.description>
+  <EA_Drone_AirSmall.label>MVD-1 Swift</EA_Drone_AirSmall.label>
+  <EA_Drone_AirSmall.description>An economical light reconnaissance drone with two lateral program bays. Its low power draw keeps it useful for routine patrols even after more advanced aerial frames become available.</EA_Drone_AirSmall.description>
+</LanguageData>

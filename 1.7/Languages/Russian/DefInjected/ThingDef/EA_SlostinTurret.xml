@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Turret_Slostin.label>роторная установка Слостина</EA_Turret_Slostin.label>
+  <EA_Turret_Slostin.description>Обслуживаемая экспериментальная установка с газоприводным восьмиствольным роторным пулемётом Слостина. Она не требует электричества и постепенно ускоряется в течение очереди. Подготовленный оператор использует инерцию вращающегося блока и переносит огонь на соседние цели, но продолжительная стрельба перегревает механизм. Питание производится из лент с патронами 7,62×54R.</EA_Turret_Slostin.description>
+  <EA_Gun_SlostinTurret.label>роторный пулемёт Слостина</EA_Gun_SlostinTurret.label>
+  <EA_Gun_SlostinTurret.description>Газоприводный восьмиствольный роторный пулемёт на обслуживаемой оборонительной установке.</EA_Gun_SlostinTurret.description>
+  <EA_Projectile_Slostin.label>пуля пулемёта Слостина</EA_Projectile_Slostin.label>
+</LanguageData>

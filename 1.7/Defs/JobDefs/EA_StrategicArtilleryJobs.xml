@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>EA_OperateStrategicArtillery</defName>
+    <driverClass>ExperimentalArsenal.JobDriver_OperateStrategicArtillery</driverClass>
+    <reportString>operating TargetA</reportString>
+    <casualInterruptible>true</casualInterruptible>
+    <playerInterruptible>true</playerInterruptible>
+  </JobDef>
+</Defs>

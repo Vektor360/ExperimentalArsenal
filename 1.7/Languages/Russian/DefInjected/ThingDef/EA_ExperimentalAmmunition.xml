@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Ammo_765x20Automatic.label>автоматический патрон 7,65×20 мм</EA_Ammo_765x20Automatic.label>
+  <EA_Ammo_765x20Automatic.description>Стандартизированный лёгкий патрон для ранних скорострельных механизмов. Используется системой Villar Perosa и винтовками с устройством Педерсена.</EA_Ammo_765x20Automatic.description>
+  <EA_Ammo_65x50Rifle.label>ранний винтовочный патрон 6,5×50 мм</EA_Ammo_65x50Rifle.label>
+  <EA_Ammo_65x50Rifle.description>Стандартизированный полуфланцевый винтовочный патрон для ранних автоматических винтовок и ручного оружия поддержки. Используется системами Фёдорова, Huot и Burton.</EA_Ammo_65x50Rifle.description>
+  <EA_Ammo_762x39Experimental.label>экспериментальный патрон 7,62×39 мм</EA_Ammo_762x39Experimental.label>
+  <EA_Ammo_762x39Experimental.description>Промежуточный патрон, стандартизированный для компактного экспериментального автоматического оружия. Используется переделкой Ribeyrolles и обоими прототипами Коробова.</EA_Ammo_762x39Experimental.description>
+  <EA_Ammo_12GaugeJackhammer.label>патрон 12-го калибра для Jackhammer</EA_Ammo_12GaugeJackhammer.label>
+  <EA_Ammo_12GaugeJackhammer.description>Дробовой патрон повышенного давления, подготовленный для съёмного барабана Pancor Jackhammer.</EA_Ammo_12GaugeJackhammer.description>
+  <EA_Ammo_13mmGyrojet.label>13-мм микроракета Gyrojet</EA_Ammo_13mmGyrojet.label>
+  <EA_Ammo_13mmGyrojet.description>Миниатюрная ракета с вращательной стабилизацией, двигатель которой продолжает разгонять снаряд после запуска.</EA_Ammo_13mmGyrojet.description>
+  <EA_Ammo_DardickStandard.label>стандартный траунд 12,7 мм</EA_Ammo_DardickStandard.label>
+  <EA_Ammo_DardickStandard.description>Выпукло-треугольный патрон с обычной пулей для оружия Dardick с открытой каморой.</EA_Ammo_DardickStandard.description>
+  <EA_Ammo_DardickArmorPiercing.label>бронебойный траунд 12,7 мм</EA_Ammo_DardickArmorPiercing.label>
+  <EA_Ammo_DardickArmorPiercing.description>Треугольный патрон Dardick с закалённым бронебойным сердечником.</EA_Ammo_DardickArmorPiercing.description>
+  <EA_Ammo_DardickShot.label>дробовой траунд 12,7 мм</EA_Ammo_DardickShot.label>
+  <EA_Ammo_DardickShot.description>Треугольный патрон с компактным зарядом дроби для ближнего боя.</EA_Ammo_DardickShot.description>
+  <EA_Ammo_DardickIncendiary.label>зажигательный траунд 12,7 мм</EA_Ammo_DardickIncendiary.label>
+  <EA_Ammo_DardickIncendiary.description>Треугольный патрон с зажигательным составом вокруг лёгкой пули.</EA_Ammo_DardickIncendiary.description>
+  <EA_Ammo_556Flechette.label>флешеттный патрон 5,56 мм</EA_Ammo_556Flechette.label>
+  <EA_Ammo_556Flechette.description>Телескопический полимерный патрон с оперённой подкалиберной стрелой. Используется Steyr ACR и ПФВ-9 «Морфей».</EA_Ammo_556Flechette.description>
+  <EA_Ammo_762x54RMachineGun.label>ленточный патрон 7,62×54R</EA_Ammo_762x54RMachineGun.label>
+  <EA_Ammo_762x54RMachineGun.description>Длинный фланцевый пулемётный патрон в многоразовых лентах и стальных патронных ящиках. Используется установками Слостина и Норденфельта.</EA_Ammo_762x54RMachineGun.description>
+</LanguageData>

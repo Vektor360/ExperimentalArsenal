@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_DroneVIKIndustrialCoordinator.label>MEC industrial coordination</EA_DroneVIKIndustrialCoordinator.label>
+  <EA_DroneVIKIndustrialCoordinator.description>Closed MEC industrial control and powered handling.</EA_DroneVIKIndustrialCoordinator.description>
+  <EA_DroneVIKHeavyLogistics.label>MEC heavy logistics</EA_DroneVIKHeavyLogistics.label>
+  <EA_DroneVIKHeavyLogistics.description>Closed MEC high-capacity cargo handling.</EA_DroneVIKHeavyLogistics.description>
+  <EA_DroneVIKEmergencyMedical.label>MEC emergency medical handling</EA_DroneVIKEmergencyMedical.label>
+  <EA_DroneVIKEmergencyMedical.description>Powered casualty-handling hardware controlled by the MEC medical matrix.</EA_DroneVIKEmergencyMedical.description>
+</LanguageData>

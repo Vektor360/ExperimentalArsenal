@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_DroneProgram_VIKIndustrialCoordinator.label>MEC proprietary industrial coordinator</EA_DroneProgram_VIKIndustrialCoordinator.label>
+  <EA_DroneProgram_VIKIndustrialCoordinator.description>A closed MEC matrix combining Construction 17, Crafting 15, technical repair, material delivery, powered handling and accelerated industrial control.</EA_DroneProgram_VIKIndustrialCoordinator.description>
+  <EA_DroneProgram_VIKHeavyLogistics.label>MEC proprietary heavy logistics</EA_DroneProgram_VIKHeavyLogistics.label>
+  <EA_DroneProgram_VIKHeavyLogistics.description>A predictive MEC logistics matrix with reinforced cargo routing and powered clamps, adding 160 kg of carrying capacity.</EA_DroneProgram_VIKHeavyLogistics.description>
+  <EA_DroneProgram_VIKCerberus.label>MEC proprietary Cerberus protocol</EA_DroneProgram_VIKCerberus.label>
+  <EA_DroneProgram_VIKCerberus.description>A guarded MEC combat kernel with Shooting 15, a premium integrated weapon and threat-priority targeting.</EA_DroneProgram_VIKCerberus.description>
+  <EA_DroneProgram_VIKUmbrellaDefense.label>MEC proprietary Umbrella defense</EA_DroneProgram_VIKUmbrellaDefense.label>
+  <EA_DroneProgram_VIKUmbrellaDefense.description>A high-output MEC active-defense matrix that intercepts hostile projectiles within fourteen cells.</EA_DroneProgram_VIKUmbrellaDefense.description>
+  <EA_DroneProgram_VIKFieldDispatcher.label>MEC proprietary field dispatcher</EA_DroneProgram_VIKFieldDispatcher.label>
+  <EA_DroneProgram_VIKFieldDispatcher.description>A mobile MEC command matrix providing a 65-cell network radius, long-range designation and efficient energy transfer.</EA_DroneProgram_VIKFieldDispatcher.description>
+  <EA_DroneProgram_VIKEmergencyMedical.label>MEC proprietary emergency medical system</EA_DroneProgram_VIKEmergencyMedical.label>
+  <EA_DroneProgram_VIKEmergencyMedical.description>A closed MEC medical matrix with Medicine 16, casualty rescue, ground treatment and automatic smoke deployment.</EA_DroneProgram_VIKEmergencyMedical.description>
+</LanguageData>

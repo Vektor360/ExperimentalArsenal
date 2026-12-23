@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EA_MX_Convoy.label>Караван</EA_MX_Convoy.label>
+  <EA_MX_Convoy.description>Грузоподъёмность +300 кг. Холодильник замедляет порчу продуктов в инвентаре.</EA_MX_Convoy.description>
+  <EA_MX_VIKGardener.label>Садовник</EA_MX_VIKGardener.label>
+  <EA_MX_VIKGardener.description>Растениеводство 14 и повышенная урожайность.</EA_MX_VIKGardener.description>
+  <EA_MX_VIKEconomy.label>Экономайзер</EA_MX_VIKEconomy.label>
+  <EA_MX_VIKEconomy.description>Сокращает базовый расход энергии на 35%.</EA_MX_VIKEconomy.description>
+  <EA_MX_VIKFalcon.label>Сокол</EA_MX_VIKFalcon.label>
+  <EA_MX_VIKFalcon.description>Улучшает точность и обнаружение целей.</EA_MX_VIKFalcon.description>
+  <EA_MX_VIKBoost.label>Форсаж</EA_MX_VIKBoost.label>
+  <EA_MX_VIKBoost.description>Движение быстрее на 40%, расход энергии повышен.</EA_MX_VIKBoost.description>
+</LanguageData>

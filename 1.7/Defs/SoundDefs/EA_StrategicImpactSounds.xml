@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <SoundDef>
+    <defName>EA_StrategicImpact_Paris</defName><context>MapOnly</context><maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li><grains><li Class="AudioGrain_Folder"><clipFolderPath>Explosion/GiantExplosion</clipFolderPath></li></grains><volumeRange>104~110</volumeRange><pitchRange>0.80~0.88</pitchRange></li>
+      <li><grains><li Class="AudioGrain_Folder"><clipFolderPath>Weapon/Artillery/Mortar_Explode_Dry</clipFolderPath></li></grains><volumeRange>95~102</volumeRange><pitchRange>0.34~0.42</pitchRange></li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>EA_StrategicImpact_Karl</defName><context>MapOnly</context><maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li><grains><li Class="AudioGrain_Folder"><clipFolderPath>Explosion/GiantExplosion</clipFolderPath></li></grains><volumeRange>118~124</volumeRange><pitchRange>0.65~0.72</pitchRange></li>
+      <li><grains><li Class="AudioGrain_Folder"><clipFolderPath>Weapon/Artillery/Mortar_Explode_Dry</clipFolderPath></li></grains><volumeRange>110~116</volumeRange><pitchRange>0.25~0.33</pitchRange></li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>EA_StrategicImpact_Dora</defName><context>MapOnly</context><maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li><grains><li Class="AudioGrain_Folder"><clipFolderPath>Explosion/GiantExplosion</clipFolderPath></li></grains><volumeRange>132~140</volumeRange><pitchRange>0.50~0.58</pitchRange></li>
+      <li><grains><li Class="AudioGrain_Folder"><clipFolderPath>Weapon/Artillery/Mortar_Explode_Dry</clipFolderPath></li></grains><volumeRange>122~130</volumeRange><pitchRange>0.18~0.26</pitchRange></li>
+    </subSounds>
+  </SoundDef>
+</Defs>

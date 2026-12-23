@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_DroneChassis_Badger.label>шасси бронированного дрона МНД-2 «Барсук»</EA_DroneChassis_Badger.label>
+  <EA_DroneChassis_Badger.description>Сложенное усиленное гусеничное шасси с тяжёлой бронёй, грузовыми захватами и тремя унифицированными программными отсеками.</EA_DroneChassis_Badger.description>
+  <EA_DroneChassis_Weaver.label>шасси шагающего дрона МНШ-1 «Ткач»</EA_DroneChassis_Weaver.label>
+  <EA_DroneChassis_Weaver.description>Сложенное сочленённое инженерное шасси с тремя унифицированными программными отсеками. Адаптивный сопроцессор повышает эффективный навык каждой установленной программы.</EA_DroneChassis_Weaver.description>
+  <EA_DroneChassis_Falcon.label>шасси воздушного дрона МВД-2 «Сапсан»</EA_DroneChassis_Falcon.label>
+  <EA_DroneChassis_Falcon.description>Сложенное высокопроизводительное воздушное шасси с тремя программными отсеками, управляемой тягой и отдельным компьютером высотной стабилизации.</EA_DroneChassis_Falcon.description>
+  <EA_DroneChassis_Manta.label>шасси парящего дрона МГД-1 «Скат»</EA_DroneChassis_Manta.label>
+  <EA_DroneChassis_Manta.description>Сложенное грузовое парящее шасси с тремя программными отсеками и широким низковысотным подъёмным контуром. Переносит исключительные грузы, но не переходит в высокий полёт.</EA_DroneChassis_Manta.description>
+  <EA_Drone_BadgerSmall.label>МНД-2 «Барсук»</EA_Drone_BadgerSmall.label>
+  <EA_Drone_BadgerSmall.description>Бронированный гусеничный дрон на три программы. Медленный и прожорливый, зато его трудно вывести из строя, и он переносит тяжёлые грузы.</EA_Drone_BadgerSmall.description>
+  <EA_Drone_WeaverSmall.label>МНШ-1 «Ткач»</EA_Drone_WeaverSmall.label>
+  <EA_Drone_WeaverSmall.description>Лёгкий сочленённый инженерный дрон на три программы. Каждая установленная программа, использующая навык пешки, работает на два уровня выше обычного.</EA_Drone_WeaverSmall.description>
+  <EA_Drone_FalconSmall.label>МВД-2 «Сапсан»</EA_Drone_FalconSmall.label>
+  <EA_Drone_FalconSmall.description>Быстрый воздушный дрон на три программы, рассчитанный на длительную работу на высоте. В полёте он неуловим, но дорог и много расходует в низковысотном режиме.</EA_Drone_FalconSmall.description>
+  <EA_Drone_MantaSmall.label>МГД-1 «Скат»</EA_Drone_MantaSmall.label>
+  <EA_Drone_MantaSmall.description>Широкий грузовой парящий дрон на три программы. Низковысотная подушка поддерживает огромный груз, но не позволяет подняться выше досягаемости ближних атак.</EA_Drone_MantaSmall.description>
+</LanguageData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Gun_PFV9Morpheus.label>ПФВ-9 «Морфей»</EA_Gun_PFV9Morpheus.label>
+  <EA_Gun_PFV9Morpheus.description>Тяжёлая программируемая флешеттная винтовка, развивающая принцип Steyr ACR. Усиленный поддон, длинный стабилизирующий кожух и электронный расчёт залпа проводят три сверхскоростные стрелы сквозь развитую броню. Однако ранения остаются узкими, а способность остановить решительно наступающего противника крайне мала. Дым нарушает работу системы стабилизации и увеличивает разброс.</EA_Gun_PFV9Morpheus.description>
+  <EA_Projectile_MorpheusFlechette.label>стабилизированная флешетта ПФВ-9</EA_Projectile_MorpheusFlechette.label>
+</LanguageData>

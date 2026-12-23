@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_ColossalCrate_Contents>Contains: {0} × {1}</EA_ColossalCrate_Contents>
+  <EA_ColossalCrate_Unpack>Unpack artillery crate</EA_ColossalCrate_Unpack>
+  <EA_ColossalCrate_UnpackDesc>Unpack {0} × {1} at the crate's current position. The empty weatherproof crate will be returned.</EA_ColossalCrate_UnpackDesc>
+  <EA_ArtilleryRack_Prepare>Prepare for transport</EA_ArtilleryRack_Prepare>
+  <EA_ArtilleryRack_PrepareDesc>Close this artillery crate with all stored shells inside. A colonist will prepare it as one haulable, storable and reinstallable item.</EA_ArtilleryRack_PrepareDesc>
+  <EA_ArtilleryRack_PackedContents>Shells packed inside: {0}</EA_ArtilleryRack_PackedContents>
+  <EA_ColossalCrew_Status>Crew: {0}/{1} ({2} loaders; reload time ×{3})</EA_ColossalCrew_Status>
+  <EA_ColossalCrew_ManLoader>Serve as loader for {0}</EA_ColossalCrew_ManLoader>
+  <EA_ColossalCrew_CannotMan>Cannot serve as loader: incapable of manipulation</EA_ColossalCrew_CannotMan>
+  <EA_ColossalCrew_NoFreePosition>Cannot serve as loader: no free crew position</EA_ColossalCrew_NoFreePosition>
+</LanguageData>

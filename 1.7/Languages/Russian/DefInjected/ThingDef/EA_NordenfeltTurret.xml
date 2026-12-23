@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Turret_Nordenfelt.label>четырёхствольная установка Норденфельта</EA_Turret_Nordenfelt.label>
+  <EA_Turret_Nordenfelt.description>Четырёхствольная пушка Норденфельта с ручным рычажным приводом. Она выпускает четыре контролируемых выстрела почти подряд, после чего сразу отпускает цель и позволяет оператору реагировать на новую угрозу. После каждого пятого залпа требуется более долгая смена кассеты. Установке необходимы оператор и ленточные патроны 7,62×54R, но не электричество.</EA_Turret_Nordenfelt.description>
+  <EA_Gun_NordenfeltTurret.label>четырёхствольная пушка Норденфельта</EA_Gun_NordenfeltTurret.label>
+  <EA_Gun_NordenfeltTurret.description>Ручная четырёхствольная пушка с рычажным приводом на обслуживаемой поворотной стойке.</EA_Gun_NordenfeltTurret.description>
+  <EA_Projectile_Nordenfelt.label>пуля Норденфельта</EA_Projectile_Nordenfelt.label>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Gun_DardickTroundCarbine.label>карабин Dardick Tround</EA_Gun_DardickTroundCarbine.label>
+  <EA_Gun_DardickTroundCarbine.description>Угловатый экспериментальный карабин с револьверным механизмом открытой каморы системы Дардика. Скруглённо-треугольные траунды подаются прямо из рукояти во вращающийся трёхкамерный барабан. Оружие дорого и ограничено по дальности, но переключаемые обычные, бронебойные, дробовые и зажигательные траунды делают его исключительно гибким.</EA_Gun_DardickTroundCarbine.description>
+  <EA_Projectile_DardickStandard.label>обычный траунд</EA_Projectile_DardickStandard.label>
+  <EA_Projectile_DardickAP.label>бронебойный траунд</EA_Projectile_DardickAP.label>
+  <EA_Projectile_DardickPellet.label>дробинка дробового траунда</EA_Projectile_DardickPellet.label>
+  <EA_Projectile_DardickIncendiary.label>зажигательный траунд</EA_Projectile_DardickIncendiary.label>
+</LanguageData>

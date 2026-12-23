@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EA_Apparel_M1951Vest.label>Бронежилет M1951</EA_Apparel_M1951Vest.label>
+  <EA_Apparel_M1951Vest.description>Корейская война. Ранний комбинированный жилет с панелями из стеклотекстолита. Дешёвый вариант для лёгкой пехоты.</EA_Apparel_M1951Vest.description>
+  <EA_Apparel_SixBOneVest.label>Бронежилет 6Б1</EA_Apparel_SixBOneVest.label>
+  <EA_Apparel_SixBOneVest.description>Советский жилет 1957 года ограниченного выпуска. Жёсткие бронеэлементы на тканевой основе. Доступная защита без пластали.</EA_Apparel_SixBOneVest.description>
+  <EA_Apparel_M69Vest.label>Бронежилет M69</EA_Apparel_M69Vest.label>
+  <EA_Apparel_M69Vest.description>Вьетнамский период. Многослойный противоосколочный жилет с защитным воротником. Защищает шею, сохраняя подвижность.</EA_Apparel_M69Vest.description>
+  <EA_Apparel_VariableVest.label>Опытный жилет Variable-type</EA_Apparel_VariableVest.label>
+  <EA_Apparel_VariableVest.description>Американский опытный жилет с твёрдыми вставками, ограниченно применявшийся в конце 1960-х. Усиленная, но тяжёлая защита пехоты.</EA_Apparel_VariableVest.description>
+  <EA_Apparel_SixBTwoVest.label>Бронежилет 6Б2</EA_Apparel_SixBTwoVest.label>
+  <EA_Apparel_SixBTwoVest.description>Советский жилет начала 1980-х с тканевым баллистическим пакетом и титановыми элементами. Лёгкая штурмовая экипировка.</EA_Apparel_SixBTwoVest.description>
+  <EA_Apparel_SixBThreeTMVest.label>Бронежилет 6Б3ТМ</EA_Apparel_SixBThreeTMVest.label>
+  <EA_Apparel_SixBThreeTMVest.description>Советский усиленный жилет 1980-х. Лучшее прикрытие туловища среди изделий этого исследования, ценой массы и мобильности.</EA_Apparel_SixBThreeTMVest.description>
+  <EA_Apparel_PASGTVest.label>Бронежилет PASGT</EA_Apparel_PASGTVest.label>
+  <EA_Apparel_PASGTVest.description>Американская арамидная противоосколочная броня начала 1980-х. Защита туловища и шеи при небольшой массе.</EA_Apparel_PASGTVest.description>
+  <EA_Apparel_PASGTHelmet.label>Шлем PASGT</EA_Apparel_PASGTHelmet.label>
+  <EA_Apparel_PASGTHelmet.description>Американский арамидный шлем начала 1980-х. Небольшая масса, прикрытие черепа, хорошая универсальность.</EA_Apparel_PASGTHelmet.description>
+  <EA_Apparel_STShSferaHelmet.label>Шлем СТШ-81 «Сфера»</EA_Apparel_STShSferaHelmet.label>
+  <EA_Apparel_STShSferaHelmet.description>Советский защитный шлем с отдельными бронесегментами в тканевом чехле. Усиленная защита черепа ценой массы.</EA_Apparel_STShSferaHelmet.description>
+</LanguageData>

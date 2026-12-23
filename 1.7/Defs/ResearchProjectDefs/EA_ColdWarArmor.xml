@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>EA_ColdWarProtection</defName>
+    <label>Cold War infantry protection</label>
+    <description>Develop fiberglass, nylon, aramid and plate-reinforced protection inspired by Cold War designs.</description>
+    <baseCost>2400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>EA_ExperimentalWeapons</tab>
+    <researchViewX>5</researchViewX>
+    <researchViewY>3.7</researchViewY>
+    <prerequisites>
+      <li>EA_AssaultArmor</li>
+      <li>FlakArmor</li>
+    </prerequisites>
+  </ResearchProjectDef>
+</Defs>

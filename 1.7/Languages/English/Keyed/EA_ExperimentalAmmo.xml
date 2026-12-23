@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Ammo_MagazineStatus>Magazine: {0} / {1} ({2})</EA_Ammo_MagazineStatus>
+  <EA_Ammo_ReserveStatus>Reserve: {0} / {1}</EA_Ammo_ReserveStatus>
+  <EA_Ammo_MagazineGizmo>Weapon magazine</EA_Ammo_MagazineGizmo>
+  <EA_Ammo_Reload>Reload weapon</EA_Ammo_Reload>
+  <EA_Ammo_ReloadDesc>Reload {0}. Reload time: {1}.</EA_Ammo_ReloadDesc>
+  <EA_Ammo_MagazineFull>The magazine is already full.</EA_Ammo_MagazineFull>
+  <EA_Ammo_NoAmmo>No {0} are available.</EA_Ammo_NoAmmo>
+  <EA_Ammo_ReloadingReport>reloading {0}.</EA_Ammo_ReloadingReport>
+  <EA_Ammo_RoundsShort>rounds</EA_Ammo_RoundsShort>
+  <EA_Ammo_TakeAmmo>Take {0}...</EA_Ammo_TakeAmmo>
+  <EA_Ammo_TakeAmmoCount>Take {1} × {0}</EA_Ammo_TakeAmmoCount>
+  <EA_Ammo_NoCarryCapacity>not enough carrying capacity</EA_Ammo_NoCarryCapacity>
+</LanguageData>

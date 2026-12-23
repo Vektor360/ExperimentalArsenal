@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorldObjectDef>
+    <defName>EA_StrategicShellInFlight</defName>
+    <label>strategic shell in flight</label>
+    <description>A super-heavy artillery shell crossing the planet. It will reach its programmed target within one in-game hour.</description>
+    <worldObjectClass>ExperimentalArsenal.WorldObject_StrategicShell</worldObjectClass>
+    <texture>World/WorldObjects/EA_StrategicShellInFlight</texture>
+    <useDynamicDrawer>true</useDynamicDrawer>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/EA_StrategicShellInFlight</expandingIconTexture>
+    <expandingIconPriority>200</expandingIconPriority>
+    <neverMultiSelect>true</neverMultiSelect>
+  </WorldObjectDef>
+</Defs>

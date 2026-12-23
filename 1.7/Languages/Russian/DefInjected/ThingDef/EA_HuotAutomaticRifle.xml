@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Gun_HuotAutomaticRifle.label>автоматическая винтовка Хуота</EA_Gun_HuotAutomaticRifle.label>
+  <EA_Gun_HuotAutomaticRifle.description>Обычная винтовка, переделанная в недорогой ранний ручной пулемёт. Очереди по шесть выстрелов обеспечивают надёжную поддержку отделения на средней дистанции, но посредственная дальняя точность, невысокое бронепробитие и долгое восстановление после очереди выдают компромиссный характер переделки.</EA_Gun_HuotAutomaticRifle.description>
+  <EA_Bullet_HuotAutomaticRifle.label>пуля автоматической винтовки Хуота</EA_Bullet_HuotAutomaticRifle.label>
+</LanguageData>

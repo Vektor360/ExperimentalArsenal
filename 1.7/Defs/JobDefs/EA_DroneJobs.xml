@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>EA_HaulToHeavyDroneDock</defName>
+    <driverClass>ExperimentalArsenal.JobDriver_HaulToHeavyDroneDock</driverClass>
+    <reportString>Delivering parts to assembly equipment.</reportString>
+  </JobDef>
+  <JobDef>
+    <defName>EA_OperateDroneControlCenter</defName>
+    <driverClass>ExperimentalArsenal.JobDriver_OperateDroneControlCenter</driverClass>
+    <reportString>operating TargetA.</reportString>
+    <checkOverrideOnDamage>Never</checkOverrideOnDamage>
+  </JobDef>
+  <JobDef>
+    <defName>EA_ProgramDrone</defName>
+    <driverClass>ExperimentalArsenal.JobDriver_ProgramDrone</driverClass>
+    <reportString>installing a program in TargetA.</reportString>
+    <checkOverrideOnDamage>Never</checkOverrideOnDamage>
+  </JobDef>
+  <JobDef>
+    <defName>EA_DroneAwaitProgramming</defName>
+    <driverClass>ExperimentalArsenal.JobDriver_DroneAwaitProgramming</driverClass>
+    <reportString>docked for programming at TargetA.</reportString>
+    <checkOverrideOnDamage>Never</checkOverrideOnDamage>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+  <JobDef>
+    <defName>EA_DroneGuardAttack</defName>
+    <driverClass>ExperimentalArsenal.JobDriver_DroneRangedAttack</driverClass>
+    <reportString>engaging TargetA.</reportString>
+  </JobDef>
+  <JobDef>
+    <defName>EA_HaulDroneChassis</defName>
+    <driverClass>ExperimentalArsenal.JobDriver_HaulDroneChassis</driverClass>
+    <reportString>delivering TargetA to TargetB.</reportString>
+    <checkOverrideOnDamage>Never</checkOverrideOnDamage>
+  </JobDef>
+  <JobDef><defName>EA_RepairDrone</defName><driverClass>ExperimentalArsenal.JobDriver_RepairDrone</driverClass><reportString>repairing TargetA.</reportString><checkOverrideOnDamage>Never</checkOverrideOnDamage></JobDef>
+  <JobDef><defName>EA_RechargeDrone</defName><driverClass>ExperimentalArsenal.JobDriver_RechargeDrone</driverClass><reportString>recharging at TargetA.</reportString><checkOverrideOnDamage>Never</checkOverrideOnDamage><casualInterruptible>false</casualInterruptible></JobDef>
+</Defs>

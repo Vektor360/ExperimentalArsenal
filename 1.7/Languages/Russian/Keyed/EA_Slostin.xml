@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Slostin_HeatInspect>Нагрев блока стволов: {0}/{1}</EA_Slostin_HeatInspect>
+  <EA_Slostin_HeatGizmo>нагрев блока стволов</EA_Slostin_HeatGizmo>
+  <EA_Slostin_ModeCommand>Режим огня: {0}</EA_Slostin_ModeCommand>
+  <EA_Slostin_ModeControlled>короткая очередь</EA_Slostin_ModeControlled>
+  <EA_Slostin_ModeSuppression>зажим</EA_Slostin_ModeSuppression>
+  <EA_Slostin_ModeControlledDesc>Выпустить управляемую очередь из восьми пуль. Каждая атака начинается медленно и постепенно ускоряется, ограничивая нагрев ценой продолжительности огня.</EA_Slostin_ModeControlledDesc>
+  <EA_Slostin_ModeSuppressionDesc>Удерживать спуск, пока в радиусе остаются враги. Пулемёт переносит огонь и продолжает стрельбу до перегрева, исчерпания боеприпасов или исчезновения подходящих целей.</EA_Slostin_ModeSuppressionDesc>
+</LanguageData>

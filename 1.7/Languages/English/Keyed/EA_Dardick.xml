@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Dardick_ModeCommand>Tround: {0}</EA_Dardick_ModeCommand>
+  <EA_Dardick_ModeDescription>Current ammunition: {0}. Click to switch to {1}.</EA_Dardick_ModeDescription>
+  <EA_Dardick_CurrentMode>Loaded tround: {0}</EA_Dardick_CurrentMode>
+  <EA_Dardick_ModeStandard>standard</EA_Dardick_ModeStandard>
+  <EA_Dardick_ModeAP>armor-piercing</EA_Dardick_ModeAP>
+  <EA_Dardick_ModeShotgun>shotshell</EA_Dardick_ModeShotgun>
+  <EA_Dardick_ModeIncendiary>incendiary</EA_Dardick_ModeIncendiary>
+</LanguageData>

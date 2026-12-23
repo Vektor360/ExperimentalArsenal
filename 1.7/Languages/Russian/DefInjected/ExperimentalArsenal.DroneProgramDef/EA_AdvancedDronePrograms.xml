@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_DroneProgram_Mining.label>горнодобывающая программа</EA_DroneProgram_Mining.label><EA_DroneProgram_Mining.description>Распознаёт руду и выполняет безопасную автономную выемку породы.</EA_DroneProgram_Mining.description>
+  <EA_DroneProgram_PrecisionAssembly.label>программа точной сборки</EA_DroneProgram_PrecisionAssembly.label><EA_DroneProgram_PrecisionAssembly.description>Управляет станочным оборудованием и контролирует качество сложных изделий.</EA_DroneProgram_PrecisionAssembly.description>
+  <EA_DroneProgram_Agronomy.label>агрономическая программа</EA_DroneProgram_Agronomy.label><EA_DroneProgram_Agronomy.description>Позволяет сеять, собирать урожай и срезать назначенные растения.</EA_DroneProgram_Agronomy.description>
+  <EA_DroneProgram_Assault.label>штурмовая программа</EA_DroneProgram_Assault.label><EA_DroneProgram_Assault.description>Агрессивно выбирает цели и ведёт управляемый огонь короткими очередями.</EA_DroneProgram_Assault.description>
+  <EA_DroneProgram_Suppression.label>программа подавления</EA_DroneProgram_Suppression.label><EA_DroneProgram_Suppression.description>Ведёт продолжительный огонь, временно ухудшая движение и меткость поражённых целей.</EA_DroneProgram_Suppression.description>
+  <EA_DroneProgram_Interceptor.label>программа перехвата</EA_DroneProgram_Interceptor.label><EA_DroneProgram_Interceptor.description>Отслеживает вражеские гранаты, ракеты и снаряды и пытается уничтожить их в малом защитном радиусе.</EA_DroneProgram_Interceptor.description>
+  <EA_DroneProgram_TargetDesignation.label>программа целеуказания</EA_DroneProgram_TargetDesignation.label><EA_DroneProgram_TargetDesignation.description>Выбирает ценную видимую цель и передаёт огневое решение бойцам колонии.</EA_DroneProgram_TargetDesignation.description>
+  <EA_DroneProgram_Evacuation.label>эвакуационная программа</EA_DroneProgram_Evacuation.label><EA_DroneProgram_Evacuation.description>Выносит раненых в безопасное место и при угрозе ставит компактную дымовую завесу.</EA_DroneProgram_Evacuation.description>
+  <EA_DroneProgram_FieldMedic.label>программа полевого фельдшера</EA_DroneProgram_FieldMedic.label><EA_DroneProgram_FieldMedic.description>Выполняет экстренную диагностику и лечение колонистов и животных.</EA_DroneProgram_FieldMedic.description>
+  <EA_DroneProgram_MobileCharging.label>программа мобильной зарядки</EA_DroneProgram_MobileCharging.label><EA_DroneProgram_MobileCharging.description>Передаёт часть своего заряда находящимся рядом дронам с потерями при преобразовании.</EA_DroneProgram_MobileCharging.description>
+</LanguageData>

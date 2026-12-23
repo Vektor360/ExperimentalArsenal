@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Drone_ModuleContains>Installed package: {0}</EA_Drone_ModuleContains>
+  <EA_Drone_ProgrammingTitle>Programming {0}</EA_Drone_ProgrammingTitle>
+  <EA_Drone_AvailableModules>Available modules for slot {0}</EA_Drone_AvailableModules>
+  <EA_Drone_NoProgramModules>No program modules are available on this map. Produce them at the programming center first.</EA_Drone_NoProgramModules>
+  <EA_Drone_RemoveProgramHint>Click a slot to select it. Right-click an installed module to schedule its removal.</EA_Drone_RemoveProgramHint>
+  <EA_Drone_InvalidProgram>Invalid program module or slot.</EA_Drone_InvalidProgram>
+  <EA_Drone_ProgramAlreadyInstalled>{0} is already installed in the other slot.</EA_Drone_ProgramAlreadyInstalled>
+  <EA_Drone_ProgramConflict>{0} conflicts with {1}.</EA_Drone_ProgramConflict>
+  <EA_Drone_ProgrammingBusy>This programming center already has a pending operation.</EA_Drone_ProgrammingBusy>
+  <EA_Drone_EmptySlot>The selected program slot is empty.</EA_Drone_EmptySlot>
+  <EA_Drone_ProgrammingQueued>Installation of {1} in {0} has been queued.</EA_Drone_ProgrammingQueued>
+  <EA_Drone_ProgrammingRemovalQueued>Removal of a program from {0} has been queued.</EA_Drone_ProgrammingRemovalQueued>
+  <EA_Drone_ProgramInstalled>{1} has been installed in {0}.</EA_Drone_ProgramInstalled>
+  <EA_Drone_ProgramRemoved>{1} has been removed from {0}.</EA_Drone_ProgramRemoved>
+  <EA_Drone_CancelProgramming>Cancel programming</EA_Drone_CancelProgramming>
+  <EA_Drone_CancelProgrammingDesc>Cancel the pending program installation or removal.</EA_Drone_CancelProgrammingDesc>
+  <EA_Drone_ProgrammingFailed>Programming was not completed: the drone left the service cradle or the program module is unavailable.</EA_Drone_ProgrammingFailed>
+  <EA_Drone_OrderMine>Mine selected deposit</EA_Drone_OrderMine><EA_Drone_OrderMineDesc>Order the directly controlled drone to mine the selected deposit.</EA_Drone_OrderMineDesc>
+  <EA_Drone_OrderPlants>Work selected plant</EA_Drone_OrderPlants><EA_Drone_OrderPlantsDesc>Order the drone to sow, harvest or cut the selected plant.</EA_Drone_OrderPlantsDesc>
+  <EA_Drone_OrderCraft>Operate selected bench</EA_Drone_OrderCraft><EA_Drone_OrderCraftDesc>Order the drone to perform an available bill at the selected production bench.</EA_Drone_OrderCraftDesc>
+  <EA_Drone_OrderEvacuate>Evacuate casualty</EA_Drone_OrderEvacuate><EA_Drone_OrderEvacuateDesc>Order the drone to rescue the selected downed ally.</EA_Drone_OrderEvacuateDesc>
+  <EA_Drone_OrderTend>Tend patient</EA_Drone_OrderTend><EA_Drone_OrderTendDesc>Order the drone to tend the selected wounded pawn.</EA_Drone_OrderTendDesc>
+</LanguageData>

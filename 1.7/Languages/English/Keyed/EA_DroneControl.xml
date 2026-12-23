@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Drone_DraftDesc>Switch this drone between autonomous operation and direct combat control. A pawn must remain at the linked control center.</EA_Drone_DraftDesc>
+  <EA_Drone_CombatProgramRequired>A guard or hunting program is required to use the weapon.</EA_Drone_CombatProgramRequired>
+  <EA_Drone_OrderHaul>Deliver item</EA_Drone_OrderHaul><EA_Drone_OrderHaulDesc>Order the drone to haul the selected item. Construction drones do not deliver materials without this program.</EA_Drone_OrderHaulDesc>
+  <EA_Drone_OrderClean>Clean area</EA_Drone_OrderClean><EA_Drone_OrderCleanDesc>Order the drone to clean the selected filth.</EA_Drone_OrderCleanDesc>
+  <EA_Drone_OrderConstruct>Construction order</EA_Drone_OrderConstruct><EA_Drone_OrderConstructDesc>Order the drone to work on the selected frame or repair the selected building. Construction skill: 8.</EA_Drone_OrderConstructDesc>
+  <EA_Drone_OrderExtinguish>Extinguish fire</EA_Drone_OrderExtinguish><EA_Drone_OrderExtinguishDesc>Order the drone to extinguish fire on the selected target.</EA_Drone_OrderExtinguishDesc>
+  <EA_Drone_NotDamaged>This drone does not need repairs.</EA_Drone_NotDamaged><EA_Drone_NeedSteel>Requires {0} steel.</EA_Drone_NeedSteel><EA_Drone_NeedComponents>Requires {0} component(s) to replace destroyed modules.</EA_Drone_NeedComponents>
+  <EA_Drone_RepairResourcesLost>Drone repair was interrupted after its resources became unavailable.</EA_Drone_RepairResourcesLost><EA_Drone_Repaired>{0} has been fully repaired.</EA_Drone_Repaired>
+  <EA_Drone_ForceRepair>Repair {0}</EA_Drone_ForceRepair><EA_Drone_ForceRepairUnavailable>Cannot repair {0}: {1}</EA_Drone_ForceRepairUnavailable>
+  <EA_Drone_TabTitle>Colony drone network</EA_Drone_TabTitle><EA_Drone_TabEmpty>No active colony drones are present on this map.</EA_Drone_TabEmpty>
+  <EA_Drone_ColumnDrone>Drone</EA_Drone_ColumnDrone><EA_Drone_ColumnCenter>Control center</EA_Drone_ColumnCenter><EA_Drone_ColumnPrograms>Programs</EA_Drone_ColumnPrograms><EA_Drone_ColumnIntegrity>Integrity</EA_Drone_ColumnIntegrity><EA_Drone_ColumnRepair>Auto repair</EA_Drone_ColumnRepair><EA_Drone_ColumnCombat>Direct control</EA_Drone_ColumnCombat>
+  <EA_Drone_ColumnArea>Area</EA_Drone_ColumnArea><EA_Drone_ColumnEnergy>Energy</EA_Drone_ColumnEnergy><EA_Drone_Energy>Battery</EA_Drone_Energy><EA_Drone_EnergyInspect>Battery charge: {0}</EA_Drone_EnergyInspect><EA_Drone_AreaInspect>Allowed area: {0}</EA_Drone_AreaInspect>
+  <EA_Drone_AutoUndrafted>{0} left direct-control mode after eight hours without active orders.</EA_Drone_AutoUndrafted><EA_Drone_EnergyCritical>{0} left direct control because its battery is nearly empty.</EA_Drone_EnergyCritical>
+  <EA_Drone_ShowNetwork>Show command network</EA_Drone_ShowNetwork><EA_Drone_ShowNetworkDesc>Select this relay and display its radio coverage.</EA_Drone_ShowNetworkDesc>
+  <EA_Drone_HighFlight>High flight</EA_Drone_HighFlight><EA_Drone_HighFlightDesc>Raise this aerial drone above melee reach. Direct bullet attacks have a 30% evasion chance, but energy drains faster and ground work is suspended. The drone automatically lands under a roof, when damaged, or at low charge.</EA_Drone_HighFlightDesc>
+  <EA_Drone_HighFlightEnabled>{0} entered high-flight mode.</EA_Drone_HighFlightEnabled><EA_Drone_HighFlightDisabled>{0} returned to low altitude.</EA_Drone_HighFlightDisabled>
+  <EA_Drone_HighFlightNoLink>A powered linked control center is required.</EA_Drone_HighFlightNoLink><EA_Drone_HighFlightLowEnergy>Battery charge is too low for high flight.</EA_Drone_HighFlightLowEnergy><EA_Drone_HighFlightDamaged>The lift system is too damaged for high flight.</EA_Drone_HighFlightDamaged><EA_Drone_HighFlightRoofed>High flight is unavailable under a roof.</EA_Drone_HighFlightRoofed>
+  <EA_Drone_HighFlightStatusOn>Flight altitude: high</EA_Drone_HighFlightStatusOn><EA_Drone_HighFlightStatusOff>Flight altitude: low</EA_Drone_HighFlightStatusOff><EA_Drone_HighFlightEvaded>EVADED</EA_Drone_HighFlightEvaded>
+  <EA_Drone_HighFlightEvasion>High-flight bullet evasion: {0}</EA_Drone_HighFlightEvasion><EA_Drone_ProgramSkillBonus>Adaptive program skill bonus: +{0}</EA_Drone_ProgramSkillBonus>
+</LanguageData>

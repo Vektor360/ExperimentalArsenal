@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EA_Apparel_T66FeltVest.label>Опытный жилет T66-2</EA_Apparel_T66FeltVest.label>
+  <EA_Apparel_T66FeltVest.description>Американский облегчённый опытный жилет. Испытания выявили неудобство в жарком климате. В игре — лёгкая защита разведчика.</EA_Apparel_T66FeltVest.description>
+  <EA_Apparel_T65CeramicVest.label>Опытный комплект T65-2</EA_Apparel_T65CeramicVest.label>
+  <EA_Apparel_T65CeramicVest.description>Опытная керамическая защита 1960-х, созданная для экипажей. В игре приспособлена для пехоты. Более доступная тяжёлая броня, но с меньшим ресурсом.</EA_Apparel_T65CeramicVest.description>
+  <EA_Apparel_NatickAircrewVest.label>Опытный жилет Natick (1972)</EA_Apparel_NatickAircrewVest.label>
+  <EA_Apparel_NatickAircrewVest.description>Испытательный комбинированный жилет для экипажей 1972 года. В игре его уменьшенная масса и широкое покрытие полезны тяжёлой пехоте.</EA_Apparel_NatickAircrewVest.description>
+  <EA_Apparel_NatickLegProtection.label>Опытная защита ног Natick</EA_Apparel_NatickLegProtection.label>
+  <EA_Apparel_NatickLegProtection.description>Экспериментальная защита бёдер и ног экипажей 1960-х. Игровая адаптация для пехоты защищает ноги и совместима с жилетом.</EA_Apparel_NatickLegProtection.description>
+  <EA_Apparel_NatickPOneHelmet.label>Опытный шлем Natick P-1</EA_Apparel_NatickPOneHelmet.label>
+  <EA_Apparel_NatickPOneHelmet.description>Опытная стеклопластиковая версия шлема Natick 1970-х. Доступный вариант защиты головы без пластали.</EA_Apparel_NatickPOneHelmet.description>
+  <EA_Apparel_NatickPTwoHelmet.label>Опытный шлем Natick P-2</EA_Apparel_NatickPTwoHelmet.label>
+  <EA_Apparel_NatickPTwoHelmet.description>Опытная арамидная версия программы Natick 1970-х. Лёгкий шлем с увеличенной игровой прочностью.</EA_Apparel_NatickPTwoHelmet.description>
+  <EA_Apparel_BritishGRPVisorHelmet.label>Опытный шлем GRP с забралом</EA_Apparel_BritishGRPVisorHelmet.label>
+  <EA_Apparel_BritishGRPVisorHelmet.description>Великобритания, 1975 год. Испытательный стеклопластиковый шлем с забралом для стационарной службы. В игре прикрывает всю голову.</EA_Apparel_BritishGRPVisorHelmet.description>
+</LanguageData>

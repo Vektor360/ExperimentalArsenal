@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorkGiverDef><defName>EA_RepairDroneWorkGiver</defName><label>repair drone</label><giverClass>ExperimentalArsenal.WorkGiver_DroneRepair</giverClass><workType>Smithing</workType><priorityInType>180</priorityInType><verb>repair</verb><gerund>repairing</gerund><scanThings>true</scanThings><directOrderable>true</directOrderable></WorkGiverDef>
+</Defs>

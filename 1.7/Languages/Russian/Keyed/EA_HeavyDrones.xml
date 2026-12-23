@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Drone_NeedsLargeSlot>Этой программе требуется большой программный слот.</EA_Drone_NeedsLargeSlot>
+  <EA_Drone_LargeProgramSlot>Большой слот {0}: {1}</EA_Drone_LargeProgramSlot>
+  <EA_Drone_MammothIntegratedSystem>Встроенная система: «Караванный тягач» — вьючная платформа и дневная солнечная зарядка</EA_Drone_MammothIntegratedSystem>
+  <EA_Drone_TempestRelayActive>Встроенная система: «Высотный ретранслятор» — активна, радиус сети 80 клеток</EA_Drone_TempestRelayActive>
+  <EA_Drone_TempestRelayInactive>Встроенная система: «Высотный ретранслятор» — включится в высотном полёте</EA_Drone_TempestRelayInactive>
+  <EA_HeavyDockChooseProject>Начать проект большого дрона</EA_HeavyDockChooseProject>
+  <EA_HeavyDockChooseProjectDesc>Выбрать сверхтяжёлый корпус. Поселенцы и грузовые дроны доставят материалы, после чего начнётся автоматическая сборка.</EA_HeavyDockChooseProjectDesc>
+  <EA_HeavyDockCancelDesc>Отменить текущий проект и выгрузить все доставленные ресурсы.</EA_HeavyDockCancelDesc>
+  <EA_HeavyDockIdle>Проект сборки не выбран.</EA_HeavyDockIdle>
+  <EA_HeavyDockProject>Проект: {0}</EA_HeavyDockProject>
+  <EA_HeavyDockWaiting>Ожидаются материалы: {0}</EA_HeavyDockWaiting>
+  <EA_HeavyDockProgress>Автоматическая сборка: {0}. Осталось: {1}.</EA_HeavyDockProgress>
+  <EA_HeavyDockFinished>Сборка завершена: {0}.</EA_HeavyDockFinished>
+</LanguageData>

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="EA_AmmoBase" ParentName="ResourceBase" Abstract="True">
+    <stackLimit>500</stackLimit>
+    <techLevel>Industrial</techLevel>
+    <thingCategories><li>Manufactured</li></thingCategories>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <Flammability>0.8</Flammability>
+      <DeteriorationRate>1.5</DeteriorationRate>
+    </statBases>
+    <comps><li><compClass>ExperimentalArsenal.CompExperimentalAmmoOrders</compClass></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_AmmoBase">
+    <defName>EA_Ammo_765x20Automatic</defName>
+    <label>7.65×20 mm automatic cartridge</label>
+    <description>A standardized light automatic cartridge for early rapid-fire mechanisms. Used by the Villar Perosa and rifles fitted with the Pedersen device.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_AmmoPack_765x20</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.75</drawSize></graphicData>
+    <statBases><MarketValue>0.75</MarketValue><Mass>0.012</Mass></statBases>
+    <costList><Steel>7</Steel></costList>
+    <recipeMaker><researchPrerequisite>EA_ExperimentalAutomaticWeapons</researchPrerequisite><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>Cook</effectWorking><soundWorking>Recipe_Machining</soundWorking><workAmount>600</workAmount><targetCountAdjustment>100</targetCountAdjustment><workSkill>Crafting</workSkill><recipeUsers><li>TableMachining</li></recipeUsers><skillRequirements><Crafting>4</Crafting></skillRequirements><displayPriority>430</displayPriority></recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_AmmoBase">
+    <defName>EA_Ammo_65x50Rifle</defName>
+    <label>6.5×50 mm semi-rimmed rifle cartridge</label>
+    <description>A standardized semi-rimmed rifle cartridge for early automatic rifles and light support weapons. Used by the Fedorov, Huot and Burton systems.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_AmmoPack_65x50</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.78</drawSize></graphicData>
+    <statBases><MarketValue>1.05</MarketValue><Mass>0.022</Mass></statBases>
+    <costList><Steel>10</Steel></costList>
+    <recipeMaker><researchPrerequisite>EA_ExperimentalAutomaticWeapons</researchPrerequisite><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>Cook</effectWorking><soundWorking>Recipe_Machining</soundWorking><workAmount>750</workAmount><targetCountAdjustment>100</targetCountAdjustment><workSkill>Crafting</workSkill><recipeUsers><li>TableMachining</li></recipeUsers><skillRequirements><Crafting>5</Crafting></skillRequirements><displayPriority>431</displayPriority></recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_AmmoBase">
+    <defName>EA_Ammo_762x39Experimental</defName>
+    <label>7.62×39 mm experimental cartridge</label>
+    <description>An intermediate cartridge standardized for compact experimental automatic weapons. Used by the Ribeyrolles conversion and both Korobov prototypes.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_AmmoPack_762x39</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.78</drawSize></graphicData>
+    <statBases><MarketValue>0.95</MarketValue><Mass>0.018</Mass></statBases>
+    <costList><Steel>9</Steel></costList>
+    <recipeMaker><researchPrerequisite>EA_ExtremeConfigurations</researchPrerequisite><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>Cook</effectWorking><soundWorking>Recipe_Machining</soundWorking><workAmount>700</workAmount><targetCountAdjustment>100</targetCountAdjustment><workSkill>Crafting</workSkill><recipeUsers><li>TableMachining</li></recipeUsers><skillRequirements><Crafting>6</Crafting></skillRequirements><displayPriority>432</displayPriority></recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_AmmoBase">
+    <defName>EA_Ammo_12GaugeJackhammer</defName>
+    <label>12-gauge Jackhammer shell</label>
+    <description>A high-pressure buckshot shell prepared for the Pancor Jackhammer's detachable cylinder.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_AmmoPack_Jackhammer</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.82</drawSize></graphicData>
+    <stackLimit>200</stackLimit>
+    <statBases><MarketValue>2.1</MarketValue><Mass>0.055</Mass></statBases>
+    <costList><Steel>8</Steel><Chemfuel>2</Chemfuel></costList>
+    <recipeMaker><researchPrerequisite>EA_ExtremeConfigurations</researchPrerequisite><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>Cook</effectWorking><soundWorking>Recipe_Machining</soundWorking><workAmount>500</workAmount><targetCountAdjustment>40</targetCountAdjustment><workSkill>Crafting</workSkill><recipeUsers><li>TableMachining</li></recipeUsers><skillRequirements><Crafting>6</Crafting></skillRequirements><displayPriority>433</displayPriority></recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_AmmoBase">
+    <defName>EA_Ammo_13mmGyrojet</defName>
+    <label>13 mm Gyrojet micro-rocket</label>
+    <description>A miniature spin-stabilized rocket whose motor continues accelerating it after launch.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_AmmoPack_Gyrojet</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.82</drawSize></graphicData>
+    <stackLimit>120</stackLimit>
+    <statBases><MarketValue>5.5</MarketValue><Mass>0.075</Mass></statBases>
+    <costList><Steel>5</Steel><Chemfuel>6</Chemfuel><ComponentIndustrial>1</ComponentIndustrial></costList>
+    <recipeMaker><researchPrerequisite>EA_UnconventionalAmmunition</researchPrerequisite><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>Cook</effectWorking><soundWorking>Recipe_Machining</soundWorking><workAmount>700</workAmount><targetCountAdjustment>20</targetCountAdjustment><workSkill>Crafting</workSkill><recipeUsers><li>TableMachining</li></recipeUsers><skillRequirements><Crafting>8</Crafting></skillRequirements><displayPriority>434</displayPriority></recipeMaker>
+  </ThingDef>
+
+  <ThingDef Name="EA_DardickAmmoBase" ParentName="EA_AmmoBase" Abstract="True">
+    <graphicData><texPath>Things/Item/Resource/EA_AmmoPack_Dardick</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.8</drawSize></graphicData>
+    <stackLimit>240</stackLimit>
+    <statBases><Mass>0.035</Mass></statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_DardickAmmoBase">
+    <defName>EA_Ammo_DardickStandard</defName><label>12.7 mm standard tround</label><description>A convex triangular cartridge with a conventional ball projectile for the Dardick open-chamber action.</description>
+    <graphicData><color>(180,145,82)</color></graphicData><statBases><MarketValue>1.8</MarketValue></statBases><costList><Steel>8</Steel></costList>
+    <recipeMaker><researchPrerequisite>EA_UnconventionalAmmunition</researchPrerequisite><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>Cook</effectWorking><soundWorking>Recipe_Machining</soundWorking><workAmount>600</workAmount><targetCountAdjustment>60</targetCountAdjustment><workSkill>Crafting</workSkill><recipeUsers><li>TableMachining</li></recipeUsers><skillRequirements><Crafting>7</Crafting></skillRequirements><displayPriority>435</displayPriority></recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_DardickAmmoBase">
+    <defName>EA_Ammo_DardickArmorPiercing</defName><label>12.7 mm armor-piercing tround</label><description>A triangular Dardick cartridge carrying a hardened penetrator.</description>
+    <graphicData><color>(110,125,135)</color></graphicData><statBases><MarketValue>3.2</MarketValue></statBases><costList><Steel>6</Steel><Plasteel>2</Plasteel></costList>
+    <recipeMaker><researchPrerequisite>EA_UnconventionalAmmunition</researchPrerequisite><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>Cook</effectWorking><soundWorking>Recipe_Machining</soundWorking><workAmount>750</workAmount><targetCountAdjustment>60</targetCountAdjustment><workSkill>Crafting</workSkill><recipeUsers><li>TableMachining</li></recipeUsers><skillRequirements><Crafting>8</Crafting></skillRequirements><displayPriority>436</displayPriority></recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_DardickAmmoBase">
+    <defName>EA_Ammo_DardickShot</defName><label>12.7 mm shot tround</label><description>A triangular cartridge filled with a compact load of close-range shot.</description>
+    <graphicData><color>(150,92,62)</color></graphicData><statBases><MarketValue>2.0</MarketValue></statBases><costList><Steel>7</Steel></costList>
+    <recipeMaker><researchPrerequisite>EA_UnconventionalAmmunition</researchPrerequisite><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>Cook</effectWorking><soundWorking>Recipe_Machining</soundWorking><workAmount>650</workAmount><targetCountAdjustment>60</targetCountAdjustment><workSkill>Crafting</workSkill><recipeUsers><li>TableMachining</li></recipeUsers><skillRequirements><Crafting>7</Crafting></skillRequirements><displayPriority>437</displayPriority></recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_DardickAmmoBase">
+    <defName>EA_Ammo_DardickIncendiary</defName><label>12.7 mm incendiary tround</label><description>A triangular cartridge containing an incendiary composition around a light projectile.</description>
+    <graphicData><color>(190,75,42)</color></graphicData><statBases><MarketValue>3.6</MarketValue></statBases><costList><Steel>5</Steel><Chemfuel>5</Chemfuel></costList>
+    <recipeMaker><researchPrerequisite>EA_UnconventionalAmmunition</researchPrerequisite><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>Cook</effectWorking><soundWorking>Recipe_Machining</soundWorking><workAmount>800</workAmount><targetCountAdjustment>60</targetCountAdjustment><workSkill>Crafting</workSkill><recipeUsers><li>TableMachining</li></recipeUsers><skillRequirements><Crafting>8</Crafting></skillRequirements><displayPriority>438</displayPriority></recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_AmmoBase">
+    <defName>EA_Ammo_556Flechette</defName>
+    <label>5.56 mm flechette cartridge</label>
+    <description>A telescoped polymer cartridge containing a fin-stabilized sub-caliber dart. Used by the Steyr ACR and the PFV-9 Morpheus.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_AmmoPack_Flechette</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.8</drawSize></graphicData>
+    <stackLimit>240</stackLimit>
+    <statBases><MarketValue>3.4</MarketValue><Mass>0.016</Mass></statBases>
+    <costList><Steel>5</Steel><Plasteel>2</Plasteel></costList>
+    <recipeMaker><researchPrerequisite>EA_UnconventionalAmmunition</researchPrerequisite><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>Cook</effectWorking><soundWorking>Recipe_Machining</soundWorking><workAmount>850</workAmount><targetCountAdjustment>60</targetCountAdjustment><workSkill>Crafting</workSkill><recipeUsers><li>TableMachining</li></recipeUsers><skillRequirements><Crafting>9</Crafting></skillRequirements><displayPriority>439</displayPriority></recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_AmmoBase">
+    <defName>EA_Ammo_12x45Adaptive</defName>
+    <label>12x45 mm adaptive cartridge</label>
+    <description>A heavy programmable cartridge containing a segmented projectile. Its electronic initiator can lock the core into a hardened penetrator or open the surrounding collar into a violent expanding projectile immediately before impact. Used by the APK-12 Chimera.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_AmmoPack_12x45Adaptive</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.82</drawSize></graphicData>
+    <stackLimit>200</stackLimit>
+    <statBases><MarketValue>5.2</MarketValue><Mass>0.04</Mass></statBases>
+    <costList><Steel>8</Steel><Plasteel>2</Plasteel><ComponentIndustrial>1</ComponentIndustrial></costList>
+    <recipeMaker><researchPrerequisite>EA_ActiveAmmunition</researchPrerequisite><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>Cook</effectWorking><soundWorking>Recipe_Machining</soundWorking><workAmount>950</workAmount><targetCountAdjustment>40</targetCountAdjustment><workSkill>Crafting</workSkill><recipeUsers><li>TableMachining</li></recipeUsers><skillRequirements><Crafting>10</Crafting></skillRequirements><displayPriority>441</displayPriority></recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_AmmoBase">
+    <defName>EA_Ammo_545x39Impulse</defName>
+    <label>5.45x39 mm high-pressure cartridge</label>
+    <description>A precisely matched high-pressure intermediate cartridge for weapons whose moving assemblies control recoil impulse. Used by the AO-63, AN-94 and RPR-6 Pendulum.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_AmmoPack_545x39Impulse</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.8</drawSize></graphicData>
+    <stackLimit>400</stackLimit>
+    <statBases><MarketValue>1.25</MarketValue><Mass>0.012</Mass></statBases>
+    <costList><Steel>10</Steel><Plasteel>1</Plasteel></costList>
+    <recipeMaker><researchPrerequisite>EA_ImpulseControl</researchPrerequisite><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>Cook</effectWorking><soundWorking>Recipe_Machining</soundWorking><workAmount>850</workAmount><targetCountAdjustment>100</targetCountAdjustment><workSkill>Crafting</workSkill><recipeUsers><li>TableMachining</li></recipeUsers><skillRequirements><Crafting>8</Crafting></skillRequirements><displayPriority>442</displayPriority></recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="EA_AmmoBase">
+    <defName>EA_Ammo_762x54RMachineGun</defName>
+    <label>7.62×54R belted cartridge</label>
+    <description>A long rimmed machine-gun cartridge supplied in reusable belts and steel ammunition cans. Used by the Slostin and Nordenfelt emplacements.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_AmmoPack_762x54R</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.82</drawSize></graphicData>
+    <stackLimit>300</stackLimit>
+    <statBases><MarketValue>1.15</MarketValue><Mass>0.024</Mass></statBases>
+    <costList><Steel>11</Steel></costList>
+    <recipeMaker><researchPrerequisite>EA_ExperimentalDefensiveEmplacements</researchPrerequisite><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>Cook</effectWorking><soundWorking>Recipe_Machining</soundWorking><workAmount>850</workAmount><targetCountAdjustment>100</targetCountAdjustment><workSkill>Crafting</workSkill><recipeUsers><li>TableMachining</li></recipeUsers><skillRequirements><Crafting>6</Crafting></skillRequirements><displayPriority>440</displayPriority></recipeMaker>
+  </ThingDef>
+</Defs>

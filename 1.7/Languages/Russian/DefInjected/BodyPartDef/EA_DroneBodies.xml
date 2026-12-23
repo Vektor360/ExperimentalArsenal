@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_DroneHull.label>бронированный корпус</EA_DroneHull.label><EA_DroneProcessor.label>управляющий процессор</EA_DroneProcessor.label><EA_DronePowerCore.label>силовой блок</EA_DronePowerCore.label><EA_DroneCooling.label>контур охлаждения</EA_DroneCooling.label><EA_DroneSensor.label>сенсорный блок</EA_DroneSensor.label>
+  <EA_DroneLeftTrack.label>левая гусеничная секция</EA_DroneLeftTrack.label><EA_DroneRightTrack.label>правая гусеничная секция</EA_DroneRightTrack.label><EA_DroneLeftRotor.label>левый подъёмный блок</EA_DroneLeftRotor.label><EA_DroneRightRotor.label>правый подъёмный блок</EA_DroneRightRotor.label>
+  <EA_DroneManipulator.label>инструментальный манипулятор</EA_DroneManipulator.label><EA_DroneProgramBay.label>отсек программных модулей</EA_DroneProgramBay.label><EA_DroneWeaponMount.label>оружейное крепление</EA_DroneWeaponMount.label><EA_DroneStabilizer.label>полётный стабилизатор</EA_DroneStabilizer.label>
+</LanguageData>

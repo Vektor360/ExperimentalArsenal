@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Bastion_HelmetDischarge>HELMET ARRAY</EA_Bastion_HelmetDischarge>
+  <EA_Bastion_PlateDischarge>REACTIVE PLATE</EA_Bastion_PlateDischarge>
+  <EA_Bastion_HelmetMode>head reactive arrays</EA_Bastion_HelmetMode>
+  <EA_Bastion_BodyMode>body reactive plates</EA_Bastion_BodyMode>
+  <EA_WeaponPanel_BastionArmor>RDS-4 Bastion armor system</EA_WeaponPanel_BastionArmor>
+  <EA_WeaponPanel_FeatureBastion>replaceable reactive protection</EA_WeaponPanel_FeatureBastion>
+  <EA_WeaponPanel_FeatureBastionDesc>Explosive and exceptionally powerful ranged impacts trigger a replaceable counter-charge. Body plates reduce damage by 70%; helmet arrays reduce head impacts by 80% but briefly stun the wearer. The body discharge can burn adjacent pawns.</EA_WeaponPanel_FeatureBastionDesc>
+  <EA_WeaponPanel_ReactivePlates>Reactive arrays</EA_WeaponPanel_ReactivePlates>
+  <EA_WeaponPanel_DamageReduction>Activation reduction</EA_WeaponPanel_DamageReduction>
+</LanguageData>

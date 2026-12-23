@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_MECAccessTerminal</defName>
+    <label>MEC access interface</label>
+    <description>A serialized, tamper-resistant Coalition communications terminal. It authenticates the colony as a contractor, displays MEC reputation and rank privileges, and will later provide access to Coalition contracts and restricted services. The interface cannot be manufactured by ordinary means.</description>
+    <thingClass>ExperimentalArsenal.Building_MECAccessTerminal</thingClass>
+    <graphicData><texPath>Things/Building/VIK/EA_MECAccessTerminal</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2.15,2.15)</drawSize></graphicData>
+    <uiIconPath>Things/Building/VIK/EA_MECAccessTerminal</uiIconPath>
+    <size>(2,2)</size><rotatable>false</rotatable><passability>PassThroughOnly</passability><fillPercent>0.7</fillPercent><altitudeLayer>Building</altitudeLayer><terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded><tickerType>Normal</tickerType><stealable>false</stealable><hasInteractionCell>true</hasInteractionCell><interactionCellOffset>(0,0,-2)</interactionCellOffset>
+    <statBases><MaxHitPoints>520</MaxHitPoints><Flammability>0.04</Flammability><Beauty>3</Beauty><Mass>180</Mass></statBases>
+    <comps Inherit="False">
+      <li Class="CompProperties_Power"><compClass>CompPowerTrader</compClass><basePowerConsumption>180</basePowerConsumption><shortCircuitInRain>true</shortCircuitInRain></li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <designationCategory IsNull="True"/>
+  </ThingDef>
+</Defs>

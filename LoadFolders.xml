@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+  <v1.7>
+    <li>/</li>
+    <li>1.7</li>
+    <li IfModActive="CETeam.CombatExtended">Compat/CombatExtended</li>
+  </v1.7>
+</loadFolders>
+

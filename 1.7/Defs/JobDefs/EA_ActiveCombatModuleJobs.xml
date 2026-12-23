@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>EA_ApproachFeldsherPatient</defName>
+    <driverClass>ExperimentalArsenal.JobDriver_ApproachFeldsherPatient</driverClass>
+    <reportString>approaching TargetA for emergency aid.</reportString>
+    <checkOverrideOnDamage>Never</checkOverrideOnDamage>
+  </JobDef>
+</Defs>

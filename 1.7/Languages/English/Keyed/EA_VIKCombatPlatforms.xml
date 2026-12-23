@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_VIKCombatModeCommand>Autonomous combat: {0}</EA_VIKCombatModeCommand>
+  <EA_VIKCombatModeCommandDesc>Cycle the protected core between disabled, standard pursuit and the platform's proprietary MEC doctrine. Enabled modes automatically react when hostiles appear.</EA_VIKCombatModeCommandDesc>
+  <EA_VIKCombatModeChanged>{0}: autonomous combat set to {1}.</EA_VIKCombatModeChanged>
+  <EA_VIKCombatMode_Disabled>disabled</EA_VIKCombatMode_Disabled>
+  <EA_VIKCombatMode_Standard>standard battle</EA_VIKCombatMode_Standard>
+  <EA_VIKCombatMode_Doctrine>MEC doctrine</EA_VIKCombatMode_Doctrine>
+  <EA_VIKCombatModeInspect>Autonomous combat: {0}</EA_VIKCombatModeInspect>
+  <EA_VIKCombatDoctrineInspect>Embedded doctrine: {0}</EA_VIKCombatDoctrineInspect>
+  <EA_VIKCombatAreaInspect>Combat line: {0}</EA_VIKCombatAreaInspect>
+  <EA_VIKCombatAreaHome>home area</EA_VIKCombatAreaHome>
+  <EA_VIKCombatAreaCommand>Select combat line</EA_VIKCombatAreaCommand>
+  <EA_VIKCombatAreaCommandDesc>Select an allowed area that this platform will use as its defensive combat line. An empty or unselected area falls back to the home area.</EA_VIKCombatAreaCommandDesc>
+  <EA_VIKCreateCombatArea>Create MEC combat line</EA_VIKCreateCombatArea>
+  <EA_VIKCreateCombatAreaDesc>Create and assign a new empty allowed area named MEC combat line. Paint it through the standard area manager.</EA_VIKCreateCombatAreaDesc>
+  <EA_VIKCombatAreaDefaultName>MEC combat line</EA_VIKCombatAreaDefaultName>
+  <EA_VIKCombatAreaCreated>A new MEC combat line was created and assigned. Paint its cells through the area manager.</EA_VIKCombatAreaCreated>
+  <EA_VIKCombatAreaLimit>No additional allowed area can be created.</EA_VIKCombatAreaLimit>
+  <EA_VIKDoctrine_Bastion>Bastion protection protocol</EA_VIKDoctrine_Bastion>
+  <EA_VIKDoctrine_Lynx>Lynx threat-hunter protocol</EA_VIKDoctrine_Lynx>
+  <EA_VIKDoctrine_Peregrine>Peregrine flanking protocol</EA_VIKDoctrine_Peregrine>
+  <EA_VIKDoctrine_Corrector>Corrector fire-control protocol</EA_VIKDoctrine_Corrector>
+  <EA_VIKCombatResearchUnlockedTitle>MEC combat platforms decoded</EA_VIKCombatResearchUnlockedTitle>
+  <EA_VIKCombatResearchUnlockedText>The captured archive has yielded complete specifications for Bastion, Lynx, Peregrine and Corrector platforms. Their chassis can now be assembled, provided protected MEC cores are available.</EA_VIKCombatResearchUnlockedText>
+</LanguageData>

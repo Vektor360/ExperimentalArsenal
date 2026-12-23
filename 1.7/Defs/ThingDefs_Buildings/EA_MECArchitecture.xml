@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="Wall">
+    <defName>EA_MECCompositeWall</defName>
+    <label>MEC composite wall</label>
+    <description>A rational military wall built from a steel frame, replaceable armor panels and narrow plasteel load-bearing ribs. It provides strong protection without wasting plasteel on the entire structure.</description>
+    <graphicData>
+      <texPath>Things/Building/VIK/EA_MECCompositeWall_Atlas</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>CutoutComplex</shaderType><linkType>CornerFiller</linkType><linkFlags><li>Wall</li><li>Rock</li></linkFlags>
+    </graphicData>
+    <uiIconPath>Things/Building/VIK/EA_MECCompositeWall</uiIconPath>
+    <stuffCategories Inherit="False"/><costStuffCount>0</costStuffCount><useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <costList><Steel>12</Steel><Plasteel>3</Plasteel></costList>
+    <statBases><MaxHitPoints>560</MaxHitPoints><WorkToBuild>190</WorkToBuild><Flammability>0</Flammability><Beauty>1</Beauty><ArmorRating_Sharp>0.55</ArmorRating_Sharp><ArmorRating_Blunt>0.35</ArmorRating_Blunt><ArmorRating_Heat>0.65</ArmorRating_Heat></statBases>
+    <constructionSkillPrerequisite>7</constructionSkillPrerequisite><designationCategory Inherit="False" IsNull="True"/>
+  </ThingDef>
+
+  <ThingDef ParentName="Wall">
+    <defName>EA_MECPerimeterWall</defName>
+    <label>MEC reinforced perimeter wall</label>
+    <description>A heavy perimeter segment with angled steel armor, a deep foundation and plasteel tension ribs. It protects critical MEC installations while remaining cheaper than a solid plasteel wall.</description>
+    <graphicData>
+      <texPath>Things/Building/VIK/EA_MECPerimeterWall_Atlas</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>CutoutComplex</shaderType><linkType>CornerFiller</linkType><linkFlags><li>Wall</li><li>Rock</li></linkFlags>
+    </graphicData>
+    <uiIconPath>Things/Building/VIK/EA_MECPerimeterWall</uiIconPath>
+    <stuffCategories Inherit="False"/><costStuffCount>0</costStuffCount><useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <costList><Steel>16</Steel><Plasteel>5</Plasteel></costList>
+    <statBases><MaxHitPoints>780</MaxHitPoints><WorkToBuild>320</WorkToBuild><Flammability>0</Flammability><Beauty>-1</Beauty><ArmorRating_Sharp>0.82</ArmorRating_Sharp><ArmorRating_Blunt>0.55</ArmorRating_Blunt><ArmorRating_Heat>0.82</ArmorRating_Heat></statBases>
+    <constructionSkillPrerequisite>9</constructionSkillPrerequisite><designationCategory Inherit="False" IsNull="True"/>
+  </ThingDef>
+
+  <ThingDef ParentName="Wall">
+    <defName>EA_MECTechnicalWall</defName>
+    <label>MEC technical partition</label>
+    <description>A serviceable internal partition with a steel shell, a light plasteel frame and protected cable channels. It is intended for laboratories, workshops and habitation modules.</description>
+    <graphicData>
+      <texPath>Things/Building/VIK/EA_MECTechnicalWall_Atlas</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>CutoutComplex</shaderType><linkType>CornerFiller</linkType><linkFlags><li>Wall</li><li>Rock</li></linkFlags>
+    </graphicData>
+    <uiIconPath>Things/Building/VIK/EA_MECTechnicalWall</uiIconPath>
+    <stuffCategories Inherit="False"/><costStuffCount>0</costStuffCount><useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <costList><Steel>8</Steel><Plasteel>1</Plasteel></costList>
+    <statBases><MaxHitPoints>380</MaxHitPoints><WorkToBuild>125</WorkToBuild><Flammability>0</Flammability><Beauty>2</Beauty></statBases>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite><designationCategory Inherit="False" IsNull="True"/>
+  </ThingDef>
+
+  <ThingDef ParentName="DoorBase">
+    <defName>EA_MECSealedDoor</defName>
+    <thingClass>ExperimentalArsenal.Building_MECSlidingDoor</thingClass>
+    <label>MEC sealed door</label>
+    <description>A powered double sliding door with a steel pressure frame and plasteel locking rails. It opens manually during a power failure, though much more slowly.</description>
+    <graphicData><texPath>Things/Building/VIK/EA_MECSealedDoor</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(1,1)</drawSize><damageData><enabled>false</enabled></damageData></graphicData>
+    <uiIconPath>Things/Building/VIK/EA_MECSealedDoor_Closed</uiIconPath>
+    <modExtensions><li Class="ExperimentalArsenal.MECSlidingDoorExtension"><closedDrawSize>(2.05,1.36)</closedDrawSize></li></modExtensions>
+    <stuffCategories Inherit="False"/><costStuffCount>0</costStuffCount><useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <costList><Steel>25</Steel><Plasteel>3</Plasteel></costList>
+    <statBases><MaxHitPoints>340</MaxHitPoints><WorkToBuild>650</WorkToBuild><Flammability>0</Flammability><DoorOpenSpeed>1.15</DoorOpenSpeed></statBases>
+    <comps Inherit="False"><li Class="CompProperties_Forbiddable"><allowNonPlayer>true</allowNonPlayer></li><li Class="CompProperties_Power"><compClass>CompPowerTrader</compClass><basePowerConsumption>45</basePowerConsumption></li></comps>
+    <constructionSkillPrerequisite>7</constructionSkillPrerequisite><designationCategory Inherit="False" IsNull="True"/>
+    <building><isStuffableAirtight>true</isStuffableAirtight></building>
+  </ThingDef>
+
+  <ThingDef ParentName="DoorBase">
+    <defName>EA_MECArmoredBulkhead</defName>
+    <thingClass>ExperimentalArsenal.Building_MECSlidingDoor</thingClass>
+    <label>MEC armored bulkhead</label>
+    <description>A massive powered security shutter with redundant locks and a plasteel-reinforced frame. Its emergency gearing permits slow manual operation if the station grid fails.</description>
+    <graphicData><texPath>Things/Building/VIK/EA_MECArmoredBulkhead</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(1,1)</drawSize><damageData><enabled>false</enabled></damageData></graphicData>
+    <uiIconPath>Things/Building/VIK/EA_MECArmoredBulkhead_Closed</uiIconPath>
+    <modExtensions><li Class="ExperimentalArsenal.MECSlidingDoorExtension"><closedDrawSize>(1.24,1.18)</closedDrawSize></li></modExtensions>
+    <stuffCategories Inherit="False"/><costStuffCount>0</costStuffCount><useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <costList><Steel>45</Steel><Plasteel>8</Plasteel><ComponentIndustrial>1</ComponentIndustrial></costList>
+    <statBases><MaxHitPoints>720</MaxHitPoints><WorkToBuild>1100</WorkToBuild><Flammability>0</Flammability><DoorOpenSpeed>0.72</DoorOpenSpeed><ArmorRating_Sharp>0.78</ArmorRating_Sharp><ArmorRating_Blunt>0.52</ArmorRating_Blunt><ArmorRating_Heat>0.78</ArmorRating_Heat></statBases>
+    <comps Inherit="False"><li Class="CompProperties_Forbiddable"><allowNonPlayer>true</allowNonPlayer></li><li Class="CompProperties_Power"><compClass>CompPowerTrader</compClass><basePowerConsumption>100</basePowerConsumption></li></comps>
+    <constructionSkillPrerequisite>9</constructionSkillPrerequisite><designationCategory Inherit="False" IsNull="True"/>
+    <building><isStuffableAirtight>true</isStuffableAirtight></building>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_MECCompositeColumn</defName>
+    <label>MEC composite support column</label>
+    <description>A compact roof support built around a steel core and crossed plasteel braces. Its low profile preserves movement and sight lines inside crowded military modules.</description>
+    <graphicData><texPath>Things/Building/VIK/EA_MECCompositeColumn</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.88,0.88)</drawSize></graphicData>
+    <uiIconPath>Things/Building/VIK/EA_MECCompositeColumn</uiIconPath>
+    <altitudeLayer>Building</altitudeLayer><passability>PassThroughOnly</passability><fillPercent>0.25</fillPercent><pathCost>0</pathCost><holdsRoof>true</holdsRoof><rotatable>false</rotatable><terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded><specialDisplayRadius>6.9</specialDisplayRadius>
+    <statBases><MaxHitPoints>520</MaxHitPoints><WorkToBuild>260</WorkToBuild><Mass>45</Mass><Flammability>0</Flammability><Beauty>3</Beauty></statBases>
+    <costList><Steel>10</Steel><Plasteel>4</Plasteel></costList><constructionSkillPrerequisite>7</constructionSkillPrerequisite><designationCategory IsNull="True"/>
+    <building><isInert>true</isInert><ai_chillDestination>false</ai_chillDestination></building>
+  </ThingDef>
+</Defs>

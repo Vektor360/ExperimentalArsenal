@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Bastion_HelmetDischarge>ЗАЩИТА ШЛЕМА</EA_Bastion_HelmetDischarge>
+  <EA_Bastion_PlateDischarge>ДИНАМИЧЕСКАЯ ПЛИТА</EA_Bastion_PlateDischarge>
+  <EA_Bastion_HelmetMode>реактивная защита головы</EA_Bastion_HelmetMode>
+  <EA_Bastion_BodyMode>реактивная защита корпуса</EA_Bastion_BodyMode>
+  <EA_WeaponPanel_BastionArmor>Бронесистема РДЗ-4 «Бастион»</EA_WeaponPanel_BastionArmor>
+  <EA_WeaponPanel_FeatureBastion>сменная динамическая защита</EA_WeaponPanel_FeatureBastion>
+  <EA_WeaponPanel_FeatureBastionDesc>Взрывные и особенно мощные дальнобойные попадания подрывают сменный контрзаряд. Плиты корпуса уменьшают урон на 70%; защита шлема снижает урон по голове на 80%, но ненадолго оглушает владельца. Срабатывание корпуса может обжечь стоящих вплотную пешек.</EA_WeaponPanel_FeatureBastionDesc>
+  <EA_WeaponPanel_ReactivePlates>Реактивные блоки</EA_WeaponPanel_ReactivePlates>
+  <EA_WeaponPanel_DamageReduction>Снижение при срабатывании</EA_WeaponPanel_DamageReduction>
+</LanguageData>

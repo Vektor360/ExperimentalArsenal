@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Vector39_AmmoStatus>Magazine: {0} / {1}</EA_Vector39_AmmoStatus>
+  <EA_Vector39_Reload>Reload Vector</EA_Vector39_Reload>
+  <EA_Vector39_ReloadDesc>Load up to {0} guided cartridges. Reload time: {1}.</EA_Vector39_ReloadDesc>
+  <EA_Vector39_MagazineFull>The magazine is already full.</EA_Vector39_MagazineFull>
+  <EA_Vector39_NoAmmo>No {0} are available.</EA_Vector39_NoAmmo>
+  <EA_Vector39_LockLost>Vector target lock lost.</EA_Vector39_LockLost>
+  <EA_Vector39_RoundsShort>rounds</EA_Vector39_RoundsShort>
+  <EA_Vector39_MagazineGizmo>Vector magazine</EA_Vector39_MagazineGizmo>
+  <EA_Vector39_TakeAmmo>Take Vector cartridges...</EA_Vector39_TakeAmmo>
+  <EA_Vector39_TakeAmmoCount>Take {0} Vector cartridges</EA_Vector39_TakeAmmoCount>
+  <EA_Vector39_NoCarryCapacity>not enough carrying capacity</EA_Vector39_NoCarryCapacity>
+  <EA_Vector39_ReserveStatus>Reserve: {0} / {1}</EA_Vector39_ReserveStatus>
+  <EA_Vector39_ReloadingReport>Reloading {0}.</EA_Vector39_ReloadingReport>
+</LanguageData>

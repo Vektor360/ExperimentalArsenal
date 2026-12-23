@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_PerimeterFragmentSuppression.label>осколочное подавление</EA_PerimeterFragmentSuppression.label>
+  <EA_PerimeterFragmentSuppression.description>Близкие разрывы программируемых осколочных гранат заставляют бойца пригнуться и мешают вести точный огонь.</EA_PerimeterFragmentSuppression.description>
+  <EA_PerimeterSensorDisruption.label>осколочная помеха сенсорам</EA_PerimeterSensorDisruption.label>
+  <EA_PerimeterSensorDisruption.description>Осколки и продукты взрыва ненадолго нарушают работу прицельных сенсоров механоида.</EA_PerimeterSensorDisruption.description>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>EA_ManColossalArtilleryLoader</defName>
+    <driverClass>ExperimentalArsenal.JobDriver_ManColossalArtilleryLoader</driverClass>
+    <reportString>serving as loader for TargetA.</reportString>
+    <playerInterruptible>true</playerInterruptible>
+  </JobDef>
+</Defs>

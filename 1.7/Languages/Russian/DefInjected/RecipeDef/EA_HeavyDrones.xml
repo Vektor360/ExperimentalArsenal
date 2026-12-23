@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EA_DecodeHeavyDronePlatformsDisk.label>расшифровать диск тяжёлых платформ ВИК</EA_DecodeHeavyDronePlatformsDisk.label>
+  <EA_DecodeHeavyDronePlatformsDisk.description>Изучите диагностику робототехники. Расшифровка расходует диск и добавляет одну запись в общий архив ВИК. Для открытия технологий требуются исследования.</EA_DecodeHeavyDronePlatformsDisk.description>
+  <EA_DecodeHeavyDronePlatformsDisk.jobString>Расшифровывает архив тяжёлых беспилотных платформ.</EA_DecodeHeavyDronePlatformsDisk.jobString>
+</LanguageData>

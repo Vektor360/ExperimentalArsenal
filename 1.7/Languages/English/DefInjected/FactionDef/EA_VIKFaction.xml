@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_VIKFaction.label>Military Engineering Coalition</EA_VIKFaction.label>
+  <EA_VIKFaction.description>The Military Engineering Coalition, usually shortened to MEC, is a disciplined network of military engineers, contract officers and autonomous-machine divisions. Its expeditions are small, heavily protected and supported by proprietary drones. MEC values fulfilled contracts, controlled access to technology and reliable industrial partners above ideology.</EA_VIKFaction.description>
+  <EA_VIKFaction.pawnSingular>MEC contractor</EA_VIKFaction.pawnSingular><EA_VIKFaction.pawnsPlural>MEC contractors</EA_VIKFaction.pawnsPlural>
+  <EA_VIKFaction.leaderTitle>chief sector engineer</EA_VIKFaction.leaderTitle>
+</LanguageData>

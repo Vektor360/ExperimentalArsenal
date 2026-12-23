@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Gun_SteyrACR.label>Steyr ACR</EA_Gun_SteyrACR.label>
+  <EA_Gun_SteyrACR.description>Экспериментальная винтовка компоновки булл-пап, разработанная для стрельбы сверхскоростными оперёнными флешеттами. Её гипербыстрая очередь из трёх выстрелов исключительно точна на средней и дальней дистанции и способна пробивать развитую броню, но каждая узкая стрела слабо повреждает ткани и почти не останавливает цель.</EA_Gun_SteyrACR.description>
+  <EA_Projectile_SteyrFlechette.label>флешетта Steyr ACR</EA_Projectile_SteyrFlechette.label>
+</LanguageData>

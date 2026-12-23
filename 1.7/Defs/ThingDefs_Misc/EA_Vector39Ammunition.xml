@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_Ammo_VectorCartridge</defName>
+    <label>8×58 mm guided cartridge</label>
+    <description>An 8×58 mm rifle cartridge containing a compact actuator package and a course-correcting projectile for the KSV-39 Vector. One cartridge is consumed per shot.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_Vector39Ammo</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.78</drawSize>
+    </graphicData>
+    <stackLimit>200</stackLimit>
+    <techLevel>Industrial</techLevel>
+    <thingCategories><li>Manufactured</li></thingCategories>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>6.5</MarketValue>
+      <Mass>0.08</Mass>
+      <Flammability>0.7</Flammability>
+      <DeteriorationRate>1.5</DeteriorationRate>
+    </statBases>
+    <costList>
+      <Steel>6</Steel>
+      <Plasteel>1</Plasteel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+      <Chemfuel>4</Chemfuel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_ActiveAmmunition</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <workAmount>1800</workAmount>
+      <targetCountAdjustment>40</targetCountAdjustment>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers><li>TableMachining</li></recipeUsers>
+      <skillRequirements><Crafting>8</Crafting></skillRequirements>
+      <displayPriority>451</displayPriority>
+    </recipeMaker>
+    <comps>
+      <li><compClass>ExperimentalArsenal.CompVector39AmmoOrders</compClass></li>
+    </comps>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EA_DecodeVIKAdaptiveMatricesDisk.label>расшифровать диск адаптивных матриц ВИК</EA_DecodeVIKAdaptiveMatricesDisk.label>
+  <EA_DecodeVIKAdaptiveMatricesDisk.description>Изучите диагностику робототехники. Расшифровка расходует диск и добавляет одну запись в общий архив ВИК. Для открытия технологий требуются исследования.</EA_DecodeVIKAdaptiveMatricesDisk.description>
+  <EA_DecodeVIKAdaptiveMatricesDisk.jobString>Расшифровка адаптивных матриц ВИК.</EA_DecodeVIKAdaptiveMatricesDisk.jobString>
+</LanguageData>

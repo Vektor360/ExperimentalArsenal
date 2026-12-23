@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Drone_DiskResearchRequired>Это исследование нельзя выполнить обычным способом. Расшифруйте соответствующий диск ВИК на верстаке сборки или в центре программирования дронов.</EA_Drone_DiskResearchRequired>
+  <EA_Drone_DiskResearchCompleted>Исследование «{0}» разблокировано с зашифрованного диска.</EA_Drone_DiskResearchCompleted>
+  <EA_Drone_DiskResearchButton>Требуется зашифрованный диск ВИК</EA_Drone_DiskResearchButton>
+</LanguageData>

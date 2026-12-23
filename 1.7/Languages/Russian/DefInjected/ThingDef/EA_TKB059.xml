@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Gun_TKBTriple.label>ТКБ-059</EA_Gun_TKBTriple.label>
+  <EA_Gun_TKBTriple.description>Компактный экспериментальный трёхствольный автомат Коробова в компоновке bullpup. Он выпускает три пули почти одновременным концентрированным залпом и исключительно опасен вблизи, но небольшая дальность, плохая дальняя точность и долгое восстановление почти не оставляют права на промах.</EA_Gun_TKBTriple.description>
+  <EA_Bullet_TKBTriple.label>пуля ТКБ-059</EA_Bullet_TKBTriple.label>
+</LanguageData>

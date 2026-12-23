@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>EA_Gun_PFV9Morpheus</defName>
+    <label>PFV-9 "Morpheus"</label>
+    <description>A heavy programmable flechette rifle developed from the Steyr ACR principle. Its reinforced sabot, long stabilization shroud and electronic firing solution deliver three exceptionally fast darts through advanced armor. The resulting wounds are narrow, however, and the weapon has little ability to stop a determined charge.</description>
+    <graphicData>
+      <texPath>Things/Item/Equipment/WeaponRanged/EA_PFV9Morpheus</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponClasses><li>LongShots</li></weaponClasses>
+    <recipeMaker>
+      <researchPrerequisite>EA_ActiveAmmunition</researchPrerequisite>
+      <skillRequirements><Crafting>11</Crafting></skillRequirements>
+      <displayPriority>453</displayPriority>
+    </recipeMaker>
+    <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+    <statBases>
+      <WorkToMake>78000</WorkToMake>
+      <Mass>4.5</Mass>
+      <MarketValue>1350</MarketValue>
+      <AccuracyTouch>0.46</AccuracyTouch>
+      <AccuracyShort>0.78</AccuracyShort>
+      <AccuracyMedium>0.88</AccuracyMedium>
+      <AccuracyLong>0.76</AccuracyLong>
+      <RangedWeapon_Cooldown>1.7</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>55</Steel>
+      <Plasteel>25</Plasteel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>ExperimentalArsenal.Verb_MorpheusShoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>EA_Projectile_MorpheusFlechette</defaultProjectile>
+        <warmupTime>0.9</warmupTime>
+        <range>34.9</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
+        <soundCast>Shot_AssaultRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>7</muzzleFlashScale>
+      </li>
+    </verbs>
+    <weaponTags>
+      <li>IndustrialGunAdvanced</li>
+      <li>AssaultRifle</li>
+      <li>LongShots</li>
+    </weaponTags>
+    <tools>
+      <li><label>stock</label><capacities><li>Blunt</li></capacities><power>9</power><cooldownTime>2.1</cooldownTime></li>
+      <li><label>barrel shroud</label><capacities><li>Blunt</li><li>Poke</li></capacities><power>8</power><cooldownTime>2.1</cooldownTime></li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_MorpheusFlechette</defName>
+    <label>PFV-9 stabilized flechette</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.20</drawSize>
+      <color>(205,225,235)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <armorPenetrationBase>0.42</armorPenetrationBase>
+      <stoppingPower>0.18</stoppingPower>
+      <speed>145</speed>
+    </projectile>
+  </ThingDef>
+</Defs>

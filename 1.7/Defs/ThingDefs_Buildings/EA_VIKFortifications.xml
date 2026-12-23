@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_VIKSentryTurret</defName>
+    <label>MEC autonomous sentry</label>
+    <description>A hardened autonomous sentry reserved for Military Engineering Coalition stations. Its sealed local power unit keeps it operational if the station grid is severed.</description>
+    <thingClass>Building_TurretGun</thingClass><drawerType>MapMeshAndRealTime</drawerType><tickerType>Normal</tickerType>
+    <graphicData><texPath>Things/Building/Security/TurretMini_Base</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(3,3)</drawSize><shadowData><volume>(0.27,0.25,0.27)</volume></shadowData></graphicData>
+    <altitudeLayer>Building</altitudeLayer><rotatable>false</rotatable><stealable>false</stealable><passability>PassThroughOnly</passability><pathCost>50</pathCost><fillPercent>0.4</fillPercent>
+    <statBases><MaxHitPoints>260</MaxHitPoints><Flammability>0.15</Flammability><Mass>18</Mass><Beauty>-18</Beauty><ShootingAccuracyTurret>0.97</ShootingAccuracyTurret><ArmorRating_Sharp>0.55</ArmorRating_Sharp><ArmorRating_Blunt>0.35</ArmorRating_Blunt><ArmorRating_Heat>0.60</ArmorRating_Heat></statBases>
+    <comps>
+      <li Class="CompProperties_Explosive"><wickTicks>240</wickTicks><explosiveRadius>2.4</explosiveRadius><explosiveDamageType>Bomb</explosiveDamageType><chanceNeverExplodeFromDamage>0.75</chanceNeverExplodeFromDamage></li>
+      <li Class="CompProperties_Stunnable"><affectedDamageDefs><li>Stun</li><li>EMP</li></affectedDamageDefs></li>
+    </comps>
+    <stuffCategories><li>Metallic</li></stuffCategories>
+    <building><combatPower>95</combatPower><ai_combatDangerous>true</ai_combatDangerous><turretGunDef>Gun_MiniTurret</turretGunDef><turretBurstCooldownTime>3.6</turretBurstCooldownTime></building>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_VIKHeavySentry</defName><label>MEC heavy autonomous sentry</label>
+    <description>A twin-barrel autonomous sentry protecting the Coalition's rare engineering stations. Its sealed fire-control unit and local reserve capacitor allow it to fight through damage to the main grid.</description>
+    <thingClass>ExperimentalArsenal.Building_VIKHeavySentry</thingClass><drawerType>MapMeshAndRealTime</drawerType><tickerType>Normal</tickerType>
+    <graphicData><texPath>Things/Building/VIK/EA_VIKHeavySentry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(3.0,3.0)</drawSize></graphicData>
+    <size>(2,2)</size><altitudeLayer>Building</altitudeLayer><rotatable>false</rotatable><stealable>false</stealable><passability>PassThroughOnly</passability><pathCost>60</pathCost><fillPercent>0.55</fillPercent>
+    <statBases><MaxHitPoints>620</MaxHitPoints><Flammability>0.05</Flammability><Mass>180</Mass><Beauty>-12</Beauty><ShootingAccuracyTurret>0.985</ShootingAccuracyTurret><ArmorRating_Sharp>0.88</ArmorRating_Sharp><ArmorRating_Blunt>0.62</ArmorRating_Blunt><ArmorRating_Heat>0.75</ArmorRating_Heat></statBases>
+    <comps><li Class="CompProperties_Stunnable"><affectedDamageDefs><li>Stun</li><li>EMP</li></affectedDamageDefs></li></comps>
+    <building><combatPower>240</combatPower><ai_combatDangerous>true</ai_combatDangerous><turretGunDef>Gun_AssaultRifle</turretGunDef><turretBurstCooldownTime>2.8</turretBurstCooldownTime></building>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_VIKPowerCore</defName><label>MEC compact power core</label>
+    <description>A sealed Coalition turbine and capacitor block. Engineering stations use several redundant cores instead of exposing a single vulnerable generator field.</description>
+    <graphicData><texPath>Things/Building/VIK/EA_VIKPowerCore</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(3.2,3.2)</drawSize></graphicData>
+    <size>(3,3)</size><rotatable>false</rotatable><passability>Impassable</passability><fillPercent>0.9</fillPercent><altitudeLayer>Building</altitudeLayer><terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded><tickerType>Normal</tickerType>
+    <statBases><MaxHitPoints>850</MaxHitPoints><Flammability>0.05</Flammability><Beauty>-6</Beauty><Mass>600</Mass></statBases>
+    <comps><li Class="CompProperties_Power"><compClass>CompPowerPlant</compClass><basePowerConsumption>-6500</basePowerConsumption><transmitsPower>true</transmitsPower><soundAmbientProducingPower>GeothermalPlant_Ambience</soundAmbientProducingPower></li><li Class="CompProperties_Breakdownable"/></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_VIKChargingHub</defName><label>MEC drone service hub</label>
+    <description>A dual induction cradle which rapidly charges and diagnoses Coalition drones. The station version includes an emergency internal power bus.</description>
+    <thingClass>ExperimentalArsenal.Building_VIKChargingHub</thingClass><tickerType>Normal</tickerType>
+    <graphicData><texPath>Things/Building/VIK/EA_VIKChargingHub</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(3.25,2.25)</drawSize></graphicData>
+    <size>(3,2)</size><rotatable>true</rotatable><passability>PassThroughOnly</passability><fillPercent>0.25</fillPercent><altitudeLayer>Building</altitudeLayer><terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <statBases><MaxHitPoints>440</MaxHitPoints><Flammability>0.08</Flammability><Beauty>2</Beauty><Mass>210</Mass></statBases>
+    <comps><li Class="CompProperties_Power"><compClass>CompPowerTrader</compClass><basePowerConsumption>2200</basePowerConsumption><transmitsPower>true</transmitsPower></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BenchBase">
+    <defName>EA_VIKAssemblyBay</defName><label>MEC drone assembly bay</label>
+    <description>A military drone assembly and overhaul dock. Its paired manipulators assist engineers while the central cradle accepts both small and medium Coalition chassis.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData><texPath>Things/Building/VIK/EA_VIKAssemblyBay</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(5.25,3.4)</drawSize></graphicData>
+    <size>(5,3)</size><rotatable>true</rotatable><passability>PassThroughOnly</passability><fillPercent>0.45</fillPercent><altitudeLayer>Building</altitudeLayer><terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded><hasInteractionCell>true</hasInteractionCell><interactionCellOffset>(0,0,-2)</interactionCellOffset>
+    <statBases><MaxHitPoints>600</MaxHitPoints><Flammability>0.1</Flammability><Beauty>1</Beauty><Mass>380</Mass></statBases>
+    <comps><li Class="CompProperties_Power"><compClass>CompPowerTrader</compClass><basePowerConsumption>1600</basePowerConsumption><transmitsPower>true</transmitsPower></li><li Class="CompProperties_Breakdownable"/></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="StorageShelfBase">
+    <defName>EA_VIKSecureWarehouse</defName><label>MEC secure technology warehouse</label>
+    <description>An armored, climate-controlled Coalition store for drone chassis, program modules, components and strategic materials. Its compact automated racks hold far more than an ordinary shelf.</description>
+    <graphicData><texPath>Things/Building/VIK/EA_VIKSecureWarehouse</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(5.3,4.3)</drawSize></graphicData>
+    <size>(5,4)</size><rotatable>true</rotatable><passability>PassThroughOnly</passability><fillPercent>0.35</fillPercent><altitudeLayer>Building</altitudeLayer><terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <statBases><MaxHitPoints>900</MaxHitPoints><Flammability>0.03</Flammability><Beauty>2</Beauty><Mass>520</Mass></statBases>
+    <building><maxItemsInCell>5</maxItemsInCell><preventDeteriorationOnTop>true</preventDeteriorationOnTop><ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty><fixedStorageSettings><filter><categories><li>Manufactured</li><li>ResourcesRaw</li><li>Items</li></categories></filter></fixedStorageSettings><defaultStorageSettings><priority>Important</priority><filter><categories><li>Manufactured</li><li>ResourcesRaw</li><li>Items</li></categories></filter></defaultStorageSettings></building>
+  </ThingDef>
+</Defs>

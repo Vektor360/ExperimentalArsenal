@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_MultiConstructor</defName>
+    <label>multi-construction center</label>
+    <description>Queue production orders for Experimental Arsenal. Haulers deliver the ingredients. Assembly runs automatically with power. Requires the original research and any restricted components.</description>
+    <thingClass>ExperimentalArsenal.Building_MultiConstructor</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/Production/EA_MultiConstructor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(5.1,4.1)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Building/Production/EA_MultiConstructor</uiIconPath>
+    <size>(5,4)</size>
+    <rotatable>false</rotatable>
+    <passability>PassThroughOnly</passability>
+    <pathCost>70</pathCost>
+    <fillPercent>0.55</fillPercent>
+    <altitudeLayer>Building</altitudeLayer>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>EA_Drones</designationCategory>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-2)</interactionCellOffset>
+    <constructionSkillPrerequisite>14</constructionSkillPrerequisite>
+    <statBases>
+      <MaxHitPoints>720</MaxHitPoints>
+      <WorkToBuild>32000</WorkToBuild>
+      <Flammability>0.12</Flammability>
+      <Beauty>-5</Beauty>
+      <Mass>420</Mass>
+    </statBases>
+    <costList>
+      <Steel>650</Steel>
+      <Plasteel>220</Plasteel>
+      <ComponentIndustrial>35</ComponentIndustrial>
+      <ComponentSpacer>12</ComponentSpacer>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>250</basePowerConsumption>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+    </comps>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>EA_MultiFab</li>
+    </researchPrerequisites>
+  </ThingDef>
+</Defs>

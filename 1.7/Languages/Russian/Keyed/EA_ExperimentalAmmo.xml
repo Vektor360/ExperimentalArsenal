@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Ammo_MagazineStatus>Магазин: {0} / {1} ({2})</EA_Ammo_MagazineStatus>
+  <EA_Ammo_ReserveStatus>Запас: {0} / {1}</EA_Ammo_ReserveStatus>
+  <EA_Ammo_MagazineGizmo>Магазин оружия</EA_Ammo_MagazineGizmo>
+  <EA_Ammo_Reload>Перезарядить оружие</EA_Ammo_Reload>
+  <EA_Ammo_ReloadDesc>Перезарядить {0}. Время перезарядки: {1}.</EA_Ammo_ReloadDesc>
+  <EA_Ammo_MagazineFull>Магазин уже полон.</EA_Ammo_MagazineFull>
+  <EA_Ammo_NoAmmo>Нет доступных боеприпасов: {0}.</EA_Ammo_NoAmmo>
+  <EA_Ammo_ReloadingReport>перезаряжает {0}.</EA_Ammo_ReloadingReport>
+  <EA_Ammo_RoundsShort>патронов</EA_Ammo_RoundsShort>
+  <EA_Ammo_TakeAmmo>Взять боеприпасы: {0}...</EA_Ammo_TakeAmmo>
+  <EA_Ammo_TakeAmmoCount>Взять {1} × {0}</EA_Ammo_TakeAmmoCount>
+  <EA_Ammo_NoCarryCapacity>недостаточно грузоподъёмности</EA_Ammo_NoCarryCapacity>
+</LanguageData>

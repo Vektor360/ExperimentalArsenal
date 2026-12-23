@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <BodyPartDef Name="EA_DronePartBase" Abstract="True"><hitPoints>15</hitPoints><permanentInjuryChanceFactor>0</permanentInjuryChanceFactor><skinCovered>false</skinCovered><solid>true</solid><alive>false</alive><bleedRate>0</bleedRate><frostbiteVulnerability>0.01</frostbiteVulnerability></BodyPartDef>
+  <BodyPartDef ParentName="EA_DronePartBase"><defName>EA_DroneHull</defName><label>armored chassis</label><hitPoints>45</hitPoints></BodyPartDef>
+  <BodyPartDef ParentName="EA_DronePartBase"><defName>EA_DroneProcessor</defName><label>control processor</label><hitPoints>12</hitPoints><tags><li>ConsciousnessSource</li></tags></BodyPartDef>
+  <BodyPartDef ParentName="EA_DronePartBase"><defName>EA_DronePowerCore</defName><label>power unit</label><hitPoints>18</hitPoints><tags><li>BloodPumpingSource</li></tags></BodyPartDef>
+  <BodyPartDef ParentName="EA_DronePartBase"><defName>EA_DroneCooling</defName><label>cooling circuit</label><hitPoints>14</hitPoints><tags><li>BloodFiltrationSource</li></tags></BodyPartDef>
+  <BodyPartDef ParentName="EA_DronePartBase"><defName>EA_DroneSensor</defName><label>sensor cluster</label><hitPoints>10</hitPoints><tags><li>SightSource</li><li>HearingSource</li></tags></BodyPartDef>
+  <BodyPartDef ParentName="EA_DronePartBase"><defName>EA_DroneLeftTrack</defName><label>left track unit</label><hitPoints>27</hitPoints><tags><li>MovingLimbCore</li></tags></BodyPartDef>
+  <BodyPartDef ParentName="EA_DronePartBase"><defName>EA_DroneRightTrack</defName><label>right track unit</label><hitPoints>27</hitPoints><tags><li>MovingLimbCore</li></tags></BodyPartDef>
+  <BodyPartDef ParentName="EA_DronePartBase"><defName>EA_DroneLeftRotor</defName><label>left lift unit</label><hitPoints>16</hitPoints><tags><li>MovingLimbCore</li></tags></BodyPartDef>
+  <BodyPartDef ParentName="EA_DronePartBase"><defName>EA_DroneRightRotor</defName><label>right lift unit</label><hitPoints>16</hitPoints><tags><li>MovingLimbCore</li></tags></BodyPartDef>
+  <BodyPartDef ParentName="EA_DronePartBase"><defName>EA_DroneManipulator</defName><label>tool manipulator</label><hitPoints>14</hitPoints><tags><li>ManipulationLimbCore</li></tags></BodyPartDef>
+  <BodyPartDef ParentName="EA_DronePartBase"><defName>EA_DroneProgramBay</defName><label>program module bay</label><hitPoints>12</hitPoints></BodyPartDef>
+  <BodyPartDef ParentName="EA_DronePartBase"><defName>EA_DroneWeaponMount</defName><label>weapon mount</label><hitPoints>14</hitPoints></BodyPartDef>
+  <BodyPartDef ParentName="EA_DronePartBase"><defName>EA_DroneStabilizer</defName><label>flight stabilizer</label><hitPoints>12</hitPoints></BodyPartDef>
+  <BodyPartDef ParentName="EA_DronePartBase"><defName>EA_DroneWalkerLeg</defName><label>articulated walking leg</label><hitPoints>18</hitPoints><tags><li>MovingLimbCore</li></tags></BodyPartDef>
+
+  <BodyDef><defName>EA_GroundDroneBody</defName><label>tracked utility drone</label><corePart><def>EA_DroneHull</def><height>Middle</height><depth>Outside</depth><parts>
+    <li><def>EA_DroneProcessor</def><coverage>0.10</coverage><depth>Inside</depth></li><li><def>EA_DronePowerCore</def><coverage>0.12</coverage><depth>Inside</depth></li><li><def>EA_DroneCooling</def><coverage>0.10</coverage><depth>Inside</depth></li>
+    <li><def>EA_DroneSensor</def><coverage>0.10</coverage><height>Top</height></li><li><def>EA_DroneLeftTrack</def><coverage>0.16</coverage><height>Bottom</height></li><li><def>EA_DroneRightTrack</def><coverage>0.16</coverage><height>Bottom</height></li>
+    <li><def>EA_DroneManipulator</def><coverage>0.12</coverage></li><li><def>EA_DroneProgramBay</def><coverage>0.08</coverage><depth>Inside</depth></li><li><def>EA_DroneWeaponMount</def><coverage>0.04</coverage><height>Top</height></li>
+  </parts></corePart></BodyDef>
+  <BodyDef><defName>EA_AirDroneBody</defName><label>hovering utility drone</label><corePart><def>EA_DroneHull</def><height>Middle</height><depth>Outside</depth><parts>
+    <li><def>EA_DroneProcessor</def><coverage>0.10</coverage><depth>Inside</depth></li><li><def>EA_DronePowerCore</def><coverage>0.12</coverage><depth>Inside</depth></li><li><def>EA_DroneCooling</def><coverage>0.10</coverage><depth>Inside</depth></li>
+    <li><def>EA_DroneSensor</def><coverage>0.10</coverage><height>Top</height></li><li><def>EA_DroneLeftRotor</def><coverage>0.16</coverage></li><li><def>EA_DroneRightRotor</def><coverage>0.16</coverage></li>
+    <li><def>EA_DroneManipulator</def><coverage>0.10</coverage><height>Bottom</height></li><li><def>EA_DroneProgramBay</def><coverage>0.07</coverage><depth>Inside</depth></li><li><def>EA_DroneWeaponMount</def><coverage>0.02</coverage><height>Top</height></li><li><def>EA_DroneStabilizer</def><coverage>0.05</coverage></li>
+  </parts></corePart></BodyDef>
+  <BodyDef><defName>EA_WalkerDroneBody</defName><label>articulated utility drone</label><corePart><def>EA_DroneHull</def><height>Middle</height><depth>Outside</depth><parts>
+    <li><def>EA_DroneProcessor</def><coverage>0.10</coverage><depth>Inside</depth></li><li><def>EA_DronePowerCore</def><coverage>0.12</coverage><depth>Inside</depth></li><li><def>EA_DroneCooling</def><coverage>0.10</coverage><depth>Inside</depth></li>
+    <li><def>EA_DroneSensor</def><coverage>0.10</coverage><height>Top</height></li><li><def>EA_DroneWalkerLeg</def><coverage>0.09</coverage><height>Bottom</height></li><li><def>EA_DroneWalkerLeg</def><coverage>0.09</coverage><height>Bottom</height></li><li><def>EA_DroneWalkerLeg</def><coverage>0.09</coverage><height>Bottom</height></li><li><def>EA_DroneWalkerLeg</def><coverage>0.09</coverage><height>Bottom</height></li>
+    <li><def>EA_DroneManipulator</def><coverage>0.10</coverage></li><li><def>EA_DroneProgramBay</def><coverage>0.05</coverage><depth>Inside</depth></li><li><def>EA_DroneWeaponMount</def><coverage>0.03</coverage><height>Top</height></li>
+  </parts></corePart></BodyDef>
+</Defs>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_DroneChassis_Badger.label>MND-2 Badger armored drone chassis</EA_DroneChassis_Badger.label>
+  <EA_DroneChassis_Badger.description>A folded advanced tracked chassis with reinforced armor, heavy cargo clamps and three standardized program bays.</EA_DroneChassis_Badger.description>
+  <EA_DroneChassis_Weaver.label>MNSH-1 Weaver walking drone chassis</EA_DroneChassis_Weaver.label>
+  <EA_DroneChassis_Weaver.description>A folded articulated engineering chassis with three standardized program bays. Its adaptive coprocessor raises the effective skill of every installed skilled program.</EA_DroneChassis_Weaver.description>
+  <EA_DroneChassis_Falcon.label>MVD-2 Falcon aerial drone chassis</EA_DroneChassis_Falcon.label>
+  <EA_DroneChassis_Falcon.description>A folded high-performance aerial chassis with three program bays, vectored lift units and a dedicated high-altitude stabilization computer.</EA_DroneChassis_Falcon.description>
+  <EA_DroneChassis_Manta.label>MGD-1 Manta hover drone chassis</EA_DroneChassis_Manta.label>
+  <EA_DroneChassis_Manta.description>A folded heavy-lift hover chassis with three program bays and a broad low-altitude cushion. It carries exceptional loads but cannot enter high-flight mode.</EA_DroneChassis_Manta.description>
+  <EA_Drone_BadgerSmall.label>MND-2 Badger</EA_Drone_BadgerSmall.label>
+  <EA_Drone_BadgerSmall.description>An armored three-program tracked drone. Slow and power-hungry, but difficult to disable and able to carry heavy loads.</EA_Drone_BadgerSmall.description>
+  <EA_Drone_WeaverSmall.label>MNSH-1 Weaver</EA_Drone_WeaverSmall.label>
+  <EA_Drone_WeaverSmall.description>A light articulated three-program engineering drone. Every installed program that uses a pawn skill operates two skill levels above its normal rating.</EA_Drone_WeaverSmall.description>
+  <EA_Drone_FalconSmall.label>MVD-2 Falcon</EA_Drone_FalconSmall.label>
+  <EA_Drone_FalconSmall.description>A fast three-program aerial drone optimized for sustained high-altitude operation. It is elusive in flight but expensive and energy-hungry at low altitude.</EA_Drone_FalconSmall.description>
+  <EA_Drone_MantaSmall.label>MGD-1 Manta</EA_Drone_MantaSmall.label>
+  <EA_Drone_MantaSmall.description>A broad three-program heavy-lift hover drone. Its low-altitude cushion supports exceptional cargo, but cannot climb beyond melee reach.</EA_Drone_MantaSmall.description>
+</LanguageData>

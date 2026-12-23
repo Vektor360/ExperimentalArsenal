@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_DroneProgramModule_VIKIndustrialCoordinator.label>MEC industrial coordinator module</EA_DroneProgramModule_VIKIndustrialCoordinator.label>
+  <EA_DroneProgramModule_VIKIndustrialCoordinator.description>A serialized tamper-proof MEC industrial matrix. It cannot be manufactured or traded through ordinary markets.</EA_DroneProgramModule_VIKIndustrialCoordinator.description>
+  <EA_DroneProgramModule_VIKHeavyLogistics.label>MEC heavy logistics module</EA_DroneProgramModule_VIKHeavyLogistics.label>
+  <EA_DroneProgramModule_VIKHeavyLogistics.description>A serialized tamper-proof MEC logistics matrix. It cannot be manufactured or traded through ordinary markets.</EA_DroneProgramModule_VIKHeavyLogistics.description>
+  <EA_DroneProgramModule_VIKCerberus.label>MEC Cerberus module</EA_DroneProgramModule_VIKCerberus.label>
+  <EA_DroneProgramModule_VIKCerberus.description>A serialized tamper-proof MEC combat matrix. It cannot be manufactured or traded through ordinary markets.</EA_DroneProgramModule_VIKCerberus.description>
+  <EA_DroneProgramModule_VIKUmbrellaDefense.label>MEC Umbrella-defense module</EA_DroneProgramModule_VIKUmbrellaDefense.label>
+  <EA_DroneProgramModule_VIKUmbrellaDefense.description>A serialized tamper-proof MEC active-defense matrix. It cannot be manufactured or traded through ordinary markets.</EA_DroneProgramModule_VIKUmbrellaDefense.description>
+  <EA_DroneProgramModule_VIKFieldDispatcher.label>MEC field-dispatcher module</EA_DroneProgramModule_VIKFieldDispatcher.label>
+  <EA_DroneProgramModule_VIKFieldDispatcher.description>A serialized tamper-proof MEC command matrix. It cannot be manufactured or traded through ordinary markets.</EA_DroneProgramModule_VIKFieldDispatcher.description>
+  <EA_DroneProgramModule_VIKEmergencyMedical.label>MEC emergency medical module</EA_DroneProgramModule_VIKEmergencyMedical.label>
+  <EA_DroneProgramModule_VIKEmergencyMedical.description>A serialized tamper-proof MEC medical matrix. It cannot be manufactured or traded through ordinary markets.</EA_DroneProgramModule_VIKEmergencyMedical.description>
+  <EA_Projectile_DroneVIKCerberus.label>MEC drone bullet</EA_Projectile_DroneVIKCerberus.label>
+  <EA_Weapon_DroneVIKCerberusGun.label>integrated MEC Cerberus weapon</EA_Weapon_DroneVIKCerberusGun.label>
+</LanguageData>

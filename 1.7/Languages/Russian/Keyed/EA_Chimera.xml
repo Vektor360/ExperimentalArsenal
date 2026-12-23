@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Chimera_ModeCommand>Боевая часть: {0}</EA_Chimera_ModeCommand>
+  <EA_Chimera_ModeDescription>Текущая конфигурация снаряда: {0}. Нажмите, чтобы переключиться на режим «{1}». Автоматический анализ увеличивает прицеливание на 0,25 секунды и может ошибиться при стрельбе через дым.</EA_Chimera_ModeDescription>
+  <EA_Chimera_CurrentMode>Адаптивная боевая часть: {0}</EA_Chimera_CurrentMode>
+  <EA_Chimera_ModeAutomatic>автоматический анализ</EA_Chimera_ModeAutomatic>
+  <EA_Chimera_ModeExpanding>экспансивная</EA_Chimera_ModeExpanding>
+  <EA_Chimera_ModePenetrator>бронебойный сердечник</EA_Chimera_ModePenetrator>
+</LanguageData>

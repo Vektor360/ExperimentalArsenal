@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_MECEmergencyConcentrate.label>MEC emergency nutrient concentrate</EA_MECEmergencyConcentrate.label>
+  <EA_MECEmergencyConcentrate.description>A dense, shelf-stable block of protein, carbohydrates and micronutrients issued by the Military Engineering Coalition during food emergencies. Efficient and nearly indestructible, but profoundly joyless to eat.</EA_MECEmergencyConcentrate.description>
+  <EA_MECFieldRation.label>MEC field ration</EA_MECFieldRation.label>
+  <EA_MECFieldRation.description>A compact, durable field meal issued to Coalition personnel. It is nutritionally complete, does not rot and is considerably more tolerable than emergency concentrate.</EA_MECFieldRation.description>
+  <EA_MECRecoveryRation.label>MEC recovery ration</EA_MECRecoveryRation.label>
+  <EA_MECRecoveryRation.description>A specialized medical ration containing easily absorbed nutrients, electrolytes and controlled stimulants. It supports recovery after blood loss and major trauma without replacing proper treatment.</EA_MECRecoveryRation.description>
+  <EA_MECDressingPack.label>MEC dressing pack</EA_MECDressingPack.label>
+  <EA_MECDressingPack.description>A sealed packet of sterile dressings, coagulants and simple wound closures. Intended for mass emergency aid, it is reliable for first aid but unsuitable for delicate surgery.</EA_MECDressingPack.description>
+  <EA_MECFieldMedicine.label>MEC field medical kit</EA_MECFieldMedicine.label>
+  <EA_MECFieldMedicine.description>A compact Coalition medical kit with sterile instruments, diagnostic ampoules and industrial pharmaceuticals. Slightly more effective than standard industrial medicine.</EA_MECFieldMedicine.description>
+  <EA_MECTraumaKit.label>MEC trauma stabilization kit</EA_MECTraumaKit.label>
+  <EA_MECTraumaKit.description>An advanced single-use trauma kit with rapid coagulants, compact diagnostics and reinforced wound closures. Extremely effective for stabilizing severe injuries, though still inferior to glitterworld medicine for reconstructive procedures.</EA_MECTraumaKit.description>
+</LanguageData>

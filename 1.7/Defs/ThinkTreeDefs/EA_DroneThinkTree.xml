@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThinkTreeDef>
+    <defName>EA_DroneIdle</defName>
+    <thinkRoot Class="ThinkNode_Priority">
+      <subNodes>
+        <li Class="ThinkNode_Subtree"><treeDef>Despawned</treeDef></li>
+        <li Class="ThinkNode_Subtree"><treeDef>Downed</treeDef></li>
+        <li Class="ThinkNode_QueuedJob" />
+        <li Class="ThinkNode_Subtree"><treeDef>LordDuty</treeDef></li>
+        <li Class="ExperimentalArsenal.ThinkNode_JobGiver_VIKCombatPlatform" />
+        <li Class="ExperimentalArsenal.ThinkNode_JobGiver_DronePrograms" />
+        <li Class="ExperimentalArsenal.ThinkNode_JobGiver_DroneIdle" />
+      </subNodes>
+    </thinkRoot>
+  </ThinkTreeDef>
+</Defs>

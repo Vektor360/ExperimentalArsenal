@@ -1,0 +1,357 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BenchBase">
+    <defName>EA_DroneAssemblyBench</defName>
+    <label>drone assembly bench</label>
+    <description>A precision assembly line for compact autonomous chassis. It produces sealed ground and aerial drone frames that must be brought to a powered control center for commissioning.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Production/EA_DroneAssemblyBench</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(4.0,2.3)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Building/Production/EA_DroneAssemblyBench</uiIconPath>
+    <size>(4,2)</size>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <altitudeLayer>Building</altitudeLayer>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>EA_Drones</designationCategory>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <statBases>
+      <MaxHitPoints>320</MaxHitPoints>
+      <WorkToBuild>6500</WorkToBuild>
+      <Flammability>0.45</Flammability>
+      <Beauty>-4</Beauty>
+    </statBases>
+    <costList>
+      <Steel>140</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+    <comps Inherit="False">
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>420</basePowerConsumption>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+      <li Class="CompProperties_ReportWorkSpeed" />
+    </comps>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <building>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+      <workTableRoomRole>Workshop</workTableRoomRole>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>EA_DroneInfrastructure</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_DroneControlCenter</defName>
+    <label>drone control center</label>
+    <description>A hardened communications and command station able to bind up to eight small drones. A seated operator can switch the network to direct-control mode and issue orders beyond installed programs.</description>
+    <thingClass>ExperimentalArsenal.Building_DroneControlCenter</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/Production/EA_DroneControlCenter</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3.0,2.3)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Building/Production/EA_DroneControlCenter</uiIconPath>
+    <size>(3,2)</size>
+    <rotatable>true</rotatable>
+    <passability>Standable</passability>
+    <pathCost>45</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <thingCategories>
+      <li>BuildingsProduction</li>
+    </thingCategories>
+    <altitudeLayer>Building</altitudeLayer>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>EA_Drones</designationCategory>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <statBases>
+      <MaxHitPoints>380</MaxHitPoints>
+      <WorkToBuild>8000</WorkToBuild>
+      <Flammability>0.25</Flammability>
+      <Beauty>-2</Beauty>
+      <Mass>140</Mass>
+    </statBases>
+    <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>650</basePowerConsumption>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+      <li Class="ExperimentalArsenal.CompProperties_DroneControlConsole" />
+    </comps>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>EA_DroneInfrastructure</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="BenchBase">
+    <defName>EA_DroneProgrammingCenter</defName>
+    <label>drone programming center</label>
+    <description>A diagnostic cradle and isolated compiler used to inspect and install drone behavior packages. Current small drones expose two program slots each; actual program packages require further research.</description>
+    <thingClass>ExperimentalArsenal.Building_DroneProgrammingCenter</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Production/EA_DroneProgrammingCenter</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3.0,2.3)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Building/Production/EA_DroneProgrammingCenter</uiIconPath>
+    <size>(3,2)</size>
+    <rotatable>true</rotatable>
+    <passability>PassThroughOnly</passability>
+    <pathCost>45</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <altitudeLayer>Building</altitudeLayer>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>EA_Drones</designationCategory>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>7000</WorkToBuild>
+      <Flammability>0.25</Flammability>
+      <Beauty>1</Beauty>
+      <Mass>110</Mass>
+    </statBases>
+    <costList>
+      <Steel>95</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>500</basePowerConsumption>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+    </comps>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <building>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+      <workTableRoomRole>Workshop</workTableRoomRole>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>EA_BasicDronePrograms</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_DroneRelay</defName>
+    <label>drone command relay</label>
+    <description>A powered radio repeater that extends direct control of linked colony drones. Relays form a chain when placed within range of a control center or another connected relay.</description>
+    <thingClass>ExperimentalArsenal.Building_DroneRelay</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Production/EA_DroneRelay</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.25,1.25)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Building/Production/EA_DroneRelay</uiIconPath>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.25</fillPercent>
+    <thingCategories>
+      <li>BuildingsProduction</li>
+    </thingCategories>
+    <altitudeLayer>Building</altitudeLayer>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <designationCategory>EA_Drones</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <WorkToBuild>2600</WorkToBuild>
+      <Flammability>0.25</Flammability>
+      <Mass>25</Mass>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>250</basePowerConsumption>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable" />
+    </comps>
+    <researchPrerequisites>
+      <li>EA_DroneInfrastructure</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_DroneChargingPlatform</defName>
+    <label>small drone charging platform</label>
+    <description>A compact induction cradle for Experimental Arsenal drones. It rapidly restores their internal batteries without producing toxic waste.</description>
+    <thingClass>ExperimentalArsenal.Building_DroneCharger</thingClass>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,1)</interactionCellOffset>
+    <graphicData>
+      <texPath>Things/Building/Production/EA_DroneChargingPlatform</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.15,1.15)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Building/Production/EA_DroneChargingPlatform</uiIconPath>
+    <size>(1,1)</size>
+    <rotatable>true</rotatable>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.25</fillPercent>
+    <thingCategories>
+      <li>BuildingsProduction</li>
+    </thingCategories>
+    <altitudeLayer>Building</altitudeLayer>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>EA_Drones</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <statBases>
+      <MaxHitPoints>190</MaxHitPoints>
+      <WorkToBuild>3600</WorkToBuild>
+      <Flammability>0.2</Flammability>
+      <Mass>42</Mass>
+    </statBases>
+    <costList>
+      <Steel>90</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>800</basePowerConsumption>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable" />
+    </comps>
+    <researchPrerequisites>
+      <li>EA_DroneInfrastructure</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_MediumDroneCharger</defName>
+    <label>heavy drone charging platform</label>
+    <description>A reinforced four-cell induction platform built for the mass and power demands of heavy Experimental Arsenal drones. It charges them rapidly without producing toxic waste.</description>
+    <thingClass>ExperimentalArsenal.Building_HeavyDroneCharger</thingClass>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,1)</interactionCellOffset>
+    <graphicData>
+      <texPath>Things/Building/Production/EA_MediumDroneCharger</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.15,2.15)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Building/Production/EA_MediumDroneCharger</uiIconPath>
+    <size>(2,2)</size>
+    <rotatable>true</rotatable>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.22</fillPercent>
+    <thingCategories>
+      <li>BuildingsProduction</li>
+    </thingCategories>
+    <altitudeLayer>Building</altitudeLayer>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>EA_Drones</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <statBases>
+      <MaxHitPoints>310</MaxHitPoints>
+      <WorkToBuild>6500</WorkToBuild>
+      <Flammability>0.15</Flammability>
+      <Mass>110</Mass>
+    </statBases>
+    <costList>
+      <Steel>150</Steel>
+      <Plasteel>18</Plasteel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>1500</basePowerConsumption>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable" />
+    </comps>
+    <researchPrerequisites>
+      <li>EA_HeavyDronePlatforms</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_StandardMediumDroneCharger</defName>
+    <label>medium drone charging platform</label>
+    <description>A two-cell induction platform sized for medium Experimental Arsenal drones. It charges them faster than a small cradle and produces no toxic waste.</description>
+    <thingClass>ExperimentalArsenal.Building_MediumDroneCharger</thingClass>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,1)</interactionCellOffset>
+    <graphicData>
+      <texPath>Things/Building/Production/EA_StandardMediumDroneCharger</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.15,1.15)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Building/Production/EA_StandardMediumDroneCharger</uiIconPath>
+    <size>(2,1)</size>
+    <rotatable>true</rotatable>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.22</fillPercent>
+    <thingCategories>
+      <li>BuildingsProduction</li>
+    </thingCategories>
+    <altitudeLayer>Building</altitudeLayer>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>EA_Drones</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>5200</WorkToBuild>
+      <Flammability>0.17</Flammability>
+      <Mass>78</Mass>
+    </statBases>
+    <costList>
+      <Steel>120</Steel>
+      <Plasteel>10</Plasteel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>1100</basePowerConsumption>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable" />
+    </comps>
+    <researchPrerequisites>
+      <li>EA_Energy</li>
+    </researchPrerequisites>
+  </ThingDef>
+</Defs>

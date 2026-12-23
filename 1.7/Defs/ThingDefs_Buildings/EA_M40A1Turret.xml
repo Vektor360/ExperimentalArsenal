@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_Turret_MFortyAOne</defName>
+    <label>M40A1 recoilless rifle emplacement</label>
+    <description>A crew-served 106 mm recoilless rifle on a tripod. A spotting round precedes its highly accurate anti-armor shell, which combines heavy direct damage with a small shaped-charge explosion. Firing creates a lethal five-cell backblast cone behind the breech. A nearby rear wall reflects the blast, burning the operator, damaging the weapon and filling the position with smoke.</description>
+    <thingClass>ExperimentalArsenal.Building_M40A1Turret</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <drawHighlight>true</drawHighlight>
+    <drawHighlightOnlyForHostile>true</drawHighlightOnlyForHostile>
+    <graphicData>
+      <texPath>Things/Building/Security/EA_M40A1Base</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <damageData><rect>(0.12,0.12,0.76,0.76)</rect></damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/Security/EA_M40A1Gun</uiIconPath>
+    <uiIconScale>0.9</uiIconScale>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <altitudeLayer>Building</altitudeLayer>
+    <stealable>false</stealable>
+    <rotatable>true</rotatable>
+    <size>(2,2)</size>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <passability>PassThroughOnly</passability>
+    <pathCost>45</pathCost>
+    <fillPercent>0.35</fillPercent>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>Security</designationCategory>
+    <thingCategories><li>BuildingsSecurity</li></thingCategories>
+    <tickerType>Normal</tickerType>
+    <constructionSkillPrerequisite>7</constructionSkillPrerequisite>
+    <costList>
+      <Steel>140</Steel>
+      <Plasteel>15</Plasteel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <MaxHitPoints>230</MaxHitPoints>
+      <Flammability>0.45</Flammability>
+      <WorkToBuild>7000</WorkToBuild>
+      <Mass>72</Mass>
+      <MarketValue>980</MarketValue>
+      <Beauty>-16</Beauty>
+      <ShootingAccuracyTurret>1</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <turretGunDef>EA_Gun_MFortyAOneTurret</turretGunDef>
+      <turretBurstWarmupTime>2.4</turretBurstWarmupTime>
+      <turretBurstCooldownTime>7.5</turretBurstCooldownTime>
+      <turretTopDrawSize>5.6</turretTopDrawSize>
+      <turretTopOffset>(0,0.03)</turretTopOffset>
+    </building>
+    <comps>
+      <li Class="CompProperties_Forbiddable"/>
+      <li Class="CompProperties_Mannable"><manWorkType>Violent</manWorkType></li>
+      <li Class="CompProperties_Refuelable">
+        <fuelLabel>steel ammunition</fuelLabel>
+        <fuelGizmoLabel>M40 ammunition</fuelGizmoLabel>
+        <outOfFuelMessage>Needs M40 ammunition</outOfFuelMessage>
+        <fuelFilter><thingDefs><li>EA_Shell_M40A1Heat</li></thingDefs></fuelFilter>
+        <fuelCapacity>3</fuelCapacity>
+        <fuelMultiplier>1</fuelMultiplier>
+        <initialFuelPercent>0</initialFuelPercent>
+        <autoRefuelPercent>0.5</autoRefuelPercent>
+        <showFuelGizmo>true</showFuelGizmo>
+        <minimumFueledThreshold>1</minimumFueledThreshold>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
+      </li>
+    </comps>
+    <placeWorkers>
+      <li>ExperimentalArsenal.PlaceWorker_M40A1TurretTop</li>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites><li>EA_ExperimentalDefensiveEmplacements</li></researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>EA_Gun_MFortyAOneTurret</defName>
+    <label>M40A1 106 mm recoilless rifle</label>
+    <description>A tripod-mounted recoilless rifle with a spotting gun and a dangerous rear blast.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/EA_M40A1Gun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(5.6,5.6)</drawSize>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.50</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.78</AccuracyMedium>
+      <AccuracyLong>0.62</AccuracyLong>
+      <RangedWeapon_Cooldown>7.5</RangedWeapon_Cooldown>
+      <Mass>48</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>ExperimentalArsenal.Verb_M40A1</verbClass>
+        <defaultProjectile>EA_Projectile_M40Heat</defaultProjectile>
+        <warmupTime>2.4</warmupTime>
+        <range>38.9</range>
+        <minRange>5</minRange>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>24</ticksBetweenBurstShots>
+        <soundCast>Shot_IncendiaryLauncher</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>13</muzzleFlashScale>
+        <consumeFuelPerShot>0</consumeFuelPerShot>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_M40Spotting</defName>
+    <label>M40 spotting bullet</label>
+    <thingClass>ExperimentalArsenal.Projectile_M40Spotting</thingClass>
+    <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>3</damageAmountBase>
+      <armorPenetrationBase>0.05</armorPenetrationBase>
+      <stoppingPower>0.1</stoppingPower>
+      <speed>120</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_M40Heat</defName>
+    <label>M40 shaped-charge shell</label>
+    <thingClass>ExperimentalArsenal.Projectile_M40Heat</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/LauncherShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.55</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>46</damageAmountBase>
+      <armorPenetrationBase>0.55</armorPenetrationBase>
+      <stoppingPower>2.5</stoppingPower>
+      <speed>65</speed>
+    </projectile>
+  </ThingDef>
+</Defs>

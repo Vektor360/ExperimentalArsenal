@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_MECCompositeWall.label>композитная стена ВИК</EA_MECCompositeWall.label>
+  <EA_MECCompositeWall.description>Рациональная военная стена из стального каркаса, сменных бронепанелей и узких силовых рёбер из пластали. Она обеспечивает серьёзную защиту без бессмысленного расходования пластали на весь объём конструкции.</EA_MECCompositeWall.description>
+  <EA_MECPerimeterWall.label>усиленная периметровая стена ВИК</EA_MECPerimeterWall.label>
+  <EA_MECPerimeterWall.description>Тяжёлый участок периметра с наклонной стальной бронёй, глубоким основанием и пласталевыми стяжками. Предназначен для защиты важных объектов ВИК.</EA_MECPerimeterWall.description>
+  <EA_MECTechnicalWall.label>техническая перегородка ВИК</EA_MECTechnicalWall.label>
+  <EA_MECTechnicalWall.description>Ремонтопригодная внутренняя перегородка со стальной оболочкой, лёгкой пласталевой рамой и защищёнными кабельными каналами.</EA_MECTechnicalWall.description>
+  <EA_MECSealedDoor.label>герметичная дверь ВИК</EA_MECSealedDoor.label>
+  <EA_MECSealedDoor.description>Двойная раздвижная дверь со стальной силовой рамой и пласталевыми запорами. При отключении электричества её можно открыть вручную, но значительно медленнее.</EA_MECSealedDoor.description>
+  <EA_MECArmoredBulkhead.label>бронированный шлюз ВИК</EA_MECArmoredBulkhead.label>
+  <EA_MECArmoredBulkhead.description>Массивный защитный шлюз с резервными замками и усиленной пласталью рамой. Аварийный привод допускает медленное ручное открытие при потере питания.</EA_MECArmoredBulkhead.description>
+  <EA_MECCompositeColumn.label>композитная колонна ВИК</EA_MECCompositeColumn.label>
+  <EA_MECCompositeColumn.description>Компактная опора крыши со стальным сердечником и перекрёстными пласталевыми рёбрами. Низкий профиль не мешает движению внутри военных модулей.</EA_MECCompositeColumn.description>
+</LanguageData>

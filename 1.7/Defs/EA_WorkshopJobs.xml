@@ -1,0 +1,16 @@
+<Defs>
+  <WorkGiverDef>
+    <defName>EA_DoDroneBills</defName>
+    <label>изготовление дронов и комплектующих</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Crafting</workType>
+    <priorityInType>89</priorityInType>
+    <fixedBillGiverDefs>
+      <li>EA_Electronics</li><li>EA_Precision</li>
+      <li>EA_DroneAssemblyBench</li><li>EA_DroneProgrammingCenter</li>
+    </fixedBillGiverDefs>
+    <verb>работать</verb><gerund>изготовление деталей</gerund>
+    <requiredCapacities><li>Manipulation</li></requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+</Defs>

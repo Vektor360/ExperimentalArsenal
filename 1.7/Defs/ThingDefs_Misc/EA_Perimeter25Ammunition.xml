@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_Ammo_PerimeterGrenade</defName>
+    <label>25 mm programmable grenade</label>
+    <description>A compact 25 mm fragmentation grenade with a writable electronic fuze for the PVK-25 Perimeter. One grenade is consumed per shot.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_Perimeter25Ammo</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.78</drawSize></graphicData>
+    <stackLimit>80</stackLimit>
+    <techLevel>Industrial</techLevel>
+    <thingCategories><li>Manufactured</li></thingCategories>
+    <statBases>
+      <MaxHitPoints>65</MaxHitPoints>
+      <MarketValue>20</MarketValue>
+      <Mass>0.35</Mass>
+      <Flammability>0.8</Flammability>
+      <DeteriorationRate>1.5</DeteriorationRate>
+    </statBases>
+    <costList><Steel>12</Steel><Plasteel>4</Plasteel><ComponentIndustrial>1</ComponentIndustrial><Chemfuel>6</Chemfuel></costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_ActiveAmmunition</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <workAmount>500</workAmount>
+      <targetCountAdjustment>10</targetCountAdjustment>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers><li>TableMachining</li></recipeUsers>
+      <skillRequirements><Crafting>9</Crafting></skillRequirements>
+      <displayPriority>453</displayPriority>
+    </recipeMaker>
+    <comps><li><compClass>ExperimentalArsenal.CompPerimeter25AmmoOrders</compClass></li></comps>
+  </ThingDef>
+</Defs>

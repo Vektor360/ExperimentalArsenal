@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Perimeter25_AmmoStatus>Magazine: {0} / {1}</EA_Perimeter25_AmmoStatus>
+  <EA_Perimeter25_ReserveStatus>Reserve: {0} / {1}</EA_Perimeter25_ReserveStatus>
+  <EA_Perimeter25_MagazineGizmo>Perimeter magazine</EA_Perimeter25_MagazineGizmo>
+  <EA_Perimeter25_ModeCommand>Mode: {0}</EA_Perimeter25_ModeCommand>
+  <EA_Perimeter25_ModeAirburst>airburst</EA_Perimeter25_ModeAirburst>
+  <EA_Perimeter25_ModeContact>contact</EA_Perimeter25_ModeContact>
+  <EA_Perimeter25_ModeAirburstDesc>Fire two programmed grenades. They burst beside the selected point, reduce the protection of low cover and suppress nearby targets.</EA_Perimeter25_ModeAirburstDesc>
+  <EA_Perimeter25_ModeContactDesc>Fire one contact-fuzed grenade with 10 direct damage, a 1.5-cell fragmentation radius and faster handling.</EA_Perimeter25_ModeContactDesc>
+  <EA_Perimeter25_Reload>Reload Perimeter</EA_Perimeter25_Reload>
+  <EA_Perimeter25_ReloadDesc>Load up to {0} programmable grenades. Reload time: {1}.</EA_Perimeter25_ReloadDesc>
+  <EA_Perimeter25_MagazineFull>The magazine is already full.</EA_Perimeter25_MagazineFull>
+  <EA_Perimeter25_NoAmmo>No {0} are available.</EA_Perimeter25_NoAmmo>
+  <EA_Perimeter25_TakeAmmo>Take 25 mm grenades...</EA_Perimeter25_TakeAmmo>
+  <EA_Perimeter25_TakeAmmoCount>Take 25 mm grenades: {0}</EA_Perimeter25_TakeAmmoCount>
+  <EA_Perimeter25_NoCarryCapacity>not enough carrying capacity</EA_Perimeter25_NoCarryCapacity>
+  <EA_Perimeter25_ReloadingReport>Reloading {0}.</EA_Perimeter25_ReloadingReport>
+  <EA_Perimeter25_RoundsShort>gren.</EA_Perimeter25_RoundsShort>
+  <EA_Perimeter25_FriendlyWarning>Warning: allies are inside the programmed fragmentation radius.</EA_Perimeter25_FriendlyWarning>
+</LanguageData>

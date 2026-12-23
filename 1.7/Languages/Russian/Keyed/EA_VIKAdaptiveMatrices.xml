@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Drone_VectorCommand>Реактивная тяга «Вектор»</EA_Drone_VectorCommand>
+  <EA_Drone_VectorCommandDesc>Выберите клетку приземления. Наземный дрон прыгает на 14 клеток, воздушный совершает рывок на 28. Расходует 15% энергии и перезаряжается 30 секунд.</EA_Drone_VectorCommandDesc>
+  <EA_Drone_VectorInvalidTarget>Для «Вектора» требуется свободная, проходимая клетка без крыши в пределах {0} клеток.</EA_Drone_VectorInvalidTarget>
+  <EA_Drone_HarpoonCommand>Магнитный гарпун</EA_Drone_HarpoonCommand>
+  <EA_Drone_HarpoonCommandDesc>Подтянуть малую или среднюю враждебную пешку с дистанции до 15 клеток к дрону. Расходует 10% энергии.</EA_Drone_HarpoonCommandDesc>
+  <EA_Drone_HarpoonInvalidTarget>Гарпуну требуется прямая видимость малой или средней враждебной цели в пределах 15 клеток. Крупные цели и дроны в высоком полёте не притягиваются.</EA_Drone_HarpoonInvalidTarget>
+  <EA_Drone_HarpoonNoLandingCell>Рядом с дроном нет свободной клетки для притянутой цели.</EA_Drone_HarpoonNoLandingCell>
+  <EA_Drone_SpecialCooldown>Система перезаряжается: {0}.</EA_Drone_SpecialCooldown>
+  <EA_Drone_SpecialLowEnergy>Требуется не менее {0} энергии.</EA_Drone_SpecialLowEnergy>
+  <EA_Drone_MirageConcealed>«Мираж»: маскировка активна</EA_Drone_MirageConcealed>
+  <EA_Drone_MirageVisible>«Мираж»: дрон видим; маскировка включится после 3 секунд покоя</EA_Drone_MirageVisible>
+  <EA_Drone_AegisTriggered>ЭГИДА</EA_Drone_AegisTriggered>
+  <EA_Drone_AegisActive>Щит «Эгида»: активен ({0})</EA_Drone_AegisActive>
+  <EA_Drone_AegisReady>Щит «Эгида»: заряжен</EA_Drone_AegisReady>
+  <EA_Drone_AegisCooldown>Перезарядка «Эгиды»: {0}</EA_Drone_AegisCooldown>
+  <EA_VIKAdaptiveResearchUnlockedTitle>Адаптивные матрицы ВИК расшифрованы</EA_VIKAdaptiveResearchUnlockedTitle>
+  <EA_VIKAdaptiveResearchUnlockedText>В центре программирования дронов теперь можно собирать средние модули «Вектор», «Мираж», «Эгида» и «Гарпун».</EA_VIKAdaptiveResearchUnlockedText>
+</LanguageData>

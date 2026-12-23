@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_Turret_Slostin</defName>
+    <label>Slostin rotary emplacement</label>
+    <description>A crew-served experimental emplacement built around Slostin's gas-driven eight-barrel rotary machine gun. It requires no electricity and accelerates throughout its burst. A trained operator can exploit the rotating block's inertia and shift fire onto nearby targets, but sustained shooting overheats the mechanism. It feeds from belts of 7.62×54R ammunition.</description>
+    <thingClass>ExperimentalArsenal.Building_SlostinTurret</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <drawHighlight>true</drawHighlight>
+    <drawHighlightOnlyForHostile>true</drawHighlightOnlyForHostile>
+    <graphicData>
+      <texPath>Things/Building/Security/EA_SlostinBase</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <damageData><rect>(0.12,0.12,0.76,0.76)</rect></damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/Security/EA_SlostinBase</uiIconPath>
+    <uiIconScale>0.9</uiIconScale>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <altitudeLayer>Building</altitudeLayer>
+    <stealable>false</stealable>
+    <rotatable>true</rotatable>
+    <size>(2,2)</size>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>Security</designationCategory>
+    <thingCategories><li>BuildingsSecurity</li></thingCategories>
+    <tickerType>Normal</tickerType>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <Plasteel>10</Plasteel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>280</MaxHitPoints>
+      <Flammability>0.5</Flammability>
+      <WorkToBuild>7500</WorkToBuild>
+      <Mass>65</Mass>
+      <MarketValue>780</MarketValue>
+      <Beauty>-18</Beauty>
+      <ShootingAccuracyTurret>1</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <turretGunDef>EA_Gun_SlostinTurret</turretGunDef>
+      <turretBurstWarmupTime>1.8</turretBurstWarmupTime>
+      <turretBurstCooldownTime>3.3</turretBurstCooldownTime>
+      <turretTopDrawSize>2.15</turretTopDrawSize>
+      <turretTopOffset>(0,0.04)</turretTopOffset>
+    </building>
+    <comps>
+      <li Class="CompProperties_Forbiddable"/>
+      <li Class="CompProperties_Mannable"><manWorkType>Violent</manWorkType></li>
+      <li Class="CompProperties_Refuelable">
+        <fuelLabel>7.62×54R ammunition</fuelLabel>
+        <fuelGizmoLabel>7.62×54R belt</fuelGizmoLabel>
+        <outOfFuelMessage>Needs 7.62×54R ammunition</outOfFuelMessage>
+        <fuelFilter><thingDefs><li>EA_Ammo_762x54RMachineGun</li></thingDefs></fuelFilter>
+        <fuelCapacity>600</fuelCapacity>
+        <fuelMultiplier>1</fuelMultiplier>
+        <initialFuelPercent>0</initialFuelPercent>
+        <autoRefuelPercent>0.5</autoRefuelPercent>
+        <showFuelGizmo>false</showFuelGizmo>
+        <minimumFueledThreshold>1</minimumFueledThreshold>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
+      </li>
+    </comps>
+    <placeWorkers>
+      <li>ExperimentalArsenal.PlaceWorker_SlostinTurretTop</li>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites><li>EA_ExperimentalDefensiveEmplacements</li></researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>EA_Gun_SlostinTurret</defName>
+    <label>Slostin rotary machine gun</label>
+    <description>A gas-driven eight-barrel rotary machine gun mounted on a crew-served emplacement.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/EA_SlostinGun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.15,2.15)</drawSize>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.50</AccuracyTouch>
+      <AccuracyShort>0.62</AccuracyShort>
+      <AccuracyMedium>0.54</AccuracyMedium>
+      <AccuracyLong>0.34</AccuracyLong>
+      <RangedWeapon_Cooldown>3.3</RangedWeapon_Cooldown>
+      <Mass>28</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>ExperimentalArsenal.Verb_SlostinRotary</verbClass>
+        <defaultProjectile>EA_Projectile_Slostin</defaultProjectile>
+        <warmupTime>1.8</warmupTime>
+        <range>29.9</range>
+        <burstShotCount>20</burstShotCount>
+        <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
+        <soundCast>Shot_Minigun</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>10</muzzleFlashScale>
+        <consumeFuelPerShot>1</consumeFuelPerShot>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_Slostin</defName>
+    <label>Slostin machine-gun bullet</label>
+    <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>9</damageAmountBase>
+      <armorPenetrationBase>0.14</armorPenetrationBase>
+      <stoppingPower>0.45</stoppingPower>
+      <speed>75</speed>
+    </projectile>
+  </ThingDef>
+</Defs>

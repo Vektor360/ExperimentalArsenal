@@ -1,0 +1,504 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="ResourceBase" Name="EA_MediumDroneChassisBase" Abstract="True">
+    <stackLimit>1</stackLimit>
+    <techLevel>Spacer</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>240</MaxHitPoints>
+      <Flammability>0.08</Flammability>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>EA_MediumDroneChassis</researchPrerequisite>
+      <recipeUsers>
+        <li>EA_DroneAssemblyBench</li>
+      </recipeUsers>
+      <workAmount>15000</workAmount>
+      <workSkill>Crafting</workSkill>
+      <skillRequirements>
+        <Crafting>11</Crafting>
+      </skillRequirements>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneChassisBase">
+    <defName>EA_DroneChassis_MediumBison</defName>
+    <label>MSD-1 Bison transport chassis</label>
+    <description>A folded medium tracked transport drone with two small program bays and one visibly enlarged medium bay. It consumes two control-center capacity points.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_MediumBison</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.12</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>2600</MarketValue>
+      <Mass>88</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>80</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <EA_CircuitBoard>6</EA_CircuitBoard>
+      <EA_Microprocessor>3</EA_Microprocessor>
+      <EA_Servo>6</EA_Servo>
+      <EA_Composite>12</EA_Composite>
+      <EA_PowerBlock>2</EA_PowerBlock>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_MediumDroneChassis</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneChassisBase">
+    <defName>EA_DroneChassis_MediumAtlas</defName>
+    <label>MSH-2 Atlas engineering chassis</label>
+    <description>A folded articulated medium engineering drone. Stabilized legs and manipulators make it the fastest worker of the medium family.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_MediumAtlas</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.08</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>2850</MarketValue>
+      <Mass>70</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>95</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <EA_CircuitBoard>8</EA_CircuitBoard>
+      <EA_Microprocessor>4</EA_Microprocessor>
+      <EA_Servo>9</EA_Servo>
+      <EA_Composite>14</EA_Composite>
+      <EA_PowerBlock>3</EA_PowerBlock>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_MediumDroneChassis</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneChassisBase">
+    <defName>EA_DroneChassis_MediumBastion</defName>
+    <label>MBM-2 Bastion combat chassis</label>
+    <description>A folded heavily armored medium combat carrier. It is slow, power-hungry and exceptionally difficult to disable.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_MediumBastion</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.12</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>3100</MarketValue>
+      <Mass>105</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>120</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <EA_CircuitBoard>8</EA_CircuitBoard>
+      <EA_Microprocessor>5</EA_Microprocessor>
+      <EA_Servo>7</EA_Servo>
+      <EA_Composite>22</EA_Composite>
+      <EA_PowerBlock>3</EA_PowerBlock>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_MediumDroneChassis</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneChassisBase">
+    <defName>EA_DroneChassis_MediumKite</defName>
+    <label>MVD-3 Kite aerial chassis</label>
+    <description>A folded medium aerial platform with four ducted lift units, extended endurance and a dedicated large program bay.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_MediumKite</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.12</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>3250</MarketValue>
+      <Mass>54</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>64</Steel>
+      <ComponentIndustrial>9</ComponentIndustrial>
+      <EA_CircuitBoard>9</EA_CircuitBoard>
+      <EA_Microprocessor>7</EA_Microprocessor>
+      <EA_Servo>10</EA_Servo>
+      <EA_Composite>14</EA_Composite>
+      <EA_PowerBlock>4</EA_PowerBlock>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_MediumAir</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneChassisBase">
+    <defName>EA_DroneChassis_MediumBeacon</defName>
+    <label>MCD-2 Beacon command chassis</label>
+    <description>A folded hovering command drone with oversized batteries and a reinforced communications array. A coordination module turns it into a mobile network node.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_MediumBeacon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.12</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>3350</MarketValue>
+      <Mass>68</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>70</Steel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+      <EA_CircuitBoard>12</EA_CircuitBoard>
+      <EA_Microprocessor>10</EA_Microprocessor>
+      <EA_Servo>8</EA_Servo>
+      <EA_Composite>15</EA_Composite>
+      <EA_PowerBlock>4</EA_PowerBlock>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>EA_MediumAir</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="BaseMechanoid" Name="EA_MediumDroneBase" Abstract="True">
+    <race>
+      <intelligence>ToolUser</intelligence>
+      <thinkTreeMain>EA_DroneIdle</thinkTreeMain>
+      <mechEnabledWorkTypes>
+        <li>Construction</li>
+        <li>Hauling</li>
+        <li>Cleaning</li>
+        <li>Firefighter</li>
+        <li>Hunting</li>
+        <li>Mining</li>
+        <li>Growing</li>
+        <li>PlantCutting</li>
+        <li>Crafting</li>
+        <li>Smithing</li>
+        <li>Doctor</li>
+        <li>Tailoring</li>
+      </mechEnabledWorkTypes>
+      <lifeStageAges>
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Centipede_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Centipede_Death</soundDeath>
+          <soundCall>Pawn_Mech_Centipede_Call</soundCall>
+        </li>
+      </lifeStageAges>
+    </race>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneBase" Name="EA_MediumBisonRaceBase">
+    <defName>EA_Drone_MediumBison</defName>
+    <label>MSD-1 Bison</label>
+    <description>A medium tracked transport drone. Its reinforced cargo frame excels at logistics and material delivery while retaining two small auxiliary program bays.</description>
+    <statBases>
+      <MarketValue>2600</MarketValue>
+      <MoveSpeed>3.6</MoveSpeed>
+      <CarryingCapacity>115</CarryingCapacity>
+      <ArmorRating_Sharp>0.50</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.32</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.45</ArmorRating_Heat>
+      <MechEnergyUsageFactor>2.7</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_GroundDroneBody</body>
+      <baseBodySize>0.90</baseBodySize>
+      <baseHealthScale>1.40</baseHealthScale>
+    </race>
+    <tools>
+      <li>
+        <label>reinforced ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>10</power>
+        <cooldownTime>2.8</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>3</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>1</mediumProgramSlots>
+        <controllerCapacityCost>2</controllerCapacityCost>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>42</Steel>
+      <Plasteel>8</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumBisonRaceBase">
+    <defName>EA_Drone_VIKCaravanBison</defName>
+    <label>MEC caravan Bison</label>
+    <description>A sealed MEC logistics variant recognized by caravan software as a powered cargo carrier. Its autonomous clamps replace biological pack handling.</description>
+    <race>
+      <packAnimal>true</packAnimal>
+    </race>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_MediumBisonDrone</defName>
+    <label>MSD-1 Bison</label>
+    <race>EA_Drone_MediumBison</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>70</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_Drone_MediumBison</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.62</drawSize>
+          <shadowData>
+            <volume>(1.10,0.72,0.45)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_MediumDroneBase">
+    <defName>EA_Drone_MediumAtlas</defName>
+    <label>MSH-2 Atlas</label>
+    <description>An articulated medium engineering walker. Its stabilized manipulators improve general work speed while the installed program determines its actual profession.</description>
+    <statBases>
+      <MarketValue>2850</MarketValue>
+      <MoveSpeed>4.5</MoveSpeed>
+      <CarryingCapacity>78</CarryingCapacity>
+      <GeneralLaborSpeed>1.12</GeneralLaborSpeed>
+      <ArmorRating_Sharp>0.38</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.40</ArmorRating_Heat>
+      <MechEnergyUsageFactor>2.65</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_WalkerDroneBody</body>
+      <baseBodySize>0.76</baseBodySize>
+      <baseHealthScale>1.12</baseHealthScale>
+    </race>
+    <tools>
+      <li>
+        <label>stabilizer leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>2.2</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>3</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>1</mediumProgramSlots>
+        <controllerCapacityCost>2</controllerCapacityCost>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>34</Steel>
+      <Plasteel>9</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_MediumAtlasDrone</defName>
+    <label>MSH-2 Atlas</label>
+    <race>EA_Drone_MediumAtlas</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>62</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_Drone_MediumAtlas</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.58</drawSize>
+          <shadowData>
+            <volume>(0.95,0.82,0.50)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_MediumDroneBase">
+    <defName>EA_Drone_MediumBastion</defName>
+    <label>MBM-2 Bastion</label>
+    <description>A heavily armored medium combat drone built to hold corridors and survive return fire. Its large bay accepts assault, fire-support or active-defense matrices.</description>
+    <statBases>
+      <MarketValue>3100</MarketValue>
+      <MoveSpeed>3.7</MoveSpeed>
+      <CarryingCapacity>58</CarryingCapacity>
+      <ArmorRating_Sharp>0.68</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.42</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.55</ArmorRating_Heat>
+      <MechEnergyUsageFactor>3.15</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_GroundDroneBody</body>
+      <baseBodySize>0.94</baseBodySize>
+      <baseHealthScale>1.62</baseHealthScale>
+    </race>
+    <tools>
+      <li>
+        <label>armored chassis crush</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>12</power>
+        <cooldownTime>3.0</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>3</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>1</mediumProgramSlots>
+        <controllerCapacityCost>2</controllerCapacityCost>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>48</Steel>
+      <Plasteel>13</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_MediumBastionDrone</defName>
+    <label>MBM-2 Bastion</label>
+    <race>EA_Drone_MediumBastion</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>105</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_Drone_MediumBastion</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.66</drawSize>
+          <shadowData>
+            <volume>(1.12,0.76,0.48)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_MediumDroneBase">
+    <defName>EA_Drone_MediumKite</defName>
+    <label>MVD-3 Kite</label>
+    <description>A medium four-fan aerial drone. It is fast and difficult to hit in high flight, but consumes energy rapidly and remains less durable than tracked frames.</description>
+    <statBases>
+      <MarketValue>3250</MarketValue>
+      <MoveSpeed>6.1</MoveSpeed>
+      <CarryingCapacity>50</CarryingCapacity>
+      <ArmorRating_Sharp>0.30</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.18</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.42</ArmorRating_Heat>
+      <MechEnergyUsageFactor>3.05</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_AirDroneBody</body>
+      <baseBodySize>0.70</baseBodySize>
+      <baseHealthScale>0.92</baseHealthScale>
+    </race>
+    <tools>
+      <li>
+        <label>ducted fan strike</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>3</power>
+        <cooldownTime>3.0</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>3</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>1</mediumProgramSlots>
+        <controllerCapacityCost>2</controllerCapacityCost>
+        <highFlightCapable>true</highFlightCapable>
+        <highFlightEvasion>0.48</highFlightEvasion>
+        <highFlightEnergyPerTick>0.00001000</highFlightEnergyPerTick>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>28</Steel>
+      <Plasteel>11</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_MediumKiteDrone</defName>
+    <label>MVD-3 Kite</label>
+    <race>EA_Drone_MediumKite</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>90</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_Drone_MediumKite</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.72</drawSize>
+          <shadowData>
+            <volume>(1.20,0.82,0.52)</volume>
+            <offset>(0,0,-0.18)</offset>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_MediumDroneBase">
+    <defName>EA_Drone_MediumBeacon</defName>
+    <label>MCD-2 Beacon</label>
+    <description>A medium hovering command and energy-support platform. With a coordination matrix it extends the command network and shares charge with nearby drones.</description>
+    <statBases>
+      <MarketValue>3350</MarketValue>
+      <MoveSpeed>4.4</MoveSpeed>
+      <CarryingCapacity>72</CarryingCapacity>
+      <ArmorRating_Sharp>0.42</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.28</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.48</ArmorRating_Heat>
+      <MechEnergyUsageFactor>1.85</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_AirDroneBody</body>
+      <baseBodySize>0.82</baseBodySize>
+      <baseHealthScale>1.20</baseHealthScale>
+    </race>
+    <tools>
+      <li>
+        <label>hover-frame impact</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>5</power>
+        <cooldownTime>2.8</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>3</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>1</mediumProgramSlots>
+        <controllerCapacityCost>2</controllerCapacityCost>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>31</Steel>
+      <Plasteel>10</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_MediumBeaconDrone</defName>
+    <label>MCD-2 Beacon</label>
+    <race>EA_Drone_MediumBeacon</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>76</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_Drone_MediumBeacon</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.68</drawSize>
+          <shadowData>
+            <volume>(1.08,0.86,0.50)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+</Defs>

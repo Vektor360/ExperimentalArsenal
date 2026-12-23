@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+
+    <TargetFramework>net10.0</TargetFramework>
+
+    <Nullable>disable</Nullable>
+
+    <Version>0.60.4</Version>
+
+    <OutputPath>..\..\1.7\Assemblies\</OutputPath>
+
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+
+    <GameDir Condition="'$(GameDir)'==''">C:\Games\Steam\steamapps\common\RimWorld</GameDir>
+
+    <HarmonyDir Condition="'$(HarmonyDir)'==''">$(GameDir)\..\..\workshop\content\294100\2009463077\1.7\Assemblies</HarmonyDir>
+
+  </PropertyGroup>
+
+  <ItemGroup>
+
+    <Reference Include="$(GameDir)\Assembly-CSharp.dll;$(GameDir)\UnityStubs.dll;$(GameDir)\Waylith.dll;$(GameDir)\Waylith.UnityCompat.dll;$(GameDir)\Waylith.Windowing.dll;$(GameDir)\Brutal*.dll;$(HarmonyDir)\0Harmony.dll" Private="false"/>
+
+  </ItemGroup>
+
+</Project>
+
+
+
+

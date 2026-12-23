@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_DroneAssemblyBench.label>верстак сборки дронов</EA_DroneAssemblyBench.label>
+  <EA_DroneAssemblyBench.description>Точная сборочная линия для компактных автономных шасси. Производит запечатанные корпуса наземных и воздушных дронов, которые необходимо доставить к работающему центру управления для привязки и ввода в строй.</EA_DroneAssemblyBench.description>
+  <EA_DroneControlCenter.label>центр управления дронами</EA_DroneControlCenter.label>
+  <EA_DroneControlCenter.description>Защищённая станция связи и командования, способная привязать до восьми малых дронов. Оператор за пультом может перевести сеть в режим прямого управления и отдавать приказы за пределами установленных программ.</EA_DroneControlCenter.description>
+  <EA_DroneProgrammingCenter.label>центр программирования дронов</EA_DroneProgrammingCenter.label>
+  <EA_DroneProgrammingCenter.description>Диагностический стенд и изолированный вычислитель для проверки и установки программ поведения. Количество доступных программных отсеков зависит от корпуса дрона.</EA_DroneProgrammingCenter.description>
+  <EA_DroneChassis_Ground.label>шасси наземного дрона МНД-1 «Крот»</EA_DroneChassis_Ground.label>
+  <EA_DroneChassis_Ground.description>Сложенный и ещё не введённый в строй наземный дрон МНД-1. Доставьте его не дальше шести клеток от работающего центра управления, чтобы привязать и активировать.</EA_DroneChassis_Ground.description>
+  <EA_DroneChassis_Air.label>шасси воздушного дрона МВД-1 «Стриж»</EA_DroneChassis_Air.label>
+  <EA_DroneChassis_Air.description>Сложенный и ещё не введённый в строй парящий дрон МВД-1. Доставьте его не дальше шести клеток от работающего центра управления, чтобы привязать и активировать.</EA_DroneChassis_Air.description>
+  <EA_Drone_GroundSmall.label>МНД-1 «Крот»</EA_Drone_GroundSmall.label>
+  <EA_Drone_GroundSmall.description>Компактный гусеничный хозяйственный дрон с двумя пустыми программными слотами. Без пакетов поведения он бездействует, но оператор связанного центра может отдавать ему прямые команды движения.</EA_Drone_GroundSmall.description>
+  <EA_Drone_AirSmall.label>МВД-1 «Стриж»</EA_Drone_AirSmall.label>
+  <EA_Drone_AirSmall.description>Экономичный лёгкий разведывательный дрон с двумя боковыми программными отсеками. Низкий расход энергии сохраняет его ценность для обычного патрулирования даже после появления более совершенных воздушных корпусов.</EA_Drone_AirSmall.description>
+</LanguageData>

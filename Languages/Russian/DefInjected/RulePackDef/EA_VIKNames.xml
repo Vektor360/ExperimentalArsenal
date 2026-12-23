@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_NamerFactionVIK.rulePack.rulesStrings.0>r_name(p=5)-&gt;Военно-инженерная коалиция</EA_NamerFactionVIK.rulePack.rulesStrings.0>
+  <EA_NamerFactionVIK.rulePack.rulesStrings.1>r_name(p=3)-&gt;Директорат ВИК</EA_NamerFactionVIK.rulePack.rulesStrings.1>
+  <EA_NamerFactionVIK.rulePack.rulesStrings.2>r_name-&gt;Промышленное командование ВИК</EA_NamerFactionVIK.rulePack.rulesStrings.2>
+  <EA_NamerSettlementVIK.rulePack.rulesStrings.0>r_name-&gt;Инженерная станция «Каппа»</EA_NamerSettlementVIK.rulePack.rulesStrings.0>
+  <EA_NamerSettlementVIK.rulePack.rulesStrings.1>r_name-&gt;Укреплённый узел «Бастион»</EA_NamerSettlementVIK.rulePack.rulesStrings.1>
+  <EA_NamerSettlementVIK.rulePack.rulesStrings.2>r_name-&gt;Секторный центр «Вектор»</EA_NamerSettlementVIK.rulePack.rulesStrings.2>
+  <EA_NamerSettlementVIK.rulePack.rulesStrings.3>vik_sector-&gt;Эгида</EA_NamerSettlementVIK.rulePack.rulesStrings.3>
+  <EA_NamerSettlementVIK.rulePack.rulesStrings.4>vik_sector-&gt;Вектор</EA_NamerSettlementVIK.rulePack.rulesStrings.4>
+  <EA_NamerSettlementVIK.rulePack.rulesStrings.5>vik_sector-&gt;Бастион</EA_NamerSettlementVIK.rulePack.rulesStrings.5>
+  <EA_NamerSettlementVIK.rulePack.rulesStrings.6>vik_sector-&gt;Ретранслятор</EA_NamerSettlementVIK.rulePack.rulesStrings.6>
+  <EA_NamerSettlementVIK.rulePack.rulesStrings.7>vik_station-&gt;Каппа</EA_NamerSettlementVIK.rulePack.rulesStrings.7>
+  <EA_NamerSettlementVIK.rulePack.rulesStrings.8>vik_station-&gt;Сигма</EA_NamerSettlementVIK.rulePack.rulesStrings.8>
+  <EA_NamerSettlementVIK.rulePack.rulesStrings.9>vik_station-&gt;Двенадцать</EA_NamerSettlementVIK.rulePack.rulesStrings.9>
+  <EA_NamerSettlementVIK.rulePack.rulesStrings.10>vik_station-&gt;Семь</EA_NamerSettlementVIK.rulePack.rulesStrings.10>
+</LanguageData>

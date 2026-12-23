@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Perimeter25_AmmoStatus>Магазин: {0} / {1}</EA_Perimeter25_AmmoStatus>
+  <EA_Perimeter25_ReserveStatus>Запас: {0} / {1}</EA_Perimeter25_ReserveStatus>
+  <EA_Perimeter25_MagazineGizmo>Магазин «Периметра»</EA_Perimeter25_MagazineGizmo>
+  <EA_Perimeter25_ModeCommand>Режим: {0}</EA_Perimeter25_ModeCommand>
+  <EA_Perimeter25_ModeAirburst>воздушный подрыв</EA_Perimeter25_ModeAirburst>
+  <EA_Perimeter25_ModeContact>контактный</EA_Perimeter25_ModeContact>
+  <EA_Perimeter25_ModeAirburstDesc>Выпустить две программируемые гранаты. Они подрываются рядом с выбранной точкой, снижают эффективность низких укрытий и подавляют ближайшие цели.</EA_Perimeter25_ModeAirburstDesc>
+  <EA_Perimeter25_ModeContactDesc>Выпустить одну контактную гранату с прямым уроном 10, радиусом осколков 1,5 клетки и ускоренным циклом стрельбы.</EA_Perimeter25_ModeContactDesc>
+  <EA_Perimeter25_Reload>Перезарядить «Периметр»</EA_Perimeter25_Reload>
+  <EA_Perimeter25_ReloadDesc>Загрузить до {0} программируемых гранат. Время перезарядки: {1}.</EA_Perimeter25_ReloadDesc>
+  <EA_Perimeter25_MagazineFull>Магазин уже полон.</EA_Perimeter25_MagazineFull>
+  <EA_Perimeter25_NoAmmo>Нет доступных боеприпасов: {0}.</EA_Perimeter25_NoAmmo>
+  <EA_Perimeter25_TakeAmmo>Набрать 25-мм гранаты...</EA_Perimeter25_TakeAmmo>
+  <EA_Perimeter25_TakeAmmoCount>Взять 25-мм гранаты: {0}</EA_Perimeter25_TakeAmmoCount>
+  <EA_Perimeter25_NoCarryCapacity>не хватает грузоподъёмности</EA_Perimeter25_NoCarryCapacity>
+  <EA_Perimeter25_ReloadingReport>Перезаряжает {0}.</EA_Perimeter25_ReloadingReport>
+  <EA_Perimeter25_RoundsShort>гр.</EA_Perimeter25_RoundsShort>
+  <EA_Perimeter25_FriendlyWarning>Внимание: союзники находятся в радиусе программируемого осколочного подрыва.</EA_Perimeter25_FriendlyWarning>
+</LanguageData>

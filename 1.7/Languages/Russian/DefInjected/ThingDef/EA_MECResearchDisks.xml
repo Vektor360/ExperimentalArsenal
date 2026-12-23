@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EA_MECResearchDisk_Infrastructure.label>зашифрованный диск ВИК: инфраструктура дронов</EA_MECResearchDisk_Infrastructure.label>
+  <EA_MECResearchDisk_BasicPrograms.label>зашифрованный диск ВИК: базовые программы</EA_MECResearchDisk_BasicPrograms.label>
+  <EA_MECResearchDisk_AdvancedChassis.label>зашифрованный диск ВИК: продвинутые корпуса</EA_MECResearchDisk_AdvancedChassis.label>
+  <EA_MECResearchDisk_TacticalPrograms.label>зашифрованный диск ВИК: тактические программы</EA_MECResearchDisk_TacticalPrograms.label>
+  <EA_MECResearchDisk_MediumSystems.label>зашифрованный диск ВИК: средние дронные системы</EA_MECResearchDisk_MediumSystems.label>
+  <EA_MECResearchDisk_Archive.label>зашифрованный носитель ВИК</EA_MECResearchDisk_Archive.label>
+  <EA_MECResearchDisk_Infrastructure.description>Защищённый исследовательский картридж ВИК с материалами по инфраструктуре управления дронами. Его содержимое пока невозможно расшифровать; предмет служит заготовкой для будущей системы кражи технологий.</EA_MECResearchDisk_Infrastructure.description>
+  <EA_MECResearchDisk_BasicPrograms.description>Защищённый исследовательский картридж ВИК с библиотеками базового поведения дронов. Его содержимое пока невозможно расшифровать.</EA_MECResearchDisk_BasicPrograms.description>
+  <EA_MECResearchDisk_AdvancedChassis.description>Защищённый исследовательский картридж ВИК с проектами продвинутых малых корпусов. Его содержимое пока невозможно расшифровать.</EA_MECResearchDisk_AdvancedChassis.description>
+  <EA_MECResearchDisk_TacticalPrograms.description>Защищённый исследовательский картридж ВИК с боевыми и тактическими матрицами. Его содержимое пока невозможно расшифровать.</EA_MECResearchDisk_TacticalPrograms.description>
+  <EA_MECResearchDisk_MediumSystems.description>Защищённый исследовательский картридж ВИК с проектами средних дронов и увеличенных программных матриц. Его содержимое пока невозможно расшифровать.</EA_MECResearchDisk_MediumSystems.description>
+  <EA_MECResearchDisk_Archive.description>Изучите диагностику робототехники. Расшифровка расходует диск и добавляет одну запись в общий архив ВИК. Для открытия технологий требуются исследования.</EA_MECResearchDisk_Archive.description>
+</LanguageData>

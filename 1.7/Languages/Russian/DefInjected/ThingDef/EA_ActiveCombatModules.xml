@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Apparel_Obereg.label>КАЗ-6 «Оберег»</EA_Apparel_Obereg.label><EA_Apparel_Obereg.description>Компактный радар активной защиты и шесть пусковых труб. Автоматически обнаруживает вражеские гранаты, ракеты и взрывные снаряды, подрывая их в нескольких клетках от владельца. Залповая перегрузка, дым и ЭМИ способны подавить систему.</EA_Apparel_Obereg.description>
+  <EA_Apparel_Argus.label>НБМ-40 «Аргус»</EA_Apparel_Argus.label><EA_Apparel_Argus.description>Постоянно установленная интеллектуальная плечевая турель. В режиме охраны она прикрывает фланги и тыл от приближающихся врагов. В синхронном режиме добавляет микрокалиберную очередь после выстрела владельца.</EA_Apparel_Argus.description>
+  <EA_Apparel_Zaslon.label>направленный щит «Заслон»</EA_Apparel_Zaslon.label><EA_Apparel_Zaslon.description>Носимый направленный энергетический щит, не мешающий стрелять. Компьютер угроз автоматически сужает или расширяет защищённый сектор, прикрывая видимых стрелков и экономя энергию конденсатора.</EA_Apparel_Zaslon.description>
+  <EA_Apparel_Feldsher.label>комплекс экстренной помощи «Фельдшер»</EA_Apparel_Feldsher.label><EA_Apparel_Feldsher.description>Автономный медицинский рюкзак с четырьмя зарядами. Может обработать раны находящегося рядом союзника, пока владелец продолжает бой, либо потратить два заряда на стабилизацию упавшего владельца с последующим защитным наркозом.</EA_Apparel_Feldsher.description>
+  <EA_Ammo_OberegCassette.label>кассета перехватчиков «Оберег»</EA_Ammo_OberegCassette.label><EA_Ammo_OberegCassette.description>Герметичный блок из шести миниатюрных перехватчиков активной защиты.</EA_Ammo_OberegCassette.description>
+  <EA_Ammo_ArgusMicro.label>6×35-мм патрон «Аргуса»</EA_Ammo_ArgusMicro.label><EA_Ammo_ArgusMicro.description>Компактный безгильзовый патрон для плечевого модуля НБМ-40.</EA_Ammo_ArgusMicro.description>
+  <EA_Ammo_FeldsherCassette.label>медицинская кассета «Фельдшер»</EA_Ammo_FeldsherCassette.label><EA_Ammo_FeldsherCassette.description>Четырёхдозовая стерильная кассета с коагулянтами, обезболивающими, анестетиком и расходниками автономной хирургической системы.</EA_Ammo_FeldsherCassette.description>
+  <EA_Projectile_ArgusMicro.label>микропуля «Аргуса»</EA_Projectile_ArgusMicro.label>
+</LanguageData>

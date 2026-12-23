@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Apparel_BastionArmor.label>реактивный бронекостюм РДЗ-4 «Бастион»</EA_Apparel_BastionArmor.label>
+  <EA_Apparel_BastionArmor.description>Основная часть комплекта РДЗ-4 «Бастион». Усиленный силовой каркас несёт шесть групп сменных блоков динамической защиты. При попадании ракеты, гранаты или особенно мощного снаряда вне головы одна группа подрывается навстречу удару и снимает большую часть урона. Внешний контрвзрыв опасен для всех, кто стоит вплотную к владельцу.</EA_Apparel_BastionArmor.description>
+  <EA_Apparel_BastionHelmet.label>реактивный шлем РДЗ-4 «Бастион»</EA_Apparel_BastionHelmet.label>
+  <EA_Apparel_BastionHelmet.description>Шлем комплекта РДЗ-4 «Бастион». Два миниатюрных реактивных блока защищают голову от взрывных и высокоэнергетических попаданий. Срабатывание снимает большую часть урона, но контрвзрыв ненадолго перегружает сенсоры и оглушает владельца.</EA_Apparel_BastionHelmet.description>
+  <EA_Apparel_BastionUnderlayer.label>противоосколочный поддоспешник РДЗ-4 «Бастион»</EA_Apparel_BastionUnderlayer.label>
+  <EA_Apparel_BastionUnderlayer.description>Гибкая внутренняя часть комплекта РДЗ-4 «Бастион». Перекрывающиеся металлические чешуйки, герметичная ткань и слои распределения удара задерживают осколки и уменьшают повреждение тканей от лёгких снарядов. Может использоваться отдельно от силовой брони.</EA_Apparel_BastionUnderlayer.description>
+  <EA_Ammo_BastionPlateCassette.label>кассета реактивных пластин РДЗ-4 «Бастион»</EA_Ammo_BastionPlateCassette.label>
+  <EA_Ammo_BastionPlateCassette.description>Герметичная полевая кассета со сменными группами динамической защиты, миниатюрными блоками шлема и диагностикой для их подключения. Одна кассета восстанавливает одну разряженную часть комплекта «Бастион».</EA_Ammo_BastionPlateCassette.description>
+</LanguageData>

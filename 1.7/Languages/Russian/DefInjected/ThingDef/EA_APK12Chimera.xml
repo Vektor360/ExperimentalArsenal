@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Gun_APK12Chimera.label>АПК-12 «Химера»</EA_Gun_APK12Chimera.label>
+  <EA_Gun_APK12Chimera.description>Программируемый адаптивный карабин, оптический анализатор которого настраивает каждый 12×45-мм снаряд под выбранную цель. Экспансивная конфигурация разрушает незащищённые ткани и останавливает наступающего врага, а закалённый сердечник жертвует уроном ради исключительного пробития брони. Автоматический анализ требует дополнительного времени и может ошибаться в дыму; для более быстрого выстрела любую боевую часть можно выбрать вручную.</EA_Gun_APK12Chimera.description>
+  <EA_Projectile_ChimeraExpanding.label>12×45-мм адаптивная экспансивная пуля</EA_Projectile_ChimeraExpanding.label>
+  <EA_Projectile_ChimeraPenetrator.label>12×45-мм адаптивный бронебойный сердечник</EA_Projectile_ChimeraPenetrator.label>
+</LanguageData>

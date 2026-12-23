@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Strategic_StatusActive>Mission: {0}; shells: {1}; crew: {2}/{3}; preparation: {4}</EA_Strategic_StatusActive><EA_Strategic_StatusIdle>No strategic fire mission assigned.</EA_Strategic_StatusIdle>
+  <EA_Strategic_SelectTarget>Assign strategic fire mission</EA_Strategic_SelectTarget><EA_Strategic_SelectTargetDesc>Select a world target within {0} tiles. Loaded maps, including your own territory, allow selection of an exact impact cell.</EA_Strategic_SelectTargetDesc><EA_Strategic_AlreadyAssigned>A fire mission is already assigned.</EA_Strategic_AlreadyAssigned>
+  <EA_Strategic_DoraHE>Dora ammunition: high explosive</EA_Strategic_DoraHE><EA_Strategic_DoraPenetrator>Dora ammunition: concrete piercing</EA_Strategic_DoraPenetrator><EA_Strategic_DoraModeDesc>Switch the shell requested for the next strategic shot.</EA_Strategic_DoraModeDesc>
+  <EA_Strategic_Cancel>Cancel fire mission</EA_Strategic_Cancel><EA_Strategic_CancelDesc>Cancel further firing. Work already completed on the current shot is lost.</EA_Strategic_CancelDesc>
+  <EA_Strategic_TargetDistance>Distance: {0}/{1} world tiles</EA_Strategic_TargetDistance><EA_Strategic_InvalidTarget>No bombardable world object is selected.</EA_Strategic_InvalidTarget><EA_Strategic_OutOfRange>Target is {0} tiles away; maximum range is {1}.</EA_Strategic_OutOfRange>
+  <EA_Strategic_UntilDestroyed>Fire until destroyed</EA_Strategic_UntilDestroyed><EA_Strategic_ShellCount>Fire {0} shell(s)</EA_Strategic_ShellCount><EA_Strategic_MissionAssigned>Strategic fire mission assigned against {0}.</EA_Strategic_MissionAssigned><EA_Strategic_ShellLaunched>Strategic shell launched toward {0}. Estimated flight time: {1}.</EA_Strategic_ShellLaunched>
+  <EA_Strategic_NoCrewPosition>No free crew position can be reached.</EA_Strategic_NoCrewPosition><EA_Strategic_ForceOperate>Force operation of {0}</EA_Strategic_ForceOperate><EA_Strategic_InFlightInspect>Time to impact: {0}</EA_Strategic_InFlightInspect>
+  <EA_Strategic_CallCrew>Call full crew</EA_Strategic_CallCrew><EA_Strategic_CallCrewDesc>Force up to {0} nearest available colonists to occupy the artillery crew positions. Forced crew remain until the mission ends or the order is cancelled.</EA_Strategic_CallCrewDesc><EA_Strategic_CrewCalled>Crew ordered: {0}/{1}.</EA_Strategic_CrewCalled>
+  <EA_Strategic_ImpactLabel>Strategic artillery impact</EA_Strategic_ImpactLabel><EA_Strategic_LocalImpact>A strategic shell has struck {0}. The explosion has damaged the terrain and left a crater.</EA_Strategic_LocalImpact><EA_Strategic_MissLabel>Strategic artillery miss</EA_Strategic_MissLabel><EA_Strategic_MissText>The shell aimed at {0} missed the strategic target.</EA_Strategic_MissText>
+  <EA_Strategic_DestroyedLabel>Strategic target destroyed</EA_Strategic_DestroyedLabel><EA_Strategic_DestroyedText>{0} was destroyed by strategic bombardment. Its normal destruction effects and quest signals have been applied.</EA_Strategic_DestroyedText><EA_Strategic_DamagedLabel>Strategic target damaged</EA_Strategic_DamagedLabel><EA_Strategic_DamagedText>{0} suffered {1} strategic damage. Accumulated damage: {2}/{3}.</EA_Strategic_DamagedText>
+  <EA_Strategic_ResponseDetectedLabel>Artillery retaliation detected</EA_Strategic_ResponseDetectedLabel><EA_Strategic_ResponseDetectedText>{0} has traced the firing position and is preparing a retaliation force. Estimated arrival: {1}. Repeated bombardment strengthens this response instead of creating additional raids.</EA_Strategic_ResponseDetectedText>
+  <EA_Strategic_OldDamageAppliedLabel>Bombardment damage found</EA_Strategic_OldDamageAppliedLabel><EA_Strategic_OldDamageAppliedText>When the map at {0} was generated, damage from earlier strategic shelling appeared as explosions and craters.</EA_Strategic_OldDamageAppliedText>
+  <EA_Strategic_Timing>Distance: {0} tiles; full-crew preparation: {1}; flight: {2}</EA_Strategic_Timing>
+  <EA_Strategic_AutoReload>{0} is fetching a shell for {1}.</EA_Strategic_AutoReload>
+  <EA_Strategic_CrewCall_1>Hold that bearing!</EA_Strategic_CrewCall_1>
+  <EA_Strategic_CrewCall_2>Correction, two marks!</EA_Strategic_CrewCall_2>
+  <EA_Strategic_CrewCall_3>Check the charge!</EA_Strategic_CrewCall_3>
+  <EA_Strategic_CrewCall_4>Stand by to fire!</EA_Strategic_CrewCall_4>
+  <EA_Strategic_TacticalTarget>Tactical bombardment</EA_Strategic_TacticalTarget>
+  <EA_Strategic_TacticalTargetDesc>Select an impact point directly on the current map without opening the world map. Strategic minimum range does not apply.</EA_Strategic_TacticalTargetDesc>
+</LanguageData>

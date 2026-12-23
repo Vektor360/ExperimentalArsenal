@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_WeaponPanel_OpenDetailsTip>Открыть подробную информацию об оружии.</EA_WeaponPanel_OpenDetailsTip>
+  <EA_WeaponPanel_ReserveCompact>Запас: {0}</EA_WeaponPanel_ReserveCompact>
+  <EA_WeaponPanel_State>Состояние оружия</EA_WeaponPanel_State>
+  <EA_WeaponPanel_Magazine>Магазин</EA_WeaponPanel_Magazine>
+  <EA_WeaponPanel_Reserve>Переносимый запас / требуемый</EA_WeaponPanel_Reserve>
+  <EA_WeaponPanel_Mode>Режим</EA_WeaponPanel_Mode>
+  <EA_WeaponPanel_System>Состояние системы</EA_WeaponPanel_System>
+  <EA_WeaponPanel_Feature>Особая механика</EA_WeaponPanel_Feature>
+  <EA_WeaponPanel_Characteristics>Текущие характеристики</EA_WeaponPanel_Characteristics>
+  <EA_WeaponPanel_Ammunition>Боеприпас</EA_WeaponPanel_Ammunition>
+  <EA_WeaponPanel_Damage>Урон снаряда</EA_WeaponPanel_Damage>
+  <EA_WeaponPanel_ArmorPenetration>Бронепробитие</EA_WeaponPanel_ArmorPenetration>
+  <EA_WeaponPanel_StoppingPower>Останавливающая сила</EA_WeaponPanel_StoppingPower>
+  <EA_WeaponPanel_Range>Дальность</EA_WeaponPanel_Range>
+  <EA_WeaponPanel_Burst>Выстрелов в очереди</EA_WeaponPanel_Burst>
+  <EA_WeaponPanel_AimingTime>Время прицеливания</EA_WeaponPanel_AimingTime>
+  <EA_WeaponPanel_SecondsShort>с</EA_WeaponPanel_SecondsShort>
+  <EA_WeaponPanel_TargetDistance>Дистанция до цели</EA_WeaponPanel_TargetDistance>
+  <EA_WeaponPanel_BlastRadius>Радиус подрыва</EA_WeaponPanel_BlastRadius>
+  <EA_WeaponPanel_RoundsPerAttack>Боеприпасов за атаку</EA_WeaponPanel_RoundsPerAttack>
+  <EA_WeaponPanel_Acceleration>Разгон: {0} клетки</EA_WeaponPanel_Acceleration>
+  <EA_WeaponPanel_Heat>Нагрев: {0}/{1}</EA_WeaponPanel_Heat>
+  <EA_WeaponPanel_HeatState>Состояние ствольного блока</EA_WeaponPanel_HeatState>
+  <EA_WeaponPanel_Operator>Оператор</EA_WeaponPanel_Operator>
+  <EA_WeaponPanel_None>нет</EA_WeaponPanel_None>
+  <EA_WeaponPanel_Overheated>перегрет</EA_WeaponPanel_Overheated>
+  <EA_WeaponPanel_Operational>работоспособен</EA_WeaponPanel_Operational>
+  <EA_WeaponPanel_Emplacement>Стационарная оборонительная установка</EA_WeaponPanel_Emplacement>
+  <EA_WeaponPanel_StrategicArtillery>Сверхтяжёлая стратегическая артиллерия</EA_WeaponPanel_StrategicArtillery>
+  <EA_WeaponPanel_FireMissionActive>Огневое задание активно</EA_WeaponPanel_FireMissionActive>
+  <EA_WeaponPanel_FireMissionIdle>Огневое задание не назначено</EA_WeaponPanel_FireMissionIdle>
+  <EA_WeaponPanel_Preparation>Подготовка: {0}</EA_WeaponPanel_Preparation>
+  <EA_WeaponPanel_Crew>Расчёт</EA_WeaponPanel_Crew>
+  <EA_WeaponPanel_WorldRange>Дальность по мировой карте</EA_WeaponPanel_WorldRange>
+  <EA_WeaponPanel_ModeGuided>Корректируемый одиночный огонь</EA_WeaponPanel_ModeGuided>
+  <EA_WeaponPanel_GyrojetLive>{0} урона · {1} пробития</EA_WeaponPanel_GyrojetLive>
+  <EA_WeaponPanel_GyrojetOptimal>Оптимальная дистанция: 23–30 клеток</EA_WeaponPanel_GyrojetOptimal>
+  <EA_WeaponPanel_FeatureConventional>Физический боезапас</EA_WeaponPanel_FeatureConventional>
+  <EA_WeaponPanel_FeatureConventionalDesc>Оружие использует физические патроны, внутренний магазин и переносимый владельцем резерв. Пустой магазин требует перезарядки.</EA_WeaponPanel_FeatureConventionalDesc>
+  <EA_WeaponPanel_FeatureGyrojet>Ракетный разгон</EA_WeaponPanel_FeatureGyrojet>
+  <EA_WeaponPanel_FeatureGyrojetDesc>Микроракета набирает энергию после выхода из ствола. Урон и пробитие возрастают с пройденной дистанцией, поэтому оружие крайне слабо в упор.</EA_WeaponPanel_FeatureGyrojetDesc>
+  <EA_WeaponPanel_FeatureTround>Сменные траунды</EA_WeaponPanel_FeatureTround>
+  <EA_WeaponPanel_FeatureTroundDesc>Открытая камора принимает стандартные, бронебойные, дробовые и зажигательные треугольные патроны. Смена режима также меняет требуемый боеприпас.</EA_WeaponPanel_FeatureTroundDesc>
+  <EA_WeaponPanel_FeatureGuidance>Коррекция траектории</EA_WeaponPanel_FeatureGuidance>
+  <EA_WeaponPanel_FeatureGuidanceDesc>Оптическая система сопровождает цель, а пуля может один раз исправить небольшой промах. Дым и твёрдые препятствия мешают наведению.</EA_WeaponPanel_FeatureGuidanceDesc>
+  <EA_WeaponPanel_FeatureAirburst>Программируемый подрыв</EA_WeaponPanel_FeatureAirburst>
+  <EA_WeaponPanel_FeatureAirburstDesc>Дальномер программирует взрыватель перед выстрелом. Воздушный режим поражает цели за низкими укрытиями, контактный — одиночные цели и сооружения.</EA_WeaponPanel_FeatureAirburstDesc>
+  <EA_WeaponPanel_FeatureRotary>Газовый ротор и перегрев</EA_WeaponPanel_FeatureRotary>
+  <EA_WeaponPanel_FeatureRotaryDesc>Восьмиствольный блок постепенно раскручивается и ускоряет огонь. Продолжительная очередь накапливает тепло и может временно остановить установку.</EA_WeaponPanel_FeatureRotaryDesc>
+  <EA_WeaponPanel_FeatureStrategic>Межтайловое огневое задание</EA_WeaponPanel_FeatureStrategic>
+  <EA_WeaponPanel_FeatureStrategicDesc>Расчёт заряжает, наводит и готовит сверхтяжёлое орудие. Время подготовки и полёта растёт вместе с дистанцией. Попадание на тактической карте создаёт центральный взрыв, вторичные разрывы грунта и значительно более широкую разрушительную ударную волну; огонь рядом с союзниками и инфраструктурой чрезвычайно опасен.</EA_WeaponPanel_FeatureStrategicDesc>
+  <EA_WeaponPanel_ShockwaveRadius>Радиус ударной волны</EA_WeaponPanel_ShockwaveRadius>
+</LanguageData>

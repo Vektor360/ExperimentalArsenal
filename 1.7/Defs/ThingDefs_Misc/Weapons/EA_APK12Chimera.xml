@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>EA_Gun_APK12Chimera</defName>
+    <label>APK-12 "Chimera"</label>
+    <description>A programmable adaptive carbine whose optical analyzer configures each 12x45 mm projectile for the selected target. Its expanding configuration tears through unprotected tissue and stops a charge, while its hardened penetrator sacrifices damage for exceptional armor penetration. Automatic analysis adds a short delay and can be confused by smoke; either warhead can be selected manually for a faster firing solution.</description>
+    <graphicData>
+      <texPath>Things/Item/Equipment/WeaponRanged/EA_APK12Chimera</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.35</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponClasses><li>Ranged</li></weaponClasses>
+    <recipeMaker>
+      <researchPrerequisite>EA_ActiveAmmunition</researchPrerequisite>
+      <skillRequirements><Crafting>11</Crafting></skillRequirements>
+      <displayPriority>454</displayPriority>
+    </recipeMaker>
+    <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+    <statBases>
+      <WorkToMake>76000</WorkToMake>
+      <Mass>5.3</Mass>
+      <MarketValue>1280</MarketValue>
+      <AccuracyTouch>0.55</AccuracyTouch>
+      <AccuracyShort>0.79</AccuracyShort>
+      <AccuracyMedium>0.81</AccuracyMedium>
+      <AccuracyLong>0.57</AccuracyLong>
+      <RangedWeapon_Cooldown>2.0</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>55</Steel>
+      <Plasteel>20</Plasteel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>ExperimentalArsenal.Verb_ChimeraShoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>EA_Projectile_ChimeraExpanding</defaultProjectile>
+        <warmupTime>1.1</warmupTime>
+        <range>28.9</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+        <soundCast>Shot_AssaultRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>7</muzzleFlashScale>
+      </li>
+    </verbs>
+    <weaponTags>
+      <li>IndustrialGunAdvanced</li>
+      <li>AssaultRifle</li>
+    </weaponTags>
+    <tools>
+      <li><label>stock</label><capacities><li>Blunt</li></capacities><power>9</power><cooldownTime>2.1</cooldownTime></li>
+      <li><label>barrel shroud</label><capacities><li>Blunt</li><li>Poke</li></capacities><power>8</power><cooldownTime>2.1</cooldownTime></li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable"/>
+      <li><compClass>ExperimentalArsenal.CompEquippable_Chimera</compClass></li>
+      <li Class="CompProperties_Styleable"/>
+      <li Class="CompProperties_Art">
+        <nameMaker>NamerArtWeaponGun</nameMaker>
+        <descriptionMaker>ArtDescription_WeaponGun</descriptionMaker>
+        <minQualityForArtistic>Excellent</minQualityForArtistic>
+      </li>
+      <li><compClass>CompQuality</compClass></li>
+      <li Class="CompProperties_Biocodable"/>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_ChimeraExpanding</defName>
+    <label>12x45 mm adaptive expanding projectile</label>
+    <thingClass>ExperimentalArsenal.Projectile_ChimeraExpanding</thingClass>
+    <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.28</drawSize><color>(255,165,65)</color></graphicData>
+    <projectile><damageDef>Bullet</damageDef><damageAmountBase>15</damageAmountBase><armorPenetrationBase>0.14</armorPenetrationBase><stoppingPower>1.1</stoppingPower><speed>90</speed></projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>EA_Projectile_ChimeraPenetrator</defName>
+    <label>12x45 mm adaptive penetrator</label>
+    <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.24</drawSize><color>(175,215,235)</color></graphicData>
+    <projectile><damageDef>Bullet</damageDef><damageAmountBase>9</damageAmountBase><armorPenetrationBase>0.46</armorPenetrationBase><stoppingPower>0.25</stoppingPower><speed>105</speed></projectile>
+  </ThingDef>
+</Defs>

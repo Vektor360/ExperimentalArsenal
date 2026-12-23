@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods><li>Combat Extended</li></mods>
+    <match Class="PatchOperationSequence"><operations/></match>
+    <nomatch Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="EA_Gun_VillarPerosa"]/verbs/li/verbClass</xpath><value><verbClass>ExperimentalArsenal.Verb_ExperimentalAmmoShoot</verbClass></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_VillarPerosa"]</xpath><value><comps><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_765x20Automatic</ammoDef><magazineSize>50</magazineSize><reloadTicks>210</reloadTicks></li></comps></value></li>
+
+        <li Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="EA_Gun_PedersenDeviceRifle"]/verbs/li/verbClass</xpath><value><verbClass>ExperimentalArsenal.Verb_ExperimentalAmmoShoot</verbClass></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_PedersenDeviceRifle"]</xpath><value><comps><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_765x20Automatic</ammoDef><magazineSize>40</magazineSize><reloadTicks>180</reloadTicks></li></comps></value></li>
+
+        <li Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="EA_Gun_FedorovAvtomat"]/verbs/li/verbClass</xpath><value><verbClass>ExperimentalArsenal.Verb_ExperimentalAmmoShoot</verbClass></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_FedorovAvtomat"]</xpath><value><comps><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_65x50Rifle</ammoDef><magazineSize>25</magazineSize><reloadTicks>210</reloadTicks></li></comps></value></li>
+
+        <li Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="EA_Gun_HuotAutomaticRifle"]/verbs/li/verbClass</xpath><value><verbClass>ExperimentalArsenal.Verb_ExperimentalAmmoShoot</verbClass></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_HuotAutomaticRifle"]</xpath><value><comps><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_65x50Rifle</ammoDef><magazineSize>25</magazineSize><reloadTicks>270</reloadTicks></li></comps></value></li>
+
+        <li Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="EA_Gun_Burton"]/verbs/li/verbClass</xpath><value><verbClass>ExperimentalArsenal.Verb_ExperimentalAmmoShoot</verbClass></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_Burton"]</xpath><value><comps><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_65x50Rifle</ammoDef><magazineSize>40</magazineSize><reloadTicks>300</reloadTicks></li></comps></value></li>
+
+        <li Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="EA_Gun_Ribeyrolles"]/verbs/li/verbClass</xpath><value><verbClass>ExperimentalArsenal.Verb_ExperimentalAmmoShoot</verbClass></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_Ribeyrolles"]</xpath><value><comps><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_762x39Experimental</ammoDef><magazineSize>25</magazineSize><reloadTicks>210</reloadTicks></li></comps></value></li>
+
+        <li Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="EA_Gun_TKBTriple"]/verbs/li/verbClass</xpath><value><verbClass>ExperimentalArsenal.Verb_ExperimentalAmmoShoot</verbClass></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_TKBTriple"]</xpath><value><comps><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_762x39Experimental</ammoDef><magazineSize>45</magazineSize><reloadTicks>240</reloadTicks></li></comps></value></li>
+
+        <li Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="EA_Gun_TKB022PM"]/verbs/li/verbClass</xpath><value><verbClass>ExperimentalArsenal.Verb_ExperimentalAmmoShoot</verbClass></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_TKB022PM"]</xpath><value><comps><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_762x39Experimental</ammoDef><magazineSize>30</magazineSize><reloadTicks>195</reloadTicks></li></comps></value></li>
+
+        <li Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="EA_Gun_PancorJackhammer"]/verbs/li/verbClass</xpath><value><verbClass>ExperimentalArsenal.Verb_ExperimentalAmmoShoot</verbClass></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_PancorJackhammer"]</xpath><value><comps><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_12GaugeJackhammer</ammoDef><magazineSize>10</magazineSize><reloadTicks>240</reloadTicks></li></comps></value></li>
+
+        <li Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="EA_Gun_GyrojetCarbine"]/verbs/li/verbClass</xpath><value><verbClass>ExperimentalArsenal.Verb_ExperimentalAmmoShoot</verbClass></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_GyrojetCarbine"]</xpath><value><comps><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_13mmGyrojet</ammoDef><magazineSize>6</magazineSize><reloadTicks>180</reloadTicks></li></comps></value></li>
+
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_DardickTroundCarbine"]/comps</xpath><value><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_DardickStandard</ammoDef><alternateAmmoDefs><li>EA_Ammo_DardickArmorPiercing</li><li>EA_Ammo_DardickShot</li><li>EA_Ammo_DardickIncendiary</li></alternateAmmoDefs><magazineSize>15</magazineSize><reloadTicks>180</reloadTicks></li></value></li>
+
+        <li Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="EA_Gun_SteyrACR"]/verbs/li/verbClass</xpath><value><verbClass>ExperimentalArsenal.Verb_ExperimentalAmmoShoot</verbClass></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_SteyrACR"]</xpath><value><comps><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_556Flechette</ammoDef><magazineSize>24</magazineSize><reloadTicks>210</reloadTicks></li></comps></value></li>
+
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_PFV9Morpheus"]</xpath><value><comps><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_556Flechette</ammoDef><magazineSize>18</magazineSize><reloadTicks>216</reloadTicks></li></comps></value></li>
+
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_APK12Chimera"]/comps</xpath><value><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_12x45Adaptive</ammoDef><magazineSize>12</magazineSize><reloadTicks>240</reloadTicks></li></value></li>
+
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_AO63Rifle"]/comps</xpath><value><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_545x39Impulse</ammoDef><magazineSize>30</magazineSize><reloadTicks>210</reloadTicks></li></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_AN94Rifle"]/comps</xpath><value><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_545x39Impulse</ammoDef><magazineSize>30</magazineSize><reloadTicks>210</reloadTicks></li></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="EA_Gun_RPR6Pendulum"]/comps</xpath><value><li Class="ExperimentalArsenal.CompProperties_ExperimentalAmmo"><ammoDef>EA_Ammo_545x39Impulse</ammoDef><magazineSize>36</magazineSize><reloadTicks>270</reloadTicks></li></value></li>
+
+        <li Class="PatchOperationAttributeAdd">
+          <xpath>Defs/ThingDef[
+            defName="EA_Gun_VillarPerosa" or
+            defName="EA_Gun_PedersenDeviceRifle" or
+            defName="EA_Gun_FedorovAvtomat" or
+            defName="EA_Gun_HuotAutomaticRifle" or
+            defName="EA_Gun_Burton" or
+            defName="EA_Gun_Ribeyrolles" or
+            defName="EA_Gun_TKBTriple" or
+            defName="EA_Gun_TKB022PM" or
+            defName="EA_Gun_PancorJackhammer" or
+            defName="EA_Gun_GyrojetCarbine" or
+            defName="EA_Gun_SteyrACR" or
+            defName="EA_Gun_PFV9Morpheus"
+          ]/comps</xpath>
+          <attribute>Inherit</attribute>
+          <value>False</value>
+        </li>
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[
+            defName="EA_Gun_VillarPerosa" or
+            defName="EA_Gun_PedersenDeviceRifle" or
+            defName="EA_Gun_FedorovAvtomat" or
+            defName="EA_Gun_HuotAutomaticRifle" or
+            defName="EA_Gun_Burton" or
+            defName="EA_Gun_Ribeyrolles" or
+            defName="EA_Gun_TKBTriple" or
+            defName="EA_Gun_TKB022PM" or
+            defName="EA_Gun_PancorJackhammer" or
+            defName="EA_Gun_GyrojetCarbine" or
+            defName="EA_Gun_SteyrACR" or
+            defName="EA_Gun_PFV9Morpheus"
+          ]/comps</xpath>
+          <value>
+            <li Class="CompProperties_Forbiddable"/>
+            <li><compClass>ExperimentalArsenal.CompEquippable_ExperimentalAmmoBridge</compClass></li>
+            <li Class="CompProperties_Styleable"/>
+            <li Class="CompProperties_Art">
+              <nameMaker>NamerArtWeaponGun</nameMaker>
+              <descriptionMaker>ArtDescription_WeaponGun</descriptionMaker>
+              <minQualityForArtistic>Excellent</minQualityForArtistic>
+            </li>
+            <li><compClass>CompQuality</compClass></li>
+            <li Class="CompProperties_Biocodable"/>
+          </value>
+        </li>
+      </operations>
+    </nomatch>
+  </Operation>
+</Patch>

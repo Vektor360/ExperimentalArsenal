@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Dardick_ModeCommand>Траунд: {0}</EA_Dardick_ModeCommand>
+  <EA_Dardick_ModeDescription>Текущий боеприпас: {0}. Нажмите, чтобы переключиться на режим «{1}».</EA_Dardick_ModeDescription>
+  <EA_Dardick_CurrentMode>Заряженный траунд: {0}</EA_Dardick_CurrentMode>
+  <EA_Dardick_ModeStandard>обычный</EA_Dardick_ModeStandard>
+  <EA_Dardick_ModeAP>бронебойный</EA_Dardick_ModeAP>
+  <EA_Dardick_ModeShotgun>дробовой</EA_Dardick_ModeShotgun>
+  <EA_Dardick_ModeIncendiary>зажигательный</EA_Dardick_ModeIncendiary>
+</LanguageData>

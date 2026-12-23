@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Turret_BlackerBombard.label>бомбомёт Блэкера</EA_Turret_BlackerBombard.label>
+  <EA_Turret_BlackerBombard.description>Дешёвый обслуживаемый расчётом 29-мм штыревой бомбомёт. Тяжёлые оперённые бомбы летят по крутой траектории над невысокими препятствиями и разбрасывают осколки по большой площади, но примитивная установка медленно и неточно стреляет. Требует оператора и изготовленных бомб, но не электричества.</EA_Turret_BlackerBombard.description>
+  <EA_Gun_BlackerBombardTurret.label>бомбомёт Блэкера</EA_Gun_BlackerBombardTurret.label>
+  <EA_Gun_BlackerBombardTurret.description>Ручной 29-мм штыревой бомбомёт на простой обслуживаемой установке.</EA_Gun_BlackerBombardTurret.description>
+  <EA_Projectile_BlackerSpigotBomb.label>29-мм штыревая бомба</EA_Projectile_BlackerSpigotBomb.label>
+
+  <EA_Turret_SqueezeBore.label>2,8-см установка sPzB 41</EA_Turret_SqueezeBore.label>
+  <EA_Turret_SqueezeBore.description>Обслуживаемая расчётом противоброневая пушка с коническим стволом. Сужающийся канал разгоняет лёгкий подкалиберный сердечник до огромной скорости, обеспечивая исключительное пробитие на ближней и средней дистанции. Вдали снаряд быстро теряет энергию и после пробития оставляет лишь узкое ранение.</EA_Turret_SqueezeBore.description>
+  <EA_Gun_SqueezeBoreTurret.label>2,8-см коническая пушка sPzB 41</EA_Gun_SqueezeBoreTurret.label>
+  <EA_Gun_SqueezeBoreTurret.description>Компактная противоброневая пушка с коническим стволом, стреляющая высокоскоростными снарядами с тяжёлым сердечником.</EA_Gun_SqueezeBoreTurret.description>
+  <EA_Projectile_SqueezeBore.label>28-мм подкалиберный снаряд</EA_Projectile_SqueezeBore.label>
+
+  <EA_Turret_Ampulomet.label>ампуломётная установка</EA_Turret_Ampulomet.label>
+  <EA_Turret_Ampulomet.description>Обслуживаемая расчётом гладкоствольная установка для хрупких 125-мм химических ампул. Оператор может вести навесной огонь белым фосфором, создающим на пять секунд стойкую горящую зону, либо дымовыми ампулами. Загруженные ампулы могут взорваться при уничтожении установки.</EA_Turret_Ampulomet.description>
+  <EA_Gun_AmpulometTurret.label>125-мм ампуломёт</EA_Gun_AmpulometTurret.label>
+  <EA_Gun_AmpulometTurret.description>Гладкоствольный химический метатель с переключаемыми фосфорными и дымовыми боеприпасами.</EA_Gun_AmpulometTurret.description>
+  <EA_Projectile_AmpulometIncendiary.label>белофосфорная ампула</EA_Projectile_AmpulometIncendiary.label>
+  <EA_Projectile_AmpulometSmoke.label>дымовая химическая ампула</EA_Projectile_AmpulometSmoke.label>
+  <EA_WhitePhosphorusZone.label>зона горения белого фосфора</EA_WhitePhosphorusZone.label>
+</LanguageData>

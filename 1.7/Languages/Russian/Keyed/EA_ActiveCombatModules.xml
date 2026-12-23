@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Module_EMPDisabled>отключено ЭМИ</EA_Module_EMPDisabled>
+  <EA_Module_FeatureGeneric>автономный боевой модуль</EA_Module_FeatureGeneric><EA_Module_FeatureGenericDesc>Носимая система самостоятельно реагирует на боевую обстановку.</EA_Module_FeatureGenericDesc>
+  <EA_Module_FeatureObereg>активный перехват снарядов</EA_Module_FeatureObereg><EA_Module_FeatureOberegDesc>Радар обнаруживает вражеские гранаты, ракеты и взрывные снаряды, после чего расходует один перехватчик и преждевременно подрывает угрозу. Близкий взрыв всё ещё может быть опасен.</EA_Module_FeatureOberegDesc>
+  <EA_Module_FeatureArgus>интеллектуальное прикрытие флангов</EA_Module_FeatureArgus><EA_Module_FeatureArgusDesc>Плечевая турель остаётся на владельце. Она либо самостоятельно прикрывает боковые и задние направления, либо синхронизирует короткую очередь с основным оружием.</EA_Module_FeatureArgusDesc>
+  <EA_Module_FeatureZaslon>автоматический направленный щит</EA_Module_FeatureZaslon><EA_Module_FeatureZaslonDesc>Щит анализирует видимых стрелков и выбирает минимальный сектор 60°, 110° или 170°. Узкое поле экономит энергию, широкое защищает от перекрёстного огня, но быстрее истощается.</EA_Module_FeatureZaslonDesc>
+  <EA_Module_FeatureFeldsher>автономная экстренная помощь</EA_Module_FeatureFeldsher><EA_Module_FeatureFeldsherDesc>Медицинские манипуляторы дистанционно обрабатывают раны союзника, пока владелец продолжает бой. Два заряда могут стабилизировать упавшего владельца и погрузить его в защитный наркоз.</EA_Module_FeatureFeldsherDesc>
+  <EA_Obereg_ModeAutomatic>автоматический перехват</EA_Obereg_ModeAutomatic><EA_Obereg_Intercepted>ПЕРЕХВАТ</EA_Obereg_Intercepted>
+  <EA_Argus_ModeCommand>Режим «Аргуса»: {0}</EA_Argus_ModeCommand><EA_Argus_ModeCommandDesc>Переключить между охраной периметра, синхронным огнём и запретом огня.</EA_Argus_ModeCommandDesc>
+  <EA_Argus_ModePerimeter>охрана периметра</EA_Argus_ModePerimeter><EA_Argus_ModeSynchronized>синхронный огонь</EA_Argus_ModeSynchronized><EA_Argus_ModeHoldFire>огонь запрещён</EA_Argus_ModeHoldFire>
+  <EA_Zaslon_ModeCommand>Режим «Заслона»: {0}</EA_Zaslon_ModeCommand><EA_Zaslon_ModeCommandDesc>Выбрать автоматическое управление, фиксированный сектор или полное отключение щита.</EA_Zaslon_ModeCommandDesc>
+  <EA_Zaslon_ModeAutomatic>автоматический</EA_Zaslon_ModeAutomatic><EA_Zaslon_ModeNarrow>узкий</EA_Zaslon_ModeNarrow><EA_Zaslon_ModeStandard>обычный</EA_Zaslon_ModeStandard><EA_Zaslon_ModeWide>широкий</EA_Zaslon_ModeWide><EA_Zaslon_ModeDisabled>отключён</EA_Zaslon_ModeDisabled>
+  <EA_Feldsher_Ready>готов к помощи</EA_Feldsher_Ready><EA_Feldsher_Assisting>помощь: {0}</EA_Feldsher_Assisting><EA_Feldsher_SelfTreating>самостоятельная стабилизация</EA_Feldsher_SelfTreating>
+  <EA_Feldsher_EmergencyAid>Экстренная помощь «Фельдшер»</EA_Feldsher_EmergencyAid><EA_Feldsher_EmergencyAidDesc>Выбрать раненого союзника в пределах трёх клеток. Один заряд запустит автономное лечение, не мешающее владельцу двигаться и стрелять.</EA_Feldsher_EmergencyAidDesc><EA_Feldsher_Unavailable>Система занята или не имеет зарядов.</EA_Feldsher_Unavailable>
+  <EA_Feldsher_SelfStarted>СТАБИЛИЗАЦИЯ</EA_Feldsher_SelfStarted><EA_Feldsher_AidStarted>ЭКСТРЕННАЯ ПОМОЩЬ</EA_Feldsher_AidStarted>
+  <EA_Feldsher_SelfComplete>Комплекс «Фельдшер» стабилизировал {0} и ввёл защитный наркоз.</EA_Feldsher_SelfComplete><EA_Feldsher_AidComplete>{0}: экстренная помощь завершена с качеством {1}.</EA_Feldsher_AidComplete>
+  <EA_WeaponPanel_ActiveModule>Автономный наспинный модуль</EA_WeaponPanel_ActiveModule><EA_WeaponPanel_Charges>Заряды</EA_WeaponPanel_Charges><EA_WeaponPanel_Energy>Энергия</EA_WeaponPanel_Energy>
+  <EA_WeaponPanel_InterceptorCooldown>Готовность перехватчика</EA_WeaponPanel_InterceptorCooldown><EA_WeaponPanel_DetectionRadius>Радиус обнаружения</EA_WeaponPanel_DetectionRadius><EA_WeaponPanel_Ready>готов</EA_WeaponPanel_Ready>
+  <EA_WeaponPanel_Target>Текущая цель</EA_WeaponPanel_Target><EA_WeaponPanel_ShieldSector>Сектор щита</EA_WeaponPanel_ShieldSector><EA_WeaponPanel_DetectedThreats>Обнаружено стрелков</EA_WeaponPanel_DetectedThreats><EA_WeaponPanel_Patient>Пациент</EA_WeaponPanel_Patient><EA_WeaponPanel_Treatment>Лечение</EA_WeaponPanel_Treatment>
+  <EA_Feldsher_Approaching>подход к пациенту: {0}</EA_Feldsher_Approaching>
+  <EA_Feldsher_BreakConnection>Разорвать лечебное соединение</EA_Feldsher_BreakConnection>
+  <EA_Feldsher_BreakConnectionDesc>Отсоединить манипуляторы «Фельдшера» и снять запрет на выход из радиуса лечения.</EA_Feldsher_BreakConnectionDesc>
+  <EA_Feldsher_MovementLocked>Нельзя отойти от {0}: сначала разорвите лечебное соединение «Фельдшера».</EA_Feldsher_MovementLocked>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_AN94_ModeCommand>Fire mode: {0}</EA_AN94_ModeCommand>
+  <EA_AN94_ModeDescription>Current firing cycle: {0}. Click to switch to {1}. The six-round cycle retains the hyperfast opening pair, then slows down and increases recovery time.</EA_AN94_ModeDescription>
+  <EA_AN94_CurrentMode>AN-94 firing cycle: {0}</EA_AN94_CurrentMode>
+  <EA_AN94_ModeHyperburst>two-round hyperburst</EA_AN94_ModeHyperburst>
+  <EA_AN94_ModeAutomatic>six-round automatic</EA_AN94_ModeAutomatic>
+  <EA_RPR6_StabilityGizmo>Impulse stabilizer</EA_RPR6_StabilityGizmo>
+  <EA_RPR6_StabilityReady>Impulse stabilizer: ready</EA_RPR6_StabilityReady>
+  <EA_RPR6_StabilityRecovering>Impulse stabilizer: recovering ({0})</EA_RPR6_StabilityRecovering>
+</LanguageData>

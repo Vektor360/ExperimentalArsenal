@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <PawnKindDef ParentName="VillagerBase">
+    <defName>EA_VIK_Engineer</defName><label>MEC field engineer</label><defaultFactionDef>EA_VIKFaction</defaultFactionDef>
+    <combatPower>72</combatPower><itemQuality>Normal</itemQuality><isFighter>false</isFighter><weaponTags Inherit="False"><li>Gun</li></weaponTags><weaponMoney>250~500</weaponMoney>
+    <apparelMoney>550~900</apparelMoney><apparelAllowHeadgearChance>0.75</apparelAllowHeadgearChance>
+  </PawnKindDef>
+  <PawnKindDef ParentName="TraderBase">
+    <defName>EA_VIK_Quartermaster</defName><label>MEC contract quartermaster</label><defaultFactionDef>EA_VIKFaction</defaultFactionDef>
+    <combatPower>82</combatPower><weaponTags Inherit="False"><li>IndustrialGunAdvanced</li></weaponTags><weaponMoney>450~700</weaponMoney><apparelMoney>800~1300</apparelMoney>
+    <apparelRequired Inherit="False"><li>Apparel_Duster</li><li>Apparel_BowlerHat</li></apparelRequired>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GuardBase">
+    <defName>EA_VIK_Security</defName><label>MEC security contractor</label><defaultFactionDef>EA_VIKFaction</defaultFactionDef>
+    <combatPower>115</combatPower><itemQuality>Normal</itemQuality><gearHealthRange>0.85~1</gearHealthRange>
+    <weaponTags Inherit="False"><li>IndustrialGunAdvanced</li></weaponTags><weaponMoney>500~900</weaponMoney><apparelMoney>900~1400</apparelMoney>
+    <apparelRequired Inherit="False"><li>Apparel_FlakVest</li><li>Apparel_SimpleHelmet</li></apparelRequired>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GuardBase">
+    <defName>EA_VIK_HeavySecurity</defName><label>MEC armored contractor</label><defaultFactionDef>EA_VIKFaction</defaultFactionDef>
+    <combatPower>190</combatPower><itemQuality>Good</itemQuality><gearHealthRange>0.9~1</gearHealthRange>
+    <weaponTags Inherit="False"><li>IndustrialGunAdvanced</li></weaponTags><weaponMoney>850~1400</weaponMoney><apparelMoney>1800~3000</apparelMoney>
+    <apparelRequired Inherit="False"><li>Apparel_PowerArmor</li><li>Apparel_PowerArmorHelmet</li></apparelRequired>
+  </PawnKindDef>
+  <PawnKindDef ParentName="CouncilmanBase">
+    <defName>EA_VIK_SectorDirector</defName><label>MEC sector director</label><defaultFactionDef>EA_VIKFaction</defaultFactionDef>
+    <weaponTags Inherit="False"><li>IndustrialGunAdvanced</li></weaponTags><weaponMoney>450~800</weaponMoney><apparelRequired Inherit="False"><li>Apparel_Duster</li><li>Apparel_BowlerHat</li></apparelRequired>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="BaseMechanoidKind"><defName>EA_VIK_LogisticsDrone</defName><label>MEC Bison logistics drone</label><race>EA_Drone_VIKCaravanBison</race><defaultFactionDef>EA_VIKFaction</defaultFactionDef><combatPower>70</combatPower>
+    <modExtensions><li Class="ExperimentalArsenal.VIKAutonomousDroneExtension"><startingPrograms><li>EA_DroneProgram_VIKHeavyLogistics</li></startingPrograms></li></modExtensions>
+    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Fleet/Caravan</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.62</drawSize><shadowData><volume>(1.10,0.72,0.45)</volume></shadowData></bodyGraphicData></li></lifeStages>
+  </PawnKindDef>
+  <PawnKindDef ParentName="BaseMechanoidKind"><defName>EA_VIK_EngineeringDrone</defName><label>MEC Atlas engineering drone</label><race>EA_Drone_MediumAtlas</race><defaultFactionDef>EA_VIKFaction</defaultFactionDef><combatPower>82</combatPower>
+    <modExtensions><li Class="ExperimentalArsenal.VIKAutonomousDroneExtension"><startingPrograms><li>EA_DroneProgram_VIKIndustrialCoordinator</li></startingPrograms></li></modExtensions>
+    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Fleet/ServiceAtlas</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.58</drawSize><shadowData><volume>(0.95,0.82,0.50)</volume></shadowData></bodyGraphicData></li></lifeStages>
+  </PawnKindDef>
+  <PawnKindDef ParentName="BaseMechanoidKind"><defName>EA_VIK_CombatDrone</defName><label>MEC Bastion combat drone</label><race>EA_Drone_MediumBastion</race><defaultFactionDef>EA_VIKFaction</defaultFactionDef><combatPower>175</combatPower>
+    <modExtensions><li Class="ExperimentalArsenal.VIKAutonomousDroneExtension"><startingPrograms><li>EA_DroneProgram_VIKCerberus</li></startingPrograms></li></modExtensions>
+    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Fleet/ServiceBastion</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.66</drawSize><shadowData><volume>(1.12,0.76,0.48)</volume></shadowData></bodyGraphicData></li></lifeStages>
+  </PawnKindDef>
+  <PawnKindDef ParentName="BaseMechanoidKind"><defName>EA_VIK_DefenseDrone</defName><label>MEC Beacon defense drone</label><race>EA_Drone_MediumBeacon</race><defaultFactionDef>EA_VIKFaction</defaultFactionDef><combatPower>105</combatPower>
+    <modExtensions><li Class="ExperimentalArsenal.VIKAutonomousDroneExtension"><startingPrograms><li>EA_DroneProgram_VIKUmbrellaDefense</li></startingPrograms></li></modExtensions>
+    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Fleet/ServiceBeacon</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.68</drawSize><shadowData><volume>(1.08,0.86,0.50)</volume></shadowData></bodyGraphicData></li></lifeStages>
+  </PawnKindDef>
+</Defs>

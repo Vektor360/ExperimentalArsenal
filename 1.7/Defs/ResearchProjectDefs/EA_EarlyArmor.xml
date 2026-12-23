@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>EA_TrenchArmor</defName>
+    <label>Trench armor</label>
+    <description>Forge the heavy Brewster breastplate and separate helmet at a smithy. The First World War prototype trades mobility for protection.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>EA_ExperimentalWeapons</tab>
+    <prerequisites>
+      <li>PlateArmor</li>
+    </prerequisites>
+    <researchViewX>1</researchViewX>
+    <researchViewY>3.7</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>EA_AssaultArmor</defName>
+    <label>Assault armor</label>
+    <description>Produce the Soviet SN-42 breastplate and the American T62E1 experimental vest at a machining table. These Second World War designs reduce weight for mobile infantry.</description>
+    <baseCost>800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>EA_ExperimentalWeapons</tab>
+    <prerequisites>
+      <li>EA_TrenchArmor</li>
+      <li>Machining</li>
+    </prerequisites>
+    <researchViewX>3</researchViewX>
+    <researchViewY>3.7</researchViewY>
+  </ResearchProjectDef>
+</Defs>

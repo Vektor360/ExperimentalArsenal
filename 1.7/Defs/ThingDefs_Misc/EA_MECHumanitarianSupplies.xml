@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="MealBaseIngredientless">
+    <defName>EA_MECEmergencyConcentrate</defName>
+    <label>MEC emergency nutrient concentrate</label>
+    <description>A dense, shelf-stable block of protein, carbohydrates and micronutrients issued by the Military Engineering Coalition during food emergencies. Efficient and nearly indestructible, but profoundly joyless to eat.</description>
+    <graphicData><texPath>Things/Item/MEC/Humanitarian/EA_MECEmergencyConcentrate</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.72</drawSize></graphicData>
+    <stackLimit>40</stackLimit>
+    <statBases><MarketValue>8</MarketValue><Mass>0.16</Mass><DeteriorationRate>0.15</DeteriorationRate><Nutrition>0.60</Nutrition></statBases>
+    <ingestible><preferability>MealAwful</preferability><ateEvent>AteNutrientPaste</ateEvent><ingestEffect>EatVegetarian</ingestEffect><ingestSound>Meal_Eat</ingestSound><optimalityOffsetFeedingAnimals>-70</optimalityOffsetFeedingAnimals></ingestible>
+    <tradeability>None</tradeability>
+  </ThingDef>
+
+  <ThingDef ParentName="MealBaseIngredientless">
+    <defName>EA_MECFieldRation</defName>
+    <label>MEC field ration</label>
+    <description>A compact, durable field meal issued to Coalition personnel. It is nutritionally complete, does not rot and is considerably more tolerable than emergency concentrate.</description>
+    <graphicData><texPath>Things/Item/MEC/Humanitarian/EA_MECFieldRation</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.78</drawSize></graphicData>
+    <stackLimit>30</stackLimit>
+    <statBases><MarketValue>21</MarketValue><Mass>0.27</Mass><DeteriorationRate>0.20</DeteriorationRate><Nutrition>0.90</Nutrition></statBases>
+    <ingestible><preferability>MealSimple</preferability><ingestEffect>EatVegetarian</ingestEffect><ingestSound>Meal_Eat</ingestSound><optimalityOffsetHumanlikes>-3</optimalityOffsetHumanlikes><optimalityOffsetFeedingAnimals>-100</optimalityOffsetFeedingAnimals></ingestible>
+    <tradeability>None</tradeability>
+  </ThingDef>
+
+  <ThingDef ParentName="MealBaseIngredientless">
+    <defName>EA_MECRecoveryRation</defName>
+    <label>MEC recovery ration</label>
+    <description>A specialized medical ration containing easily absorbed nutrients, electrolytes and controlled stimulants. It supports recovery after blood loss and major trauma without replacing proper treatment.</description>
+    <graphicData><texPath>Things/Item/MEC/Humanitarian/EA_MECRecoveryRation</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize></graphicData>
+    <stackLimit>20</stackLimit>
+    <statBases><MarketValue>34</MarketValue><Mass>0.32</Mass><DeteriorationRate>0.35</DeteriorationRate><Nutrition>0.90</Nutrition></statBases>
+    <ingestible>
+      <preferability>MealFine</preferability><ingestEffect>EatVegetarian</ingestEffect><ingestSound>Meal_Eat</ingestSound><optimalityOffsetFeedingAnimals>-100</optimalityOffsetFeedingAnimals>
+      <outcomeDoers><li Class="IngestionOutcomeDoer_GiveHediff"><hediffDef>EA_MECRecoveryNutrition</hediffDef><severity>1</severity></li></outcomeDoers>
+    </ingestible>
+    <tradeability>None</tradeability>
+  </ThingDef>
+
+  <ThingDef ParentName="MedicineBase">
+    <defName>EA_MECDressingPack</defName>
+    <label>MEC dressing pack</label>
+    <description>A sealed packet of sterile dressings, coagulants and simple wound closures. Intended for mass emergency aid, it is reliable for first aid but unsuitable for delicate surgery.</description>
+    <graphicData><texPath>Things/Item/MEC/Humanitarian/EA_MECDressingPack</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.76</drawSize></graphicData>
+    <stackLimit>40</stackLimit><techLevel>Industrial</techLevel><tradeability>None</tradeability>
+    <statBases><MarketValue>8</MarketValue><Mass>0.22</Mass><Flammability>0.7</Flammability><MedicalPotency>0.75</MedicalPotency><MedicalQualityMax>0.78</MedicalQualityMax><DeteriorationRate>2</DeteriorationRate></statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="MedicineBase">
+    <defName>EA_MECFieldMedicine</defName>
+    <label>MEC field medical kit</label>
+    <description>A compact Coalition medical kit with sterile instruments, diagnostic ampoules and industrial pharmaceuticals. Slightly more effective than standard industrial medicine.</description>
+    <graphicData><texPath>Things/Item/MEC/Humanitarian/EA_MECFieldMedicine</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize></graphicData>
+    <stackLimit>25</stackLimit><techLevel>Industrial</techLevel><tradeability>None</tradeability>
+    <statBases><MarketValue>24</MarketValue><Mass>0.42</Mass><Flammability>0.6</Flammability><MedicalPotency>1.12</MedicalPotency><MedicalQualityMax>1.08</MedicalQualityMax><DeteriorationRate>1.5</DeteriorationRate></statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="MedicineBase">
+    <defName>EA_MECTraumaKit</defName>
+    <label>MEC trauma stabilization kit</label>
+    <description>An advanced single-use trauma kit with rapid coagulants, compact diagnostics and reinforced wound closures. Extremely effective for stabilizing severe injuries, though still inferior to glitterworld medicine for reconstructive procedures.</description>
+    <graphicData><texPath>Things/Item/MEC/Humanitarian/EA_MECTraumaKit</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.84</drawSize></graphicData>
+    <stackLimit>10</stackLimit><techLevel>Spacer</techLevel><tradeability>None</tradeability>
+    <statBases><MarketValue>44</MarketValue><Mass>0.55</Mass><Flammability>0.5</Flammability><MedicalPotency>1.42</MedicalPotency><MedicalQualityMax>1.22</MedicalQualityMax><DeteriorationRate>1</DeteriorationRate></statBases>
+  </ThingDef>
+</Defs>

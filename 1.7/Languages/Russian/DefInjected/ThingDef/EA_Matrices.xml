@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EA_DroneProgramModule_Vulcan.label>большая матрица «Вулкан»</EA_DroneProgramModule_Vulcan.label>
+  <EA_DroneProgramModule_Vulcan.description>Включите плавку. Каждые 2500 тиков перерабатывает один кусок шлака в 12 стали.</EA_DroneProgramModule_Vulcan.description>
+  <EA_DroneProgramModule_Smith.label>большая матрица «Кузнец»</EA_DroneProgramModule_Smith.label>
+  <EA_DroneProgramModule_Smith.description>Производственная очередь для компонентов, медикаментов и электроники. Берёт ресурсы в радиусе 5 клеток.</EA_DroneProgramModule_Smith.description>
+  <EA_DroneProgramModule_Driller.label>большая матрица «Землекоп»</EA_DroneProgramModule_Driller.label>
+  <EA_DroneProgramModule_Driller.description>Бурит открытую глубокую залежь под дроном. Для работы остановите дрон и включите бур.</EA_DroneProgramModule_Driller.description>
+  <EA_DroneProgramModule_Demeter.label>большая матрица «Деметра»</EA_DroneProgramModule_Demeter.label>
+  <EA_DroneProgramModule_Demeter.description>Посев, сбор урожая, перенос и ускорение роста культур в радиусе 6 клеток.</EA_DroneProgramModule_Demeter.description>
+  <EA_DroneProgramModule_Thunder.label>большая матрица «Гром»</EA_DroneProgramModule_Thunder.label>
+  <EA_DroneProgramModule_Thunder.description>Огонь по указанной клетке на дальность до 60 клеток. Расходует один фугасный снаряд поблизости.</EA_DroneProgramModule_Thunder.description>
+  <EA_DroneProgramModule_Fortress.label>большая матрица «Крепость»</EA_DroneProgramModule_Fortress.label>
+  <EA_DroneProgramModule_Fortress.description>Перехват снарядов и ослабление попаданий пуль в союзников в радиусе 8 клеток.</EA_DroneProgramModule_Fortress.description>
+  <EA_DroneProgramModule_Predator.label>большая матрица «Хищник»</EA_DroneProgramModule_Predator.label>
+  <EA_DroneProgramModule_Predator.description>Преследует опасные цели. Переключается между штурмовым оружием и огневой поддержкой.</EA_DroneProgramModule_Predator.description>
+  <EA_DroneProgramModule_Swarm.label>большая матрица «Рой»</EA_DroneProgramModule_Swarm.label>
+  <EA_DroneProgramModule_Swarm.description>Четыре боевых микродрона. Запустите сборку рядом со сталью и компонентами.</EA_DroneProgramModule_Swarm.description>
+  <EA_DroneProgramModule_Hippocrates.label>большая матрица «Гиппократ»</EA_DroneProgramModule_Hippocrates.label>
+  <EA_DroneProgramModule_Hippocrates.description>Обработка ран и спасение. Медикаменты поблизости повышают качество помощи.</EA_DroneProgramModule_Hippocrates.description>
+  <EA_DroneProgramModule_Rescuer.label>большая матрица «Спасатель»</EA_DroneProgramModule_Rescuer.label>
+  <EA_DroneProgramModule_Rescuer.description>Эвакуация, тушение, строительство и восстановление повреждённых зданий.</EA_DroneProgramModule_Rescuer.description>
+  <EA_DroneProgramModule_Convoy.label>большая матрица «Караван»</EA_DroneProgramModule_Convoy.label>
+  <EA_DroneProgramModule_Convoy.description>Грузоподъёмность +300 кг. Холодильник замедляет порчу продуктов в инвентаре.</EA_DroneProgramModule_Convoy.description>
+  <EA_DroneProgramModule_Mechanic.label>большая матрица «Механик»</EA_DroneProgramModule_Mechanic.label>
+  <EA_DroneProgramModule_Mechanic.description>Лечит повреждения механизмов. Для восстановления периферийной детали расходует компонент.</EA_DroneProgramModule_Mechanic.description>
+  <EA_DroneProgramModule_Factory.label>сверхбольшая матрица «Фабрика»</EA_DroneProgramModule_Factory.label>
+  <EA_DroneProgramModule_Factory.description>Три параллельные производственные очереди, включая малые корпуса. Требуются материалы рядом.</EA_DroneProgramModule_Factory.description>
+  <EA_DroneProgramModule_Bastion.label>сверхбольшая матрица «Бастион»</EA_DroneProgramModule_Bastion.label>
+  <EA_DroneProgramModule_Bastion.description>После развёртывания включает четыре сектора автоматического огня, щит и перехват.</EA_DroneProgramModule_Bastion.description>
+  <EA_DroneProgramModule_Hive.label>сверхбольшая матрица «Улей»</EA_DroneProgramModule_Hive.label>
+  <EA_DroneProgramModule_Hive.description>До 12 микродронов пяти специализаций. Выберите роль для новых машин.</EA_DroneProgramModule_Hive.description>
+  <EA_DroneProgramModule_Hospital.label>сверхбольшая матрица «Лазарет»</EA_DroneProgramModule_Hospital.label>
+  <EA_DroneProgramModule_Hospital.description>За цикл оказывает помощь четырём пациентам поблизости. Автоматическая эвакуация раненых.</EA_DroneProgramModule_Hospital.description>
+  <EA_DroneProgramModule_Colony.label>сверхбольшая матрица «Колонизатор»</EA_DroneProgramModule_Colony.label>
+  <EA_DroneProgramModule_Colony.description>Передаёт энергию аккумуляторам и дронам, даёт связь, тушит пожары и строит.</EA_DroneProgramModule_Colony.description>
+  <EA_DroneProgramModule_Quarry.label>сверхбольшая матрица «Карьер»</EA_DroneProgramModule_Quarry.label>
+  <EA_DroneProgramModule_Quarry.description>Разведка и добыча до трёх открытых глубоких залежей одновременно в радиусе 5 клеток.</EA_DroneProgramModule_Quarry.description>
+  <EA_DroneProgramModule_Citadel.label>сверхбольшая матрица «Цитадель»</EA_DroneProgramModule_Citadel.label>
+  <EA_DroneProgramModule_Citadel.description>Даёт центру 4 дополнительные единицы управления, расширяет связь и назначает цели.</EA_DroneProgramModule_Citadel.description>
+  <EA_DroneProgramModule_Armory.label>сверхбольшая матрица «Арсенал»</EA_DroneProgramModule_Armory.label>
+  <EA_DroneProgramModule_Armory.description>Переключение вооружения между штурмовым, тяжёлым и шестиствольным режимом поддержки с боезапасом.</EA_DroneProgramModule_Armory.description>
+  <EA_DroneProgramModule_VIKAntHill.label>ВИК · малая матрица «Муравейник»</EA_DroneProgramModule_VIKAntHill.label>
+  <EA_DroneProgramModule_VIKAntHill.description>Перенос, уборка и тушение пожаров.</EA_DroneProgramModule_VIKAntHill.description>
+  <EA_DroneProgramModule_VIKMaster.label>ВИК · малая матрица «Мастер»</EA_DroneProgramModule_VIKMaster.label>
+  <EA_DroneProgramModule_VIKMaster.description>Строительство и ремесло 12.</EA_DroneProgramModule_VIKMaster.description>
+  <EA_DroneProgramModule_VIKGeologist.label>ВИК · малая матрица «Геолог»</EA_DroneProgramModule_VIKGeologist.label>
+  <EA_DroneProgramModule_VIKGeologist.description>Горное дело 14 и поиск подземных ресурсов.</EA_DroneProgramModule_VIKGeologist.description>
+  <EA_DroneProgramModule_VIKGardener.label>ВИК · малая матрица «Садовник»</EA_DroneProgramModule_VIKGardener.label>
+  <EA_DroneProgramModule_VIKGardener.description>Растениеводство 14 и повышенная урожайность.</EA_DroneProgramModule_VIKGardener.description>
+  <EA_DroneProgramModule_VIKMarksman.label>ВИК · малая матрица «Стрелок»</EA_DroneProgramModule_VIKMarksman.label>
+  <EA_DroneProgramModule_VIKMarksman.description>Стрельба 13 и выбор опасных целей.</EA_DroneProgramModule_VIKMarksman.description>
+  <EA_DroneProgramModule_VIKOrderly.label>ВИК · малая матрица «Санитар»</EA_DroneProgramModule_VIKOrderly.label>
+  <EA_DroneProgramModule_VIKOrderly.description>Медицина 12, лечение и эвакуация.</EA_DroneProgramModule_VIKOrderly.description>
+  <EA_DroneProgramModule_VIKCapacitor.label>ВИК · малая матрица «Конденсатор»</EA_DroneProgramModule_VIKCapacitor.label>
+  <EA_DroneProgramModule_VIKCapacitor.description>Дополнительный энергетический буфер 60%.</EA_DroneProgramModule_VIKCapacitor.description>
+  <EA_DroneProgramModule_VIKEconomy.label>ВИК · малая матрица «Экономайзер»</EA_DroneProgramModule_VIKEconomy.label>
+  <EA_DroneProgramModule_VIKEconomy.description>Сокращает базовый расход энергии на 35%.</EA_DroneProgramModule_VIKEconomy.description>
+  <EA_DroneProgramModule_VIKFalcon.label>ВИК · малая матрица «Сокол»</EA_DroneProgramModule_VIKFalcon.label>
+  <EA_DroneProgramModule_VIKFalcon.description>Улучшает точность и обнаружение целей.</EA_DroneProgramModule_VIKFalcon.description>
+  <EA_DroneProgramModule_VIKRegen.label>ВИК · малая матрица «Регенератор»</EA_DroneProgramModule_VIKRegen.label>
+  <EA_DroneProgramModule_VIKRegen.description>Восстанавливает корпус за счёт энергии.</EA_DroneProgramModule_VIKRegen.description>
+  <EA_DroneProgramModule_VIKBoost.label>ВИК · малая матрица «Форсаж»</EA_DroneProgramModule_VIKBoost.label>
+  <EA_DroneProgramModule_VIKBoost.description>Движение быстрее на 40%, расход энергии повышен.</EA_DroneProgramModule_VIKBoost.description>
+  <EA_DroneProgramModule_VIKReserve.label>ВИК · малая матрица «Резерв»</EA_DroneProgramModule_VIKReserve.label>
+  <EA_DroneProgramModule_VIKReserve.description>Аварийный заряд. Снова доступен после полной зарядки.</EA_DroneProgramModule_VIKReserve.description>
+  <EA_DroneProgramModule_VIKChameleon.label>ВИК · средняя матрица «Хамелеон»</EA_DroneProgramModule_VIKChameleon.label>
+  <EA_DroneProgramModule_VIKChameleon.description>Повторные удары одного типа наносят меньше урона.</EA_DroneProgramModule_VIKChameleon.description>
+  <EA_DroneProgramModule_VIKParasite.label>ВИК · средняя матрица «Паразит»</EA_DroneProgramModule_VIKParasite.label>
+  <EA_DroneProgramModule_VIKParasite.description>На 1800 тиков перенаправляет атаки вражеского механоида на его союзников.</EA_DroneProgramModule_VIKParasite.description>
+  <EA_DroneProgramModule_VIKSymbiont.label>ВИК · средняя матрица «Симбионт»</EA_DroneProgramModule_VIKSymbiont.label>
+  <EA_DroneProgramModule_VIKSymbiont.description>Связь с союзным дроном. Обмен зарядом и функциями малых модулей.</EA_DroneProgramModule_VIKSymbiont.description>
+  <EA_DroneProgramModule_VIKPhoenix.label>ВИК · средняя матрица «Феникс»</EA_DroneProgramModule_VIKPhoenix.label>
+  <EA_DroneProgramModule_VIKPhoenix.description>Однократно предотвращает критическое разрушение, восстанавливает корпус и сгорает.</EA_DroneProgramModule_VIKPhoenix.description>
+  <EA_DroneProgramModule_VIKGravity.label>ВИК · средняя матрица «Гравитон»</EA_DroneProgramModule_VIKGravity.label>
+  <EA_DroneProgramModule_VIKGravity.description>Притягивает существо или предмет на расстоянии до 16 клеток.</EA_DroneProgramModule_VIKGravity.description>
+  <EA_DroneProgramModule_VIKSentinel.label>ВИК · средняя матрица «Страж»</EA_DroneProgramModule_VIKSentinel.label>
+  <EA_DroneProgramModule_VIKSentinel.description>Следует за выбранным союзником, перехватывает угрозы.</EA_DroneProgramModule_VIKSentinel.description>
+  <EA_DroneProgramModule_VIKMole.label>ВИК · средняя матрица «Крот»</EA_DroneProgramModule_VIKMole.label>
+  <EA_DroneProgramModule_VIKMole.description>Подземный переход через препятствия до 18 клеток.</EA_DroneProgramModule_VIKMole.description>
+  <EA_DroneProgramModule_VIKMirror.label>ВИК · средняя матрица «Зеркало»</EA_DroneProgramModule_VIKMirror.label>
+  <EA_DroneProgramModule_VIKMirror.description>Создаёт две кратковременные цели-приманки.</EA_DroneProgramModule_VIKMirror.description>
+  <EA_DroneProgramModule_VIKNemesis.label>ВИК · большая матрица «Немезида»</EA_DroneProgramModule_VIKNemesis.label>
+  <EA_DroneProgramModule_VIKNemesis.description>Анализ опасных целей и усиление точности дружественных дронов.</EA_DroneProgramModule_VIKNemesis.description>
+  <EA_DroneProgramModule_VIKReplica.label>ВИК · большая матрица «Репликатор»</EA_DroneProgramModule_VIKReplica.label>
+  <EA_DroneProgramModule_VIKReplica.description>Копирует функции малого или среднего модуля соседней машины на 6000 тиков.</EA_DroneProgramModule_VIKReplica.description>
+  <EA_DroneProgramModule_VIKPandora.label>ВИК · большая матрица «Пандора»</EA_DroneProgramModule_VIKPandora.label>
+  <EA_DroneProgramModule_VIKPandora.description>Извлекает боевой профиль из останков чужого механоида.</EA_DroneProgramModule_VIKPandora.description>
+  <EA_DroneProgramModule_VIKAtlas.label>ВИК · большая матрица «Атлант»</EA_DroneProgramModule_VIKAtlas.label>
+  <EA_DroneProgramModule_VIKAtlas.description>Переброска предмета или дрона ко второму «Атланту» на карте.</EA_DroneProgramModule_VIKAtlas.description>
+  <EA_DroneProgramModule_VIKForge.label>ВИК · большая матрица «Гефест»</EA_DroneProgramModule_VIKForge.label>
+  <EA_DroneProgramModule_VIKForge.description>Производство компонентов и восстановление утраченных деталей механизмов.</EA_DroneProgramModule_VIKForge.description>
+  <EA_DroneProgramModule_VIKAngel.label>ВИК · большая матрица «Архангел»</EA_DroneProgramModule_VIKAngel.label>
+  <EA_DroneProgramModule_VIKAngel.description>Защитное поле, перехват, экстренное лечение и эвакуация.</EA_DroneProgramModule_VIKAngel.description>
+  <EA_DroneProgramModule_VIKOverlord.label>ВИК · большая матрица «Повелитель»</EA_DroneProgramModule_VIKOverlord.label>
+  <EA_DroneProgramModule_VIKOverlord.description>Координация до восьми микродронов.</EA_DroneProgramModule_VIKOverlord.description>
+  <EA_DroneProgramModule_VIKAbsorb.label>ВИК · большая матрица «Поглотитель»</EA_DroneProgramModule_VIKAbsorb.label>
+  <EA_DroneProgramModule_VIKAbsorb.description>Извлечение энергии из аккумуляторов и зарядка соседних дронов.</EA_DroneProgramModule_VIKAbsorb.description>
+  <EA_DroneProgramModule_VIKGenesis.label>ВИК · сверхбольшая матрица «Генезис»</EA_DroneProgramModule_VIKGenesis.label>
+  <EA_DroneProgramModule_VIKGenesis.description>Добыча, производство компонентов и автоматическая сборка малых корпусов.</EA_DroneProgramModule_VIKGenesis.description>
+  <EA_DroneProgramModule_VIKLegion.label>ВИК · сверхбольшая матрица «Легион»</EA_DroneProgramModule_VIKLegion.label>
+  <EA_DroneProgramModule_VIKLegion.description>До 24 микродронов с общей системой целеуказания и пополнением потерь.</EA_DroneProgramModule_VIKLegion.description>
+  <EA_DroneProgramModule_VIKOmni.label>ВИК · сверхбольшая матрица «Омниссия»</EA_DroneProgramModule_VIKOmni.label>
+  <EA_DroneProgramModule_VIKOmni.description>Обучается при работе и повышает навыки установленных программ. Опыт хранится в корпусе.</EA_DroneProgramModule_VIKOmni.description>
+  <EA_DroneProgramModule_VIKCreator.label>ВИК · сверхбольшая матрица «Демиург»</EA_DroneProgramModule_VIKCreator.label>
+  <EA_DroneProgramModule_VIKCreator.description>Собирает профиль из трёх изученных функций на основе доступных программных модулей.</EA_DroneProgramModule_VIKCreator.description>
+  <EA_Drone_Micro.label>микродрон</EA_Drone_Micro.label>
+</LanguageData>

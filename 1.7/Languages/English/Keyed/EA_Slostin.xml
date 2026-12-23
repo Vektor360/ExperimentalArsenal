@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Slostin_HeatInspect>Barrel-block heat: {0}/{1}</EA_Slostin_HeatInspect>
+  <EA_Slostin_HeatGizmo>barrel-block heat</EA_Slostin_HeatGizmo>
+  <EA_Slostin_ModeCommand>Fire mode: {0}</EA_Slostin_ModeCommand>
+  <EA_Slostin_ModeControlled>controlled burst</EA_Slostin_ModeControlled>
+  <EA_Slostin_ModeSuppression>suppression</EA_Slostin_ModeSuppression>
+  <EA_Slostin_ModeControlledDesc>Fire an eight-round controlled burst. Every attack begins at low speed and accelerates, limiting heat at the cost of sustained fire.</EA_Slostin_ModeControlledDesc>
+  <EA_Slostin_ModeSuppressionDesc>Hold the trigger while enemies remain in range. The gun reacquires targets and continues firing until it overheats, runs out of ammunition or finds no valid target.</EA_Slostin_ModeSuppressionDesc>
+</LanguageData>

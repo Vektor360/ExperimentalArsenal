@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_MECEmergencyConcentrate.label>аварийный пищевой концентрат ВИК</EA_MECEmergencyConcentrate.label>
+  <EA_MECEmergencyConcentrate.description>Плотный и долго хранящийся блок белков, углеводов и микроэлементов, выдаваемый Военно-инженерной коалицией при продовольственных кризисах. Эффективен и почти неуязвим для времени, но совершенно безрадостен на вкус.</EA_MECEmergencyConcentrate.description>
+  <EA_MECFieldRation.label>полевой рацион ВИК</EA_MECFieldRation.label>
+  <EA_MECFieldRation.description>Компактный и прочный полевой рацион сотрудников Коалиции. Полноценен, не портится и заметно приятнее аварийного концентрата.</EA_MECFieldRation.description>
+  <EA_MECRecoveryRation.label>восстановительный рацион ВИК</EA_MECRecoveryRation.label>
+  <EA_MECRecoveryRation.description>Специализированный медицинский рацион с легко усваиваемыми питательными веществами, электролитами и дозированными стимуляторами. Поддерживает восстановление после кровопотери и тяжёлых травм, но не заменяет лечение.</EA_MECRecoveryRation.description>
+  <EA_MECDressingPack.label>перевязочный пакет ВИК</EA_MECDressingPack.label>
+  <EA_MECDressingPack.description>Герметичный комплект стерильных повязок, коагулянтов и простых средств закрытия ран. Надёжен для первой помощи, но плохо подходит для сложных операций.</EA_MECDressingPack.description>
+  <EA_MECFieldMedicine.label>полевой медицинский комплект ВИК</EA_MECFieldMedicine.label>
+  <EA_MECFieldMedicine.description>Компактный комплект Коалиции со стерильными инструментами, диагностическими ампулами и промышленными лекарствами. Немного эффективнее обычной промышленной медицины.</EA_MECFieldMedicine.description>
+  <EA_MECTraumaKit.label>травматологический комплект ВИК</EA_MECTraumaKit.label>
+  <EA_MECTraumaKit.description>Продвинутый одноразовый комплект с быстродействующими коагулянтами, компактной диагностикой и усиленными средствами закрытия ран. Прекрасно стабилизирует тяжёлые травмы, но уступает медицине блестящего мира при реконструктивных операциях.</EA_MECTraumaKit.description>
+</LanguageData>

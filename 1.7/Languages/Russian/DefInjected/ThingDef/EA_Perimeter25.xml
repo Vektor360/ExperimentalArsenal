@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EA_Gun_Perimeter.label>ПВК-25 «Периметр»</EA_Gun_Perimeter.label>
+  <EA_Gun_Perimeter.description>Тяжёлый программируемый воздушно-подрывной карабин под 25-мм осколочные гранаты. Электронный дальномер позволяет выпустить две гранаты с воздушным подрывом для поражения пехоты возле низких укрытий или переключиться на более быстрый одиночный контактный режим против построек и открытых целей. Дым, газ и тяжёлая погода мешают программированию взрывателя. Внутренний магазин на восемь выстрелов принимает только специальные программируемые гранаты.</EA_Gun_Perimeter.description>
+  <EA_Projectile_Perimeter25AirburstFirst.label>программируемая 25-мм граната</EA_Projectile_Perimeter25AirburstFirst.label>
+  <EA_Projectile_Perimeter25AirburstSecond.label>адаптивная программируемая 25-мм граната</EA_Projectile_Perimeter25AirburstSecond.label>
+  <EA_Projectile_Perimeter25Contact.label>контактная 25-мм граната</EA_Projectile_Perimeter25Contact.label>
+</LanguageData>

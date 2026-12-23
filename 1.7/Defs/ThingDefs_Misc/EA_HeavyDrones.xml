@@ -1,0 +1,304 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="ResourceBase" Name="EA_HeavyDroneChassisBase" Abstract="True">
+    <stackLimit>1</stackLimit>
+    <techLevel>Spacer</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>420</MaxHitPoints>
+      <Flammability>0.04</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="EA_HeavyDroneChassisBase">
+    <defName>EA_DroneChassis_HeavyBison</defName>
+    <label>HTD-1 Mammoth heavy chassis</label>
+    <description>A dormant super-heavy tracked drone with an integrated Caravan Hauler system, two small bays, two medium bays and one large matrix chamber.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_HeavyBison</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.75</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>9200</MarketValue>
+      <Mass>245</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>180</Steel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+      <ComponentSpacer>3</ComponentSpacer>
+      <EA_CircuitBoard>10</EA_CircuitBoard>
+      <EA_Microprocessor>6</EA_Microprocessor>
+      <EA_NeuralProcessor>2</EA_NeuralProcessor>
+      <EA_Servo>16</EA_Servo>
+      <EA_Composite>40</EA_Composite>
+      <EA_PowerBlock>6</EA_PowerBlock>
+    </costList>
+    <modExtensions>
+      <li Class="ExperimentalArsenal.HeavyDroneAssemblyExtension">
+        <assemblyTicks>180000</assemblyTicks>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="EA_HeavyDroneChassisBase">
+    <defName>EA_DroneChassis_HeavyTempest</defName>
+    <label>HAD-2 Tempest heavy aerial chassis</label>
+    <description>A dormant heavy lift drone with four armored ducted fans, two small bays, two medium bays and a sealed large matrix chamber.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/EA_DroneChassis_HeavyTempest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.45</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>10500</MarketValue>
+      <Mass>172</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Steel>140</Steel>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <ComponentSpacer>4</ComponentSpacer>
+      <EA_CircuitBoard>12</EA_CircuitBoard>
+      <EA_Microprocessor>9</EA_Microprocessor>
+      <EA_NeuralProcessor>2</EA_NeuralProcessor>
+      <EA_Servo>20</EA_Servo>
+      <EA_Composite>36</EA_Composite>
+      <EA_PowerBlock>9</EA_PowerBlock>
+    </costList>
+    <modExtensions>
+      <li Class="ExperimentalArsenal.HeavyDroneAssemblyExtension">
+        <assemblyTicks>240000</assemblyTicks>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="EA_MediumDroneBase" Name="EA_HeavyDroneBase" Abstract="True">
+    <statBases>
+      <MechEnergyUsageFactor>5.0</MechEnergyUsageFactor>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="EA_HeavyDroneBase">
+    <defName>EA_Drone_HeavyBison</defName>
+    <label>HTD-1 Mammoth</label>
+    <description>A super-heavy tracked modular platform with the integrated Caravan Hauler system. It acts as a pack animal and its roof solar array produces more energy than it consumes in daylight while accompanied by people. It supports two small, two medium and one large program matrix and consumes four control-center capacity points.</description>
+    <statBases>
+      <MarketValue>9200</MarketValue>
+      <MoveSpeed>3.1</MoveSpeed>
+      <CarryingCapacity>210</CarryingCapacity>
+      <ArmorRating_Sharp>0.74</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.58</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.65</ArmorRating_Heat>
+      <MechEnergyUsageFactor>5.2</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_GroundDroneBody</body>
+      <baseBodySize>2.10</baseBodySize>
+      <baseHealthScale>2.75</baseHealthScale>
+      <packAnimal>true</packAnimal>
+    </race>
+    <tools>
+      <li>
+        <label>heavy ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17</power>
+        <cooldownTime>3.2</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>5</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <largeProgramSlots>1</largeProgramSlots>
+        <controllerCapacityCost>4</controllerCapacityCost>
+        <programSkillBonus>2</programSkillBonus>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>92</Steel>
+      <Plasteel>30</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_HeavyBisonDrone</defName>
+    <label>HTD-1 Mammoth</label>
+    <race>EA_Drone_HeavyBison</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>190</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_Drone_HeavyBison</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3.15</drawSize>
+          <shadowData>
+            <volume>(2.25,1.55,0.70)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="EA_HeavyDroneBase">
+    <defName>EA_Drone_HeavyTempest</defName>
+    <label>HAD-2 Tempest</label>
+    <description>A heavy aerial modular platform carried by four armored ducted fans. Its integrated High-Altitude Relay extends its control network by 80 cells while in high flight. It is fast and evasive, but less durable and exceptionally power-hungry aloft.</description>
+    <statBases>
+      <MarketValue>10500</MarketValue>
+      <MoveSpeed>5.4</MoveSpeed>
+      <CarryingCapacity>135</CarryingCapacity>
+      <ArmorRating_Sharp>0.52</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.58</ArmorRating_Heat>
+      <MechEnergyUsageFactor>5.6</MechEnergyUsageFactor>
+    </statBases>
+    <race>
+      <body>EA_AirDroneBody</body>
+      <baseBodySize>1.35</baseBodySize>
+      <baseHealthScale>1.85</baseHealthScale>
+    </race>
+    <tools>
+      <li>
+        <label>heavy fan strike</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2.7</cooldownTime>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="ExperimentalArsenal.CompProperties_DroneUnit">
+        <programSlots>5</programSlots>
+        <smallProgramSlots>2</smallProgramSlots>
+        <mediumProgramSlots>2</mediumProgramSlots>
+        <largeProgramSlots>1</largeProgramSlots>
+        <controllerCapacityCost>4</controllerCapacityCost>
+        <programSkillBonus>2</programSkillBonus>
+        <highFlightCapable>true</highFlightCapable>
+        <highFlightEvasion>0.42</highFlightEvasion>
+        <highFlightEnergyPerTick>0.000016</highFlightEnergyPerTick>
+      </li>
+    </comps>
+    <butcherProducts Inherit="False">
+      <Steel>68</Steel>
+      <Plasteel>38</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>EA_HeavyTempestDrone</defName>
+    <label>HAD-2 Tempest</label>
+    <race>EA_Drone_HeavyTempest</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/EA_Drone_HeavyTempest</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.45</drawSize>
+          <shadowData>
+            <volume>(1.85,1.35,0.65)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EA_HeavyDroneAssemblyDock</defName>
+    <label>heavy drone assembly dock</label>
+    <description>A five-by-three automated assembly cradle for super-heavy drone chassis. Colonists deliver a complete resource set; powered manipulators then weld and calibrate the dormant frame without constant supervision.</description>
+    <thingClass>ExperimentalArsenal.Building_HeavyDroneAssemblyDock</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/Production/EA_HeavyDroneAssemblyDock</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(5.25,3.25)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Building/Production/EA_HeavyDroneAssemblyDock</uiIconPath>
+    <size>(5,3)</size>
+    <rotatable>false</rotatable>
+    <passability>PassThroughOnly</passability>
+    <pathCost>70</pathCost>
+    <fillPercent>0.55</fillPercent>
+    <altitudeLayer>Building</altitudeLayer>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>EA_Drones</designationCategory>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-2)</interactionCellOffset>
+    <constructionSkillPrerequisite>12</constructionSkillPrerequisite>
+    <statBases>
+      <MaxHitPoints>720</MaxHitPoints>
+      <WorkToBuild>18000</WorkToBuild>
+      <Flammability>0.12</Flammability>
+      <Beauty>-5</Beauty>
+      <Mass>420</Mass>
+    </statBases>
+    <costList>
+      <Steel>420</Steel>
+      <Plasteel>95</Plasteel>
+      <ComponentIndustrial>18</ComponentIndustrial>
+      <ComponentSpacer>5</ComponentSpacer>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>150</basePowerConsumption>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+    </comps>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>EA_HeavyDronePlatforms</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_HeavyDroneResearchUnlock</defName>
+    <label>decoded heavy-platform archive</label>
+    <thingClass>ExperimentalArsenal.Thing_HeavyDroneResearchUnlock</thingClass>
+    <graphicData>
+      <texPath>Things/Item/MEC/ResearchDisks/EA_EncryptedResearchDisk</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>0</MarketValue>
+      <Mass>0.1</Mass>
+    </statBases>
+  </ThingDef>
+  <RecipeDef>
+    <defName>EA_DecodeHeavyDronePlatformsDisk</defName>
+    <label>decode MEC heavy-platform disk</label>
+    <description>Adds one entry to the shared research archive. Further research is required.</description>
+    <jobString>Decoding heavy drone platform archive.</jobString>
+    <workAmount>18000</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <skillRequirements>
+      <Intellectual>13</Intellectual>
+    </skillRequirements>
+    <researchPrerequisite>EA_Diagnostics</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>EA_MECResearchDisk_HeavyPlatforms</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <EA_DiskRecord>1</EA_DiskRecord>
+    </products>
+    <recipeUsers>
+      <li>EA_DroneAssemblyBench</li>
+      <li>EA_DroneProgrammingCenter</li>
+    </recipeUsers>
+    <effectWorking>Research</effectWorking>
+  </RecipeDef>
+</Defs>

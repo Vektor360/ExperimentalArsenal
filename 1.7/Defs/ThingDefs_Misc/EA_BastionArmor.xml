@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ApparelArmorCataphractBase">
+    <defName>EA_Apparel_BastionArmor</defName>
+    <label>RDS-4 Bastion reactive armor</label>
+    <description>The main section of the RDS-4 Bastion armor set. A reinforced powered frame carries six replaceable explosive-reactive plate groups. When a rocket, grenade or exceptionally powerful projectile strikes outside the head, one group counter-detonates and removes most of the impact. The outward discharge is dangerous to anyone standing immediately beside the wearer.</description>
+    <graphicData><texPath>Things/Pawn/Humanlike/Apparel/EA_BastionArmor/EA_BastionArmor</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.08</drawSize></graphicData>
+    <uiIconPath>Things/Pawn/Humanlike/Apparel/EA_BastionArmor/EA_BastionArmor</uiIconPath><uiIconScale>1.2</uiIconScale>
+    <recipeMaker><researchPrerequisite>EA_ReactivePersonalProtection</researchPrerequisite><displayPriority>180</displayPriority><skillRequirements><Crafting>10</Crafting></skillRequirements></recipeMaker>
+    <statBases><WorkToMake>105000</WorkToMake><MaxHitPoints>460</MaxHitPoints><Mass>20</Mass><MarketValue>5200</MarketValue><ArmorRating_Sharp>1.40</ArmorRating_Sharp><ArmorRating_Blunt>0.65</ArmorRating_Blunt><ArmorRating_Heat>0.75</ArmorRating_Heat><EquipDelay>20</EquipDelay></statBases>
+    <equippedStatOffsets><MoveSpeed>-0.65</MoveSpeed></equippedStatOffsets>
+    <costList><ComponentSpacer>8</ComponentSpacer><ComponentIndustrial>6</ComponentIndustrial><Plasteel>210</Plasteel><Uranium>55</Uranium><Chemfuel>20</Chemfuel></costList>
+    <apparel><wornGraphicPath>Things/Pawn/Humanlike/Apparel/EA_BastionArmor/EA_BastionArmor</wornGraphicPath><useWornGraphicMask>false</useWornGraphicMask></apparel>
+    <comps>
+      <li Class="CompProperties_ApparelReloadable"><maxCharges>6</maxCharges><ammoDef>EA_Ammo_BastionPlateCassette</ammoDef><ammoCountToRefill>1</ammoCountToRefill><baseReloadTicks>600</baseReloadTicks><soundReload>Standard_Reload</soundReload><chargeNoun>reactive plate group</chargeNoun><displayGizmoWhileDrafted>true</displayGizmoWhileDrafted><displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted></li>
+      <li Class="ExperimentalArsenal.CompProperties_BastionReactiveArmor"><protectsHead>false</protectsHead><damageReduction>0.70</damageReduction></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelArmorHelmetCataphractBase">
+    <defName>EA_Apparel_BastionHelmet</defName>
+    <label>RDS-4 Bastion reactive helmet</label>
+    <description>The helmet section of the RDS-4 Bastion set. Two miniature reactive arrays protect the head from explosive and high-energy impacts. A discharge removes most of the hit but briefly stuns the wearer as the counterblast overwhelms the helmet's sensors.</description>
+    <graphicData><texPath>Things/Pawn/Humanlike/Apparel/EA_BastionHelmet/EA_BastionHelmet</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.92,0.92)</drawSize></graphicData>
+    <uiIconPath>Things/Pawn/Humanlike/Apparel/EA_BastionHelmet/EA_BastionHelmet</uiIconPath><uiIconScale>1.0</uiIconScale>
+    <recipeMaker><researchPrerequisite>EA_ReactivePersonalProtection</researchPrerequisite><displayPriority>175</displayPriority><skillRequirements><Crafting>10</Crafting></skillRequirements></recipeMaker>
+    <statBases><WorkToMake>42000</WorkToMake><MaxHitPoints>220</MaxHitPoints><Mass>3.5</Mass><MarketValue>2100</MarketValue><ArmorRating_Sharp>1.35</ArmorRating_Sharp><ArmorRating_Blunt>0.55</ArmorRating_Blunt><ArmorRating_Heat>0.65</ArmorRating_Heat><EquipDelay>7</EquipDelay></statBases>
+    <costList><ComponentSpacer>3</ComponentSpacer><ComponentIndustrial>2</ComponentIndustrial><Plasteel>75</Plasteel><Uranium>15</Uranium><Chemfuel>8</Chemfuel></costList>
+    <apparel><wornGraphicPath>Things/Pawn/Humanlike/Apparel/EA_BastionHelmet/EA_BastionHelmet</wornGraphicPath><useWornGraphicMask>false</useWornGraphicMask></apparel>
+    <comps>
+      <li Class="CompProperties_ApparelReloadable"><maxCharges>2</maxCharges><ammoDef>EA_Ammo_BastionPlateCassette</ammoDef><ammoCountToRefill>1</ammoCountToRefill><baseReloadTicks>360</baseReloadTicks><soundReload>Standard_Reload</soundReload><chargeNoun>helmet reactive array</chargeNoun><displayGizmoWhileDrafted>true</displayGizmoWhileDrafted><displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted></li>
+      <li Class="ExperimentalArsenal.CompProperties_BastionReactiveArmor"><protectsHead>true</protectsHead><damageReduction>0.80</damageReduction></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ArmorMachineableBase">
+    <defName>EA_Apparel_BastionUnderlayer</defName>
+    <label>RDS-4 Bastion anti-fragmentation underlayer</label>
+    <description>The flexible inner section of the RDS-4 Bastion set. Overlapping metal scales, sealing fabric and trauma-distribution layers catch fragments and reduce tissue disruption from light projectiles. It can be worn without the powered outer armor.</description>
+    <techLevel>Spacer</techLevel><thingCategories><li>ApparelArmor</li></thingCategories><tradeTags><li>HiTechArmor</li><li>Armor</li></tradeTags>
+    <graphicData><texPath>Things/Pawn/Humanlike/Apparel/EA_BastionUnderlayer/EA_BastionUnderlayer</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.0</drawSize></graphicData>
+    <uiIconPath>Things/Pawn/Humanlike/Apparel/EA_BastionUnderlayer/EA_BastionUnderlayer</uiIconPath>
+    <recipeMaker><unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef><researchPrerequisite>EA_ReactivePersonalProtection</researchPrerequisite><recipeUsers><li>FabricationBench</li></recipeUsers><workSkill>Crafting</workSkill><skillRequirements><Crafting>9</Crafting></skillRequirements><displayPriority>170</displayPriority></recipeMaker>
+    <statBases><WorkToMake>36000</WorkToMake><MaxHitPoints>240</MaxHitPoints><Mass>3.2</Mass><MarketValue>1450</MarketValue><Flammability>0.25</Flammability><ArmorRating_Sharp>0.38</ArmorRating_Sharp><ArmorRating_Blunt>0.20</ArmorRating_Blunt><ArmorRating_Heat>0.36</ArmorRating_Heat><Insulation_Cold>18</Insulation_Cold><Insulation_Heat>6</Insulation_Heat><EquipDelay>5</EquipDelay></statBases>
+    <equippedStatOffsets><MoveSpeed>-0.05</MoveSpeed></equippedStatOffsets>
+    <costList><Plasteel>55</Plasteel><Synthread>40</Synthread><ComponentIndustrial>2</ComponentIndustrial></costList>
+    <apparel><bodyPartGroups><li>Torso</li><li>Neck</li><li>Shoulders</li><li>Arms</li><li>Legs</li></bodyPartGroups><layers><li>OnSkin</li></layers><wornGraphicPath>Things/Pawn/Humanlike/Apparel/EA_BastionUnderlayer/EA_BastionUnderlayer</wornGraphicPath><defaultOutfitTags><li>Soldier</li><li>Spacefarer</li></defaultOutfitTags><careIfDamaged>false</careIfDamaged></apparel>
+    <comps><li Class="ExperimentalArsenal.CompProperties_BastionUnderlayer"><fragmentReduction>0.12</fragmentReduction></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>EA_Ammo_BastionPlateCassette</defName>
+    <label>RDS-4 Bastion reactive plate cassette</label>
+    <description>A sealed field cassette containing replacement reactive plate groups, miniature helmet arrays and the diagnostic hardware needed to reconnect them. One cassette restores one depleted section of the Bastion set.</description>
+    <graphicData><texPath>Things/Item/Resource/EA_BastionPlateCassette</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize></graphicData>
+    <stackLimit>12</stackLimit><techLevel>Spacer</techLevel><thingCategories><li>Manufactured</li></thingCategories>
+    <statBases><MarketValue>420</MarketValue><Mass>5.5</Mass><Flammability>0.65</Flammability></statBases>
+    <recipeMaker><researchPrerequisite>EA_ReactivePersonalProtection</researchPrerequisite><recipeUsers><li>FabricationBench</li></recipeUsers><workAmount>2400</workAmount><workSkill>Crafting</workSkill><skillRequirements><Crafting>9</Crafting></skillRequirements></recipeMaker>
+    <costList><Plasteel>22</Plasteel><Steel>12</Steel><Chemfuel>8</Chemfuel><ComponentIndustrial>1</ComponentIndustrial></costList>
+  </ThingDef>
+</Defs>
