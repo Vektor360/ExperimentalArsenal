@@ -256,7 +256,7 @@ namespace ExperimentalArsenal
                 CompDroneUnit unit = pawn.GetComp<CompDroneUnit>();
                 // Hunt only while the same wild animal is still designated.
                 bool hunting = target is Pawn prey && prey.Spawned && prey.Map == pawn.Map &&
-                    prey.RaceProps.Animal && prey.Faction == null && !prey.Dead && !prey.Downed &&
+                    prey.RaceProps.Animal && prey.Faction == null && !prey.Dead &&
                     unit?.HasProgram("EA_DroneProgram_Hunting") == true && unit.CellAllowed(prey.Position) &&
                     pawn.Map.designationManager.DesignationOn(prey, DesignationDefOf.Hunt) != null;
                 if (target == null || target.Destroyed || !target.Spawned || (!hunting && !target.HostileTo(pawn)))
@@ -274,6 +274,21 @@ namespace ExperimentalArsenal
                 if (ranged == null)
                 {
                     EndJobWith(JobCondition.Incompletable);
+                    return;
+                }
+                // Finish off a downed animal that is still designated for hunting.
+                if (hunting && target is Pawn downedPrey && downedPrey.Downed)
+                {
+                    if (!pawn.Position.AdjacentTo8WayOrInside(downedPrey.Position))
+                    {
+                        if (!pawn.CanReach(downedPrey, PathEndMode.Touch, Danger.Some)) EndJobWith(JobCondition.Incompletable);
+                        else if (!pawn.pather.Moving) pawn.pather.StartPath(downedPrey, PathEndMode.Touch);
+                        return;
+                    }
+                    pawn.pather.StopDead();
+                    downedPrey.Kill(new DamageInfo(DamageDefOf.ExecutionCut, 99999f, 999f, -1f, pawn));
+                    downedPrey.Corpse?.SetForbidden(false, false);
+                    EndJobWith(JobCondition.Succeeded);
                     return;
                 }
                 pawn.rotationTracker.FaceTarget(target);
@@ -342,7 +357,7 @@ namespace ExperimentalArsenal
             if (unit.HasProgram("EA_DroneProgram_Hunting"))
             {
                 Pawn prey = pawn.Map.mapPawns.AllPawnsSpawned
-                    .Where(p => p.RaceProps.Animal && p.Faction == null && !p.Dead && !p.Downed && unit.CellAllowed(p.Position) && pawn.Map.designationManager.DesignationOn(p, DesignationDefOf.Hunt) != null && pawn.CanReach(p, PathEndMode.Touch, Danger.Some))
+                    .Where(p => p.RaceProps.Animal && p.Faction == null && !p.Dead && unit.CellAllowed(p.Position) && pawn.Map.designationManager.DesignationOn(p, DesignationDefOf.Hunt) != null && pawn.CanReach(p, PathEndMode.Touch, Danger.Some))
                     .OrderBy(p => p.Position.DistanceToSquared(pawn.Position)).FirstOrDefault();
                 if (prey != null) return AttackJob(prey);
             }

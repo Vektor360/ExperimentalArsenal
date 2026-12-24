@@ -119,6 +119,35 @@ namespace ExperimentalArsenal
 
     public partial class CompDroneUnit : ThingComp
     {
+        // Short cooldowns, not saved on purpose.
+        public readonly int[] nextInterceptTick = new int[3];
+        public int nextSmokeTick;
+        private const float InterruptForChargeBelow = 0.18f;
+
+        // At zero charge the drone crawls on reserve power instead of moving at full speed.
+        private void SyncReservePower()
+        {
+            Pawn drone = Drone;
+            HediffDef def = DefDatabase<HediffDef>.GetNamedSilentFail("EA_DroneReservePower");
+            if (def == null || IsMicro || drone?.health == null) return;
+            Hediff existing = drone.health.hediffSet.GetFirstHediffOfDef(def);
+            if (EmergencyShutdown) { if (existing == null) drone.health.AddHediff(def); }
+            else if (existing != null) drone.health.RemoveHediff(existing);
+        }
+
+        // The think tree only looks for a charger between jobs, so long jobs have to be interrupted.
+        private void TryInterruptForCharge()
+        {
+            Pawn drone = Drone;
+            Job current = drone.CurJob;
+            if (Energy >= InterruptForChargeBelow || current == null || current.playerForced || drone.Drafted ||
+                drone.Downed || IsMicro || !Operational) return;
+            if (current.def == DroneEnergyDefOf.EA_RechargeDrone || current.def == JobDefOf.Rescue ||
+                current.def == JobDefOf.TendPatient) return;
+            if (DroneEnergyUtility.TryMakeRechargeJob(drone, this) != null)
+                drone.jobs.EndCurrentJob(JobCondition.InterruptForced);
+        }
+
         private Building_DroneControlCenter controller;
         private List<DroneProgramDef> programs = new List<DroneProgramDef>();
         private bool autoRepair = true;
@@ -214,6 +243,8 @@ namespace ExperimentalArsenal
             if (Model != null) FleetTick();
             TickMatrices();
             if (!drone.Spawned) return;
+            if (Find.TickManager.TicksGame % AdvancedDroneProgramUtility.InterceptCheckTicks == 0)
+                AdvancedDroneProgramUtility.TickInterceptors(this);
             if (HighFlight)
             {
                 bool mustLand = Energy <= 0.15f || drone.Downed ||
@@ -236,6 +267,8 @@ namespace ExperimentalArsenal
             if (Find.TickManager.TicksGame % 60 == 0)
             {
                 AdvancedDroneProgramUtility.TickPrograms(this);
+                SyncReservePower();
+                TryInterruptForCharge();
                 bool activelyWorking = drone.pather?.MovingNow == true || (drone.CurJob != null && drone.CurJobDef != JobDefOf.Wait && drone.CurJobDef != JobDefOf.Wait_Combat);
                 // Only drain the mod battery when the game does not supply a mech energy need.
                 if (drone.needs?.energy == null && Linked && !IsMicro && !FactionAutonomous &&

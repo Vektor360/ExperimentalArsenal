@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using System.Linq;
 using RimWorld;
 using UnityEngine;
@@ -15,9 +16,6 @@ namespace ExperimentalArsenal
         {
             Pawn drone = unit?.Drone;
             if (drone == null || !drone.Spawned || drone.Downed || unit.EmergencyShutdown) return;
-            if (unit.HasProgram("EA_DroneProgram_Interceptor")) TryIntercept(unit);
-            if (unit.HasProgram("EA_DroneProgram_MediumActiveDefense")) TryIntercept(unit, true);
-            if (unit.HasProgram("EA_DroneProgram_VIKUmbrellaDefense")) TryIntercept(unit, true, true);
             if (unit.HasProgram("EA_DroneProgram_TargetDesignation")) TryDesignate(unit);
             if (unit.HasProgram("EA_DroneProgram_MediumCoordination")) TryDesignate(unit, true);
             if (unit.HasProgram("EA_DroneProgram_VIKFieldDispatcher")) TryDesignate(unit, true, true);
@@ -27,16 +25,37 @@ namespace ExperimentalArsenal
             if (unit.HasProgram("EA_DroneProgram_Evacuation") || unit.HasProgram("EA_DroneProgram_MediumMedicalEvacuation") || unit.HasProgram("EA_DroneProgram_VIKEmergencyMedical")) TryEvacuationSmoke(unit);
         }
 
+        // Projectiles live for a few dozen ticks, so they are checked far more often than other programs.
+        public const int InterceptCheckTicks = 5;
+        private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<Projectile, HashSet<int>> Rolled = new();
+
+        public static void TickInterceptors(CompDroneUnit unit)
+        {
+            Pawn drone = unit?.Drone;
+            if (drone == null || !drone.Spawned || drone.Downed || unit.EmergencyShutdown) return;
+            if (unit.HasProgram("EA_DroneProgram_Interceptor")) TryIntercept(unit);
+            if (unit.HasProgram("EA_DroneProgram_MediumActiveDefense")) TryIntercept(unit, true);
+            if (unit.HasProgram("EA_DroneProgram_VIKUmbrellaDefense")) TryIntercept(unit, true, true);
+        }
+
         private static void TryIntercept(CompDroneUnit unit, bool medium = false, bool vik = false)
         {
             Pawn drone = unit.Drone;
-            if (unit.Energy < 0.12f) return;
+            int tier = vik ? 2 : medium ? 1 : 0;
+            int now = Find.TickManager.TicksGame;
+            if (unit.Energy < 0.12f || now < unit.nextInterceptTick[tier]) return;
+            int rollKey = drone.thingIDNumber * 3 + tier;
             float radius = vik ? 14f : medium ? MediumInterceptRadius : InterceptRadius;
-            Projectile projectile = drone.Map.listerThings.AllThings.OfType<Projectile>()
+            Projectile projectile = drone.Map.listerThings.ThingsInGroup(ThingRequestGroup.Projectile).OfType<Projectile>()
                 .Where(p => p.Spawned && p.Launcher != null && p.Launcher.HostileTo(drone) &&
-                            p.Position.DistanceToSquared(drone.Position) <= radius * radius)
+                            p.Position.DistanceToSquared(drone.Position) <= radius * radius &&
+                            !(Rolled.TryGetValue(p, out HashSet<int> done) && done.Contains(rollKey)))
                 .OrderBy(p => p.Position.DistanceToSquared(drone.Position)).FirstOrDefault();
-            if (projectile == null || !Rand.Chance(vik ? 0.92f : medium ? 0.84f : 0.68f)) return;
+            if (projectile == null) return;
+            // One roll per projectile, and at most one attempt per second as before.
+            Rolled.GetValue(projectile, _ => new HashSet<int>()).Add(rollKey);
+            unit.nextInterceptTick[tier] = now + 60;
+            if (!Rand.Chance(vik ? 0.92f : medium ? 0.84f : 0.68f)) return;
             Vector3 point = projectile.DrawPos;
             projectile.Destroy(DestroyMode.Vanish);
             unit.AddEnergy(vik ? -0.007f : medium ? -0.009f : -0.012f);
@@ -82,11 +101,12 @@ namespace ExperimentalArsenal
         private static void TryEvacuationSmoke(CompDroneUnit unit)
         {
             Pawn drone = unit.Drone;
-            if (drone.CurJobDef != JobDefOf.Rescue || (Find.TickManager.TicksGame / 60) % 10 != drone.thingIDNumber % 10 || unit.Energy < 0.15f) return;
+            if (drone.CurJobDef != JobDefOf.Rescue || Find.TickManager.TicksGame < unit.nextSmokeTick || unit.Energy < 0.15f) return;
             bool threatened = drone.Map.mapPawns.AllPawnsSpawned.Any(p => p.HostileTo(drone) && !p.Dead && p.Position.DistanceToSquared(drone.Position) <= 225f);
             if (!threatened) return;
             GenExplosion.DoExplosion(drone.Position, drone.Map, 2.4f, DamageDefOf.Smoke, drone, 0);
             unit.AddEnergy(-0.025f);
+            unit.nextSmokeTick = Find.TickManager.TicksGame + 600;
         }
     }
 
